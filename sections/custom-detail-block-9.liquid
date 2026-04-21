@@ -1,0 +1,312 @@
+<style>
+    .custom-detail-block-9 {
+        margin: 60px 0 100px;
+    }
+
+    .custom-detail-block-9 .container {
+        color: #000000;
+        display: flex;
+        align-items: center;
+        position: relative;
+    }
+
+    .custom-detail-block-9 .img-wrap {
+        width: 50%;
+        text-align: center;
+    }
+
+    .custom-detail-block-9 .pc-img {
+        width: 100%;
+    }
+
+    .custom-detail-block-9 .mobile-img {
+        display: none;
+    }
+    
+    .custom-detail-block-9 .content {
+        width: 40%;
+        z-index: 2;
+        margin-left: 6%;
+    }
+
+    .custom-detail-block-9 .title {
+        font-size: 18px;
+    }
+
+    .custom-detail-block-9 .subTitle {
+        font-size: 40px;
+        font-weight: bold;
+    }
+    
+    .custom-detail-block-9 .data-wrap {
+        margin-top: 80px;
+    }
+
+    .custom-detail-block-9 .data {
+        float: left;
+        margin-right: 5px;
+        font-weight: bold;
+    }
+
+    .custom-detail-block-9 .data-desc {
+        display: flex;
+        font-size: 20px;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .custom-detail-block-9 .desc {
+        font-size: 18px;
+    }
+
+    .custom-detail-block-9 .explain {
+        font-size: 16px;
+        margin-top: 60px;
+    }
+    
+    .custom-detail-block-9 p {
+        margin-bottom: 0;
+    }
+
+    @media screen and (max-width: 1920px) {
+
+        .custom-detail-block-9 .data-desc {
+            font-size: 18px;
+        }
+        
+    }
+
+    @media screen and (max-width: 1750px) {
+        .custom-detail-block-9 .title {
+            font-size: 16px;
+        }
+
+        .custom-detail-block-9 .data-wrap {
+            margin-top: 50px;
+        }
+
+        .custom-detail-block-9 .data {
+            margin-right: 10px;
+        }
+
+        .custom-detail-block-9 .desc {
+            font-size: 16px;
+        }
+
+        .custom-detail-block-9 .data-desc {
+            font-size: 16px;
+        }
+
+        .custom-detail-block-9 .explain {
+            font-size: 12px;
+            margin-top: 30px;
+        }
+    }
+
+    @media screen and (max-width: 1390px) {
+        .custom-detail-block-9 .content-wrap {
+            margin-left: 3%;
+        }
+
+        .custom-detail-block-9 .data-desc {
+            font-size: 12px;
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+        .custom-detail-block-9 .content-wrap {
+            margin-left: 2%;
+        }
+
+        .custom-detail-block-9 .data-desc {
+            font-size: 10px;
+        }
+    }
+
+    /* 移动端样式 */
+    @media screen and (max-width: 768px) {
+        .custom-detail-block-9 {
+            margin: 30px 0;
+        }
+        
+        .custom-detail-block-9 .container {
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-end;
+        }
+
+        .custom-detail-block-9 .img-wrap {
+            width: 100%;
+        }
+
+        .custom-detail-block-9 .pc-img {
+            display: none;
+        }
+
+        .custom-detail-block-9 .mobile-img {
+            display: block;
+        }
+
+        .custom-detail-block-9 .content-wrap {
+            margin: 0;
+            width: 100%;
+        }
+
+        .custom-detail-block-9 .content {
+            width: 94%;
+            margin: auto;
+            padding: 40px 0 50px;
+        }
+
+        .custom-detail-block-9 .title {
+            margin: 4px 0 20px;
+            font-size: 14px;
+        }
+
+        .custom-detail-block-9 .subTitle {
+            font-size: 30px;
+            margin-bottom: 0;
+        }
+
+        .custom-detail-block-9 .data-wrap {
+            margin-top: 0px;
+        }
+
+        .custom-detail-block-9 .data {
+            float: none;
+            font-size: 16px;
+            margin-right: 6px;
+        }
+
+        .custom-detail-block-9 .desc {
+            font-size: 12px;
+        }
+
+        .custom-detail-block-9 .explain {
+            font-size: 10px;
+            margin-top: 20px;
+        }
+    }
+
+    @media screen and (max-width: 500px) {
+        .custom-detail-block-9 .data-desc {
+            font-size: 12px;
+        }
+    }
+
+    @media screen and (max-width: 425px) {
+        .custom-detail-block-9 .data-desc {
+            font-size: 10px;
+        }
+    }
+
+    @media screen and (max-width: 357px) {
+        .custom-detail-block-9 .data-desc {
+            font-size: 8px;
+        }
+    }
+</style>
+<div class="custom-detail-block-9">
+    <div class="wrap">
+        <div class="container">
+            <div class="img-wrap">
+                <img src="{{ section.settings.image_pc | image_url: width: 1000 }}"
+                    alt="{{ section.settings.title | escape }}"
+                    loading="lazy"
+                    width="{{ section.settings.image_pc.width }}"
+                    height="{{ section.settings.image_pc.height }}"
+                    class="pc-img">
+                <img src="{{ section.settings.image_desktop | image_url: width: 1000 }}"
+                    alt="{{ section.settings.title | escape }}"
+                    loading="lazy"
+                    width="{{ section.settings.image_desktop.width }}"
+                    height="{{ section.settings.image_desktop.height }}"
+                    class="mobile-img">
+            </div>
+
+            <div class="content">
+                <div class="subTitle">{{ section.settings.title | escape }}</div>
+                <div class="title">{{ section.settings.subTitle | escape }}</div>
+                <div class="data-wrap">
+                    {% for block in section.blocks %}
+                    <div class="data-desc">
+                        <div class="desc"><em class="data">{{ block.settings.data }}</em>{{ block.settings.txt }}</div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% if section.settings.tip %}
+                    <div class="explain">{{ section.settings.tip }}</div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+    "name": "custom-detail-block-9",
+    "settings": [
+        {
+            "type": "header",
+            "content": "布局设置"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_pc",
+            "label": "电脑端图片"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_desktop",
+            "label": "手机端图片"
+        },
+        {
+            "type": "text",
+            "id": "title",
+            "label": "标题",
+            "default": "How It Works"
+        },
+        {
+            "type": "text",
+            "id": "subTitle",
+            "label": "副标题"
+        },
+        {
+            "type": "text",
+            "id": "tip",
+            "label": "备注"
+        }
+    ],
+    "blocks": [
+        {
+        "type": "text",
+        "name": "text",
+        "settings": [
+            {
+            "type": "text",
+            "id": "data",
+            "label": "data",
+            "info": "数据"
+            },
+            {
+            "type": "richtext",
+            "id": "txt",
+            "label": "txt",
+            "info": "文本"
+            },
+        ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "custom-detail-block-9",
+        }
+    ],
+    "disabled_on": {
+        "groups": [
+            "header",
+            "footer"
+        ]
+    }
+}
+{% endschema %}

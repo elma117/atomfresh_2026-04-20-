@@ -1,0 +1,521 @@
+{% comment %} 黑五活动页商品图片轮播模块 {% endcomment %}
+
+{% liquid
+  assign collection = collections[section.settings.collection]
+%}
+
+<style>
+  .sealsubs-target-element.sealsubs-full[data-seal-ac], .sealsubs-target-element.sealsubs-full[data-seal-in] {
+    display: none !important;
+  }
+    .custom-product-img-swiper {
+    padding-bottom: 100px;
+  }
+
+  .custom-product-img-swiper .container-wrap {
+    padding-bottom: 80px;
+  }
+
+  .custom-product-img-swiper .container {
+      position: relative;
+      width: 100%;
+      padding: 0 79px;
+  }
+
+  .custom-product-img-swiper .swiper {
+      width: 100%;
+      height: 100%;
+      padding: 20px 10px 0;
+  }
+
+  .custom-product-img-swiper .sale-discount{
+    position: absolute;
+    top:10px;
+    left:10px;
+    background:#ae1e24;
+    border-radius: 2px;
+    color:#fff;
+    font-size:13px;
+    padding: 2px 12px;
+    font-family: "Poppins Medium", serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .custom-product-img-swiper .swiper-slide {
+      text-align: center;
+      background: #fff;
+      /* border-radius: 12px; */
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .custom-product-img-swiper .swiper-slide a {
+      background: 0 0;
+      text-decoration: none;
+  }
+
+  .custom-product-img-swiper .product-image {
+      width: 100%;
+      height: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8f9fa;
+      /* padding: 20px; */
+  }
+
+  .custom-product-img-swiper .product-image img {
+      width: 100%;
+      height: auto;
+  }
+
+  .custom-product-img-swiper .product-image i {
+      font-size: 4rem;
+      color: #3498db;
+  }
+
+  .custom-product-img-swiper .product-info {
+      flex-grow: 1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin: 17px 0 0 0;
+  }
+
+  .custom-product-img-swiper .product-content {
+      width: 57%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      align-content: center;
+  }
+
+  .custom-product-img-swiper .product-name {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #2c3e50;
+  }
+
+  .custom-product-img-swiper .product-pricing {
+      margin: 5px 0;
+      /* margin-top: auto; */
+  }
+
+  .custom-product-img-swiper .btn {
+      color: #fff;
+      font-size: 1rem;
+      padding: 6px 15px;
+      max-height: 2.2rem;
+      border-radius: 50px;
+      background: #000;
+      text-transform: capitalize;
+  }
+
+  .custom-product-img-swiper .original-price {
+      text-decoration: line-through;
+      color: #888;
+      {% comment %} font-size: 1.1rem; {% endcomment %}
+      margin-right: 10px;
+  }
+
+  .custom-product-img-swiper .sale-price {
+      {% comment %} font-size: 1.1rem; {% endcomment %}
+      color: #000;
+  }
+
+  .swiper-pagination-bullet-active {
+      background: #3498db;
+  }
+
+  .custom-product-img-swiper .title {
+    font-size: 32px;
+        text-align: center;
+        padding-top: 30px;
+        margin-bottom: 40px;
+        font-family: "Times New Roman", Times, serif;
+    }
+    
+    .custom-product-img-swiper .title-wrap {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .custom-product-img-swiper .title-wrap .more-icon {
+      display: none;
+    }
+
+    .custom-product-img-swiper .more {
+        width: 100%;
+        cursor: pointer;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 1px;
+        text-decoration-line: underline;
+    }
+
+  .custom-product-img-swiper .discount-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #e74c3c;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      z-index: 10;
+  }
+
+  .swiper-button-next:after, .swiper-button-prev:after{
+    color: #fff;
+    font-size: 20px;
+  }
+
+  .swiper-button-prev, .swiper-rtl .swiper-button-next {
+    left: var(--swiper-navigation-sides-offset, 20px);
+    right: auto;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #FFF;
+    background: rgba(0, 0, 0, 0.1);
+  }
+
+  .swiper-button-next, .swiper-rtl .swiper-button-prev {
+    right: var(--swiper-navigation-sides-offset, 20px);
+    left: auto;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #FFF;
+    background: rgba(0, 0, 0, 0.1);
+  }
+
+  .item .box{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: center;
+    justify-content: space-between;
+    margin:17px 0 0 0;
+    }
+    .item .box .box-left{
+    {% comment %} width:57%; {% endcomment %}
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    }
+    .product-title{
+    width:100%;
+    font-size:16px;
+    color:#000;
+    position: relative;
+    box-sizing: border-box;
+    margin:0;
+    text-align: left;
+    text-transform: uppercase;
+    font-family: var(--label-font-stack);
+    font-weight: var(--label-font-weight);
+    font-style: var(--label-font-style);
+    font-weight: 500;
+    /* -webkit-text-stroke: 0.3px #000;  */
+    color: var(--text-color);
+    }
+    .item .box .box-left a{
+    color: var(--text-color) !important;
+    }
+
+  @media (max-width: 1550px) {
+      .custom-product-img-swiper .product-content {
+          width: 100%;
+      }
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 1020px) {
+      .custom-product-img-swiper .product-image i {
+          font-size: 3rem;
+      }
+
+      .custom-product-img-swiper .product-name {
+          font-size: 1.1rem;
+      }
+  }
+
+  @media (max-width: 750px) {
+      .custom-product-img-swiper .container-wrap {
+        padding-bottom: 0;
+      }
+
+      .custom-product-img-swiper .container {
+          padding: 0;
+          margin: 0 auto;
+      }
+
+      .custom-product-img-swiper .swiper {
+        padding: 20px calc(10% - 8px) 60px;
+        padding-bottom: 40px;
+      }
+
+      .custom-product-img-swiper .sale-discount{
+        position: absolute;
+        top:10px;
+        left:10px;
+        background:#ae1e24;
+        border-radius: 2px;
+        color:#fff;
+        font-size:8px;
+        padding: 1px 4px;
+        font-family: "Poppins Medium", serif;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      
+      .custom-product-img-swiper .title {
+        font-size: 23px;
+        text-align: start;
+        padding-top: 0;
+        margin-bottom: 0;
+      }
+      .custom-product-img-swiper .more {
+        font-size: 16px;
+      }
+
+    .custom-product-img-swiper {
+      padding-bottom: 0;
+    }
+
+    .custom-product-img-swiper .title-wrap {
+      padding: 0 20px 0 calc(10% - 8px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .custom-product-img-swiper .title-wrap .more-icon {
+      color: gray;
+      display: block;
+      padding: 0 20px;
+      font-size: 20px;
+      letter-spacing: -5px;
+    }
+
+    .custom-product-img-swiper .more {
+      display: none;
+    }
+
+    .swiper-button-prev,.swiper-button-next {
+      display: none;
+    }
+
+    .item .box .box-left{
+      width:100%;
+      display: flex;
+      justify-content: center;
+    }
+    .item .box{
+      display: flex;
+      justify-content: center;
+      margin:11px 0 0px 0;
+    }
+
+    .product-actions .btn{
+      font-size: 14px;
+      padding: 8px 29px;
+      line-height: normal;
+      border-radius: 50px;
+      text-transform: capitalize;
+    }
+
+    .product-title{
+      height: 33px;
+      font-size: 15px;
+      letter-spacing: 0px;
+      text-align: center;
+    }
+
+    .product-price {
+      font-size: 12px;
+      margin: 10px auto;
+      text-align: center;
+    }
+
+      /* .swiper {
+          padding: 20px 5px 50px;
+      } */
+  }
+</style>
+<div class="custom-product-img-swiper">
+  <div class="title-wrap">
+    <h2 class="title">{{ section.settings.title }}</h2>
+    {% comment %} <div class="more-icon">>></div> {% endcomment %}
+    <a {% if section.settings.link %} href="{{ section.settings.link }}" {% endif %} title="AtomFresh" class="more-icon">>></a>
+  </div>
+  <div class="container-wrap">
+    <div class="container">
+      <div class="swiper mySwiper-{{ section.id }}">
+        <div class="swiper-wrapper">
+          {% for product in collection.products %}
+            <div class="swiper-slide">
+              <div class="item">
+                {% if product.compare_at_price > product.price %}
+                  <div class="sale-discount">
+                    {% assign discount = product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round %}
+                    {{ discount }}% OFF
+                  </div>
+                {% endif %}
+                <a {% if section.settings.link %} href="{{ product.url }}" {% endif %} title="AtomFresh {{ product.title }}">
+                  <div class="product-image">
+                    <img
+                      src="{{ product.featured_image | img_url: '473x' }}"
+                      srcset="
+                        {{ product.featured_image | img_url: '300x' }} 300w,
+                        {{ product.featured_image | img_url: '400x' }} 400w,
+                        {{ product.featured_image | img_url: '500x' }} 500w,
+                        {{ product.featured_image | img_url: '600x' }} 600w,
+                        {{ product.featured_image | img_url: '700x' }} 700w,
+                        {{ product.featured_image | img_url: '800x' }} 800w
+                      "
+                      sizes="
+                        (max-width: 767px) 25vw,
+                        (max-width: 1199px) 20vw,
+                        (max-width: 1500px) 20vw,
+                        (max-width: 2100px) 20vw,
+                        20vw
+                      "
+                      alt="AtomFresh {{ product.title }}"
+                      loading="lazy"
+                      width="100%"
+                      height="100%"
+                      style="aspect-ratio: 200/239;"
+                    >
+                  </div>
+                </a>
+
+                <div class="box">
+                  <div class="box-left">
+                    <h3 class="product-title">
+                      <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">{{ product.title }}</a>
+                      <!--
+                        <div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div>
+                      -->
+                    </h3>
+
+                    <div class="product-price">
+                      {% if product.available %}
+                        {% if product.compare_at_price > product.price %}
+                          <span class="price original-price">{{ product.compare_at_price | money }}</span>
+                          <span class="price sale-price">{{ product.price | money }}</span>
+                        {% else %}
+                          <span class="price">{{ product.price | money }}</span>
+                        {% endif %}
+                      {% else %}
+                        <span class="sold-out">Sold Out</span>
+                      {% endif %}
+                    </div>
+                  </div>
+                  <!-- box-left end -->
+
+                  <div class="product-actions">
+                    <!-- <a  href="{{ product.url }}"  class="btn add-to-cart"> Add To  Cart  </a> -->
+                    {% form 'product', product, id: 'CollectionAddToCartForm' %}
+                      <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+                      {% comment %} {% if quick_shop_desktop_enabled %} {% endcomment %}
+                        <button
+                          class="btn add-to-cart custom-btn quick-add-button quick-add-button-desktop"
+                          type="submit"
+                          tabindex="0"
+                        >
+                          {{ 'products.product.add_to_cart' | t }}
+                        </button>
+                      {% comment %} {% endif %} {% endcomment %}
+                    {% endform %}
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="swiper-button-next swiper-button-white"></div>
+      <div class="swiper-button-prev swiper-button-white"></div>
+    </div>
+  </div>
+  <div class="more">
+    <a {% if section.settings.link %} href="{{ section.settings.link }}" {% endif %} title="AtomFresh">EXPLORE MORE</a>
+  </div>
+</div>
+<script type="text/javascript" src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+{% comment %} <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script> {% endcomment %}
+<script>
+  var swiper = new Swiper('.mySwiper-{{ section.id }}', {
+    slidesPerView: 1.6,
+    spaceBetween: 28,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      1920: {
+        slidesPerView: 4,
+      },
+      1404: {
+        slidesPerView: 4,
+      },
+      1024: {
+        slidesPerView: 3, // 在较大屏幕上显示3个商品
+      },
+      768: {
+        slidesPerView: 2.5, // 在中等屏幕上显示2个商品
+      },
+      480: {
+        slidesPerView: 1.6, // 在小屏幕上显示1个商品
+      },
+    },
+  });
+</script>
+{% schema %}
+{
+  "name": "custom-product-img-swiper",
+
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "title"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "custom-product-img-swiper"
+    }
+  ],
+  "disabled_on": {
+    "templates": ["collection"],
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

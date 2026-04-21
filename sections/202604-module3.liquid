@@ -1,0 +1,803 @@
+<style>
+    .index-module-3_wrap {
+        position: relative;
+    }
+
+    .index-module-3_wrap .perfume-bgImg {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        {% comment %} z-index: -1; {% endcomment %}
+    }
+
+    .index-module-3_wrap .container {
+        display: flex;
+        flex-direction: column;
+        padding: 4% 5% 0;
+        position: relative;
+    }
+
+    .index-module-3_wrap .container .title-wrap {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .index-module-3_wrap .container .title-wrap .title {
+        margin: 0;
+        color: #FFFFFF;
+        font-size: 40px;
+        font-weight: 400;
+        text-transform: uppercase;
+        -webkit-text-stroke: .5px black;
+    }
+
+    .index-module-3_wrap .container .title-wrap a {
+        color: #FFFFFF;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        padding: 10px 38px;
+        border-radius: 30px;
+        text-decoration: none;
+        border: 1px solid #FFFFFF;
+        transition: all 0.3s ease;
+    }
+
+    .index-module-3_wrap .container .title-wrap a:hover {
+        background-color: #FFFFFF;
+        color: #333;
+    }
+
+    .index-module-3_wrap .content {
+        flex: 1;
+        width: 35%; /* 提升PC端文本区域宽度防止拥挤 */
+        min-height: 50vh; /* 废除写死的 700px 高度 */
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
+    .index-module-3_wrap .perfumes {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .index-module-3_wrap .radius {
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        margin-right: 6px;
+        margin-bottom: 6px;
+        background-color: #FFFFFF;
+    }
+
+    .index-module-3_wrap .perfume-item {
+        cursor: pointer;
+        color: #a69494;
+        font-size: 20px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+    }
+    
+    .index-module-3_wrap .selected {
+        color: #FFFFFF;
+    }
+    
+    .index-module-3_wrap .selected:before {
+        content: '';
+        display: inline-block;  /* 必须添加，否则宽高无效 */
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background-color: #FFFFFF;
+        margin-right: 6px;
+        vertical-align: middle; /* 让圆点和文字中线对齐 */
+        /* 如果还看不见，可以暂时去掉 margin-bottom 看看位置 */
+    }
+
+    .index-module-3_wrap .desc {
+        color: #FFFFFF;
+        margin: 30px 0 90px;
+        letter-spacing: 1px;
+    }
+
+    /* 修改 .list 的初始状态 */
+    {% comment %} .index-module-3_wrap .list {
+        overflow: hidden;
+        display: flex;
+        padding: 64px 148px 64px 80%; /* 初始在右侧 80% 的位置 */
+        transition: all 1s cubic-bezier(.64, .38, .35, 1.1);
+        cursor: pointer;
+    }
+
+    /* 设置 hover 状态 */
+    .index-module-3_wrap .list:hover {
+        padding-left: 7%; /* 滑动到左边，建议和 container 的 padding 一致 */
+    }
+
+    /* PC端美化的滚动条 */
+    .index-module-3_wrap .list::-webkit-scrollbar {
+        height: 6px;
+    }
+    .index-module-3_wrap .list::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.5);
+        border-radius: 3px;
+    } {% endcomment %}
+
+    /* 容器：用于定位和控制溢出 */
+    .index-module-3_wrap .list-wrap {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        padding: 40px 0; /* 留出阴影空间 */
+    }
+
+    /* 初始状态：使用 transform 代替 padding，性能更高 */
+    {% comment %} .index-module-3_wrap .list {
+        display: flex;
+        padding: 20px 7%; /* 左右留白，保持和容器对齐 */
+        gap: 30px; /* 代替 margin-right，更现代 */
+        
+        /* 关键：初始向右偏移，只露出一点边缘或完全隐藏 */
+        transform: translateX(85%); 
+        transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+        
+        /* 滚动条设置 */
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        cursor: grab;
+    } {% endcomment %}
+
+    /* 激活状态：当鼠标进入 list-wrap 区域时触发，扩大了触发面积 */
+    .index-module-3_wrap .list-wrap:hover .list {
+        transform: translateX(0);
+    }
+
+    /* 在原有 CSS 中添加/修改 */
+    .index-module-3_wrap .list {
+        display: flex;
+        padding: 20px 7%;
+        gap: 30px;
+        transform: translateX(85%); 
+        transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+        
+        overflow-x: auto; /* 依然保留滚动，作为基础 */
+        -webkit-overflow-scrolling: touch;
+        cursor: grab; /* 默认手势为小手抓取 */
+        user-select: none; /* 防止抓取时选中文字 */
+        scrollbar-width: none;
+    }
+
+    .index-module-3_wrap .list:active {
+        cursor: grabbing; /* 按下时手势变为抓紧 */
+    }
+
+    /* 禁用内部图片和链接的默认拖拽行为，否则会干扰抓取 */
+    .index-module-3_wrap .item img,
+    .index-module-3_wrap .item a {
+        pointer-events: none; 
+    }
+    /* 如果 item 内部有需要点击的按钮，可以单独排除 */
+
+    .index-module-3_wrap .item {
+        cursor: pointer;
+        display: flex;
+        overflow: hidden;
+        min-width: 520px;
+        max-width: 550px;
+        position: relative;
+        border-radius: 12px;
+        margin-right: 30px;
+        background-color: rgba(255, 255, 255, 0.4);
+        transition: transform 0.3s ease, background-color 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        -webkit-user-drag: none;
+    }
+
+    /* 仅针对图片和文字禁用事件，确保鼠标拖动能穿透到 .list，但保留 a 标签的跳转能力 */
+    .index-module-3_wrap .item img,
+    .index-module-3_wrap .item .info {
+        pointer-events: none;
+    }
+
+    .index-module-3_wrap .item:hover {
+        transform: translateY(-6px); /* PC端卡片悬浮上升光影效果 */
+        background-color: rgba(255, 255, 255, 0.6);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    .index-module-3_wrap .shopImg {
+        width: 150px;
+        height: 150px;
+        object-fit: contain; /* 约束容器图片 */
+        background: #FFFFFF;
+        margin-right: 20px;
+    }
+
+    .index-module-3_wrap .info {
+        padding-top: 20px;
+    }
+
+    .index-module-3_wrap .info .name {
+        color: #323232;
+        font-size: 12px;
+        letter-spacing: .5px;
+        text-transform: uppercase;
+    }
+
+    .index-module-3_wrap .perfume {
+        color: #FFFFFF;
+        font-size: 16px;
+        margin-top: 6px;
+        letter-spacing: .5px;
+        text-transform: uppercase;
+    }
+
+    .index-module-3_wrap .price {
+        color: #FFFFFF;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .index-module-3_wrap .original-price {
+        color: rgba(255,255,255,0.6);
+        text-decoration: line-through;
+    }
+
+    .index-module-3_wrap .sale-price {
+        color: #FFFFFF;
+    }
+
+    .index-module-3_wrap .addImg {
+        position: absolute;
+        width: 30px;
+        right: 16px;
+        bottom: 16px;
+    }
+
+    @media screen and (max-width: 2200px) {
+        .index-module-3_wrap .item {
+            min-width: 400px;
+            max-width: 420px;
+        }
+    }
+
+    @media screen and (max-width: 1920px) {
+        .index-module-3_wrap .perfume-item {
+            font-size: 18px;
+        }
+
+        .index-module-3_wrap .desc {
+            font-size: 14px;
+        }
+    }
+
+    @media screen and (max-width: 1600px) {
+        .index-module-3_wrap .container .title-wrap .title {
+            font-size: 24px;
+        }
+
+        .index-module-3_wrap .perfume-item {
+            font-size: 16px;
+        }
+
+        .index-module-3_wrap .desc {
+            font-size: 12px;
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+        .index-module-3_wrap .perfume-item {
+            font-size: 14px;
+        }
+
+        .index-module-3_wrap .content {
+            width: 40%;
+        }
+    }
+
+    @media screen and (max-width: 1000px) {
+        .index-module-3_wrap .content {
+            width: 50%;
+        }
+    }
+
+    /* --- 移动端适配代码 --- */
+    @media screen and (max-width: 768px) {
+        .index-module-3_wrap .perfume-bgImg {
+            height: 100%;
+            min-height: 100vh;
+            object-fit: cover;
+        }
+
+        .index-module-3_wrap .container {
+            padding: 8% 5% 0;
+        }
+
+        .index-module-3_wrap .container .title-wrap {
+            align-items: center;
+        }
+
+        .index-module-3_wrap .container .title-wrap .title {
+            font-size: 20px;
+            max-width: 65%;
+            line-height: 1.2;
+        }
+
+        .index-module-3_wrap .container .title-wrap a {
+            padding: 4px 14px;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .index-module-3_wrap .content {
+            width: 100%;
+            min-height: auto;
+            margin-top: 55vh; /* 创造高度留白，贴合截图设计 */
+        }
+
+        .index-module-3_wrap .perfume-item {
+            font-size: 13px;
+            letter-spacing: 0;
+            margin-right: 14px;
+            margin-bottom: 8px;
+        }
+
+        .index-module-3_wrap .desc {
+            margin: 10px 0 30px;
+            font-size: 13px;
+            line-height: 1.5;
+            letter-spacing: 0;
+        }
+
+        .index-module-3_wrap .list-wrap {
+            margin-left: 18px;
+        }
+
+        {% comment %} .index-module-3_wrap .list {
+            padding: 0 0 40px 5%;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none; /* Firefox 隐藏滚动条 */
+        } {% endcomment %}
+
+        .index-module-3_wrap .list {
+            transform: translateX(0) !important;
+            padding: 0 5% 40px;
+            gap: 16px;
+        }
+
+        .index-module-3_wrap .list::-webkit-scrollbar {
+            display: none; /* Chrome/Safari 隐藏滚动条 */
+        }
+
+        .index-module-3_wrap .list:hover {
+            padding-left: 5%; /* 抹除桌面端的异常悬停推挤 */
+        }
+
+        {% comment %} .index-module-3_wrap .item {
+            min-width: 82vw;
+            max-width: 340px;
+            margin-right: 16px;
+            scroll-snap-align: start; /* 滑动吸附 */
+        } {% endcomment %}
+
+        /* 优化卡片布局 */
+        .index-module-3_wrap .item {
+            flex-shrink: 0; /* 防止卡片被挤压 */
+            cursor: pointer;
+            display: flex;
+            min-width: 360px;
+            background-color: rgba(255, 255, 255, 0.4);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px); /* 增加高级感 */
+        }
+
+        .index-module-3_wrap .shopImg {
+            width: 110px;
+            height: 110px;
+            margin-right: 15px;
+        }
+
+        .index-module-3_wrap .info {
+            padding: 15px 15px 15px 0;
+        }
+
+        .index-module-3_wrap .info .name {
+            font-size: 10px;
+        }
+
+        .index-module-3_wrap .perfume {
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        .index-module-3_wrap .price {
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .index-module-3_wrap .addImg {
+            width: 24px;
+            right: 12px;
+            bottom: 12px;
+        }
+    }
+</style>
+<div class="index-module-3_wrap">
+    {% comment %} <img src="https://maisonlouismarie.com/cdn/shop/files/Fragrance_Families.png?v=1759874547&width=4000" alt="" class="perfume-bgImg"> {% endcomment %}
+    {%- liquid
+        assign pc_width = 1608
+        assign phone_width = 1042
+        
+        if section.settings.image1
+            assign pc_height = pc_width | divided_by: section.settings.image1.aspect_ratio | round
+            assign phone_height = phone_width | divided_by: section.settings.image1.aspect_ratio | round
+        else
+            assign pc_height = 964
+            assign phone_height = 773
+        endif
+    -%}
+
+    <picture>
+        <source media="(max-width: 760px)" 
+            srcset="{{ section.settings.image1 | image_url: width: 828 }} 828w,
+                    {{ section.settings.image1 | image_url: width: 640 }} 640w"
+            width="{{ phone_width }}"
+            height="{{ phone_height }}">
+        
+        <source media="(min-width: 761px)" 
+            srcset="{{ section.settings.image1 | image_url: width: 1920 }} 1920w,
+                    {{ section.settings.image1 | image_url: width: 1440 }} 1440w,
+                    {{ section.settings.image1 | image_url: width: 1200 }} 1200w"
+            width="{{ pc_width }}"
+            height="{{ pc_height }}">
+        
+        <img src="{{ section.settings.image1 | image_url: width: 1920 }}" 
+            alt="{{ section.settings.image1.alt | escape }}" 
+            width="{{ pc_width }}"
+            height="{{ pc_height }}"
+            loading="lazy"
+            class="perfume-bgImg">
+    </picture>
+    <div class="container">
+        <div class="title-wrap">
+            <h2 class="title">{{ section.settings.title | default: 'EXPLORE OUR SCENTS' }}</h2>
+            <a href="{{ section.settings.link | default: '#' }}">{{ section.settings.btn_txt | default: 'SHOP ALL' }}</a>
+        </div>
+        <div class="content">
+            <div class="perfumes">
+                {% comment %} <div class="radius"></div> {% endcomment %}
+                {% if section.blocks.size > 0 %}
+                    {% for block in section.blocks %}
+                        <div class="perfume-item {% if forloop.first %}selected{% endif %}" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>{{ block.settings.title }}</div>
+                    {% endfor %}
+                {% endif %}
+            </div>
+            <div class="desc">
+                {% if section.blocks.size > 0 %}
+                    {% for block in section.blocks %}
+                        <div class="desc-item {% unless forloop.first %}hidden{% endunless %}" data-index="{{ forloop.index0 }}" style="{% unless forloop.first %}display:none;{% endunless %}">
+                            {{ block.settings.desc }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    <div class="list-wrap">
+        <div class="list" id="productList-{{ section.id }}">
+            {% if section.blocks.size > 0 %}
+                {% for block in section.blocks %}
+                    {% liquid
+                        assign collection = collections[block.settings.product_list]
+                    %}
+                    <div class="product-group" data-index="{{ forloop.index0 }}" style="{% if forloop.first %}display: contents;{% else %}display: none;{% endif %}">
+                        {% if collection.products != blank %}
+                            {% for product in collection.products %}
+                                {% for product in collection.products %}
+                                    {%- liquid
+                                        assign current_scent = block.settings.title | downcase
+                                        assign target_variant = product.selected_or_first_available_variant
+                                        
+                                        for variant in product.variants
+                                            assign variant_title = variant.title | downcase
+                                            if variant_title contains current_scent
+                                                assign target_variant = variant
+                                                break
+                                            endif
+                                        endfor
+                                    -%}
+                                    
+                                    <a href="{{ product.url }}?variant={{ target_variant.id }}" class="item">
+                                        {%- assign variant_image = target_variant.image | default: product.featured_image -%}
+                                        <img src="{{ variant_image | image_url: width: 300 }}" 
+                                            alt="{{ target_variant.title | escape }}" 
+                                            class="shopImg" 
+                                            loading="lazy"
+                                            width="150" height="150">
+                                        
+                                        <div class="info">
+                                            <div class="name">{{ product.title }}</div>
+                                            <div class="perfume dynamic-perfume-name">{{ block.settings.title }}</div>
+                                            <div class="price">
+                                                {% if target_variant.compare_at_price > target_variant.price %}
+                                                    <span class="original-price">{{ target_variant.compare_at_price | money }}</span>
+                                                {% endif %}
+                                                <span class="sale-price">{{ target_variant.price | money }}</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                {% endfor %}
+                            {% endfor %}
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<script>
+function initModule3Tabs() {
+    const sections = document.querySelectorAll('.index-module-3_wrap');
+    
+    sections.forEach(section => {
+        if (section.dataset.initialized) return;
+        section.dataset.initialized = 'true';
+
+        const list = section.querySelector('.list');
+        const tabs = section.querySelectorAll('.perfume-item');
+        const descItems = section.querySelectorAll('.desc-item');
+        const productGroups = section.querySelectorAll('.product-group');
+        
+        // --- 拖拽与点击冲突处理变量 ---
+        let isDown = false;
+        let startX;
+        let scrollLeftValue;
+        let isMoved = false; // 新增：判断是否发生了位移
+        let dragStartTime;
+        let moveDistance = 0; // 新增：记录位移
+
+        list.addEventListener('mousedown', (e) => {
+            isDown = true;
+            isMoved = false; // 按下时重置
+            moveDistance = 0; 
+            dragStartTime = Date.now();
+            list.style.cursor = 'grabbing';
+            startX = e.pageX - list.offsetLeft;
+            scrollLeftValue = list.scrollLeft;
+        });
+
+        list.addEventListener('mousemove', (e) => {
+            if (!isDown) return; 
+            const x = e.pageX - list.offsetLeft;
+            {% comment %} const walk = (x - startX) * 2;  {% endcomment %}
+            const walk = (x - startX);
+            
+            // 如果移动距离超过 5 像素，判定为拖拽而非点击
+            if (Math.abs(walk) > 5) {
+                isMoved = true;
+            }
+            
+            e.preventDefault();
+            {% comment %} list.scrollLeft = scrollLeftValue - walk; {% endcomment %}
+            moveDistance += Math.abs(walk); // 累加位移
+            list.scrollLeft = scrollLeftValue - walk * 2;
+        });
+
+        list.addEventListener('mouseup', (e) => {
+            isDown = false;
+            list.style.cursor = 'grab';
+
+            // 如果位移超过 10px 或按住时间超过 200ms，认为是在拖拽
+            const dragDuration = Date.now() - dragStartTime;
+            if (moveDistance > 10 || dragDuration > 200) {
+                // 给 list 添加一个临时类，用来拦截点击
+                list.classList.add('is-dragging');
+            } else {
+                list.classList.remove('is-dragging');
+            }
+        });
+
+        // 拦截 item 的点击事件：如果是拖拽引起的 mouseup，阻止跳转
+        const productItems = section.querySelectorAll('.item');
+        productItems.forEach(item => {
+            item.addEventListener('click', (e) => {
+                if (isMoved) {
+                    e.preventDefault(); // 阻止跳转
+                }
+                if (list.classList.contains('is-dragging')) {
+                    e.preventDefault(); // 阻止拖拽后的意外跳转
+                    list.classList.remove('is-dragging');
+                }
+            });
+        });
+
+        // --- Tab 切换逻辑 ---
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                tabs.forEach(t => t.classList.remove('selected'));
+                this.classList.add('selected');
+
+                const index = this.getAttribute('data-index');
+                const currentScentName = this.innerText; // 获取当前选中的香味名称
+                if (!index) return;
+
+                // 切换描述
+                descItems.forEach(desc => {
+                    desc.style.display = (desc.getAttribute('data-index') === index) ? 'block' : 'none';
+                });
+
+                // 切换产品组并更新香味 SKU 名称
+                productGroups.forEach(group => {
+                    if (group.getAttribute('data-index') === index) {
+                        group.style.display = 'contents';
+                        // 动态更新该组下所有 item 的香味显示
+                        const names = group.querySelectorAll('.dynamic-perfume-name');
+                        names.forEach(n => n.innerText = currentScentName);
+                    } else {
+                        group.style.display = 'none';
+                    }
+                });
+
+                if (list) {
+                    list.style.opacity = '0';
+                    setTimeout(() => {
+                        list.scrollTo({ left: 0 });
+                        list.style.opacity = '1';
+                    }, 200);
+                }
+            });
+        });
+    });
+}
+
+// 初始化
+document.addEventListener('DOMContentLoaded', initModule3Tabs);
+
+// Shopify 编辑器兼容处理
+if (window.Shopify && Shopify.designMode) {
+    document.addEventListener('shopify:section:load', initModule3Tabs);
+}
+{% comment %} function initModule3Tabs() {
+    const sections = document.querySelectorAll('.index-module-3_wrap');
+    
+    sections.forEach(section => {
+        // Prevent double initialization
+        if (section.dataset.initialized) return;
+        section.dataset.initialized = 'true';
+
+        const tabs = section.querySelectorAll('.perfume-item');
+        const descItems = section.querySelectorAll('.desc-item');
+        const productGroups = section.querySelectorAll('.product-group');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Remove 'selected' class from all tabs
+                tabs.forEach(t => t.classList.remove('selected'));
+                // Add 'selected' class to visually mark as active
+                this.classList.add('selected');
+
+                const index = this.getAttribute('data-index');
+                if (!index) return;
+
+                // Toggle visibility of descriptions
+                descItems.forEach(desc => {
+                    if (desc.getAttribute('data-index') === index) {
+                        desc.style.display = 'block';
+                        desc.classList.remove('hidden');
+                    } else {
+                        desc.style.display = 'none';
+                        desc.classList.add('hidden');
+                    }
+                });
+
+                // Toggle visibility of product lists
+                productGroups.forEach(group => {
+                    // Using 'contents' keeps items participating in container's flex layout seamlessly
+                    if (group.getAttribute('data-index') === index) {
+                        group.style.display = 'contents';
+                        group.classList.remove('hidden');
+                    } else {
+                        group.style.display = 'none';
+                        group.classList.add('hidden');
+                    }
+                });
+
+                // 在切换 Tab 的点击事件中补充这一句，可以防止内容切换时的视觉跳跃
+                const listContainer = section.querySelector('.list');
+                if (listContainer) {
+                    listContainer.style.opacity = '0';
+                    setTimeout(() => {
+                        listContainer.scrollTo({ left: 0 });
+                        listContainer.style.opacity = '1';
+                    }, 200);
+                }
+                
+                {% comment %} // Return to start of scroll container
+                const listContainer = section.querySelector('.list');
+                if (listContainer) {
+                    listContainer.scrollTo({ left: 0, behavior: 'smooth' });
+                } {% endcomment %}
+            });
+        });
+    });
+} {% endcomment %}
+
+// Initialize on standard page load
+document.addEventListener('DOMContentLoaded', initModule3Tabs);
+
+// Re-initialize safely in Shopify customize mode
+if (window.Shopify && Shopify.designMode) {
+    document.addEventListener('shopify:section:load', initModule3Tabs);
+}
+</script>
+
+{% schema %}
+{
+  "name": "202604-module3",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image1",
+      "label": "Background Image"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "EXPLORE OUR SCENTS"
+    },
+    {
+      "type": "text",
+      "id": "btn_txt",
+      "label": "Button Text",
+      "default": "SHOP ALL"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Button Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Scent Group",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Scent Name",
+          "default": "ROSE FREESIA OUD"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Scent Description",
+          "default": "A refined floral blend where rose and freesia meet deep oud."
+        },
+        {
+          "type": "collection",
+          "id": "product_list",
+          "label": "Products"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "202604-module3"
+    }
+  ]
+}
+{% endschema %}

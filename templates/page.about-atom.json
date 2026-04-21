@@ -1,0 +1,459 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_video_papWUk": {
+      "type": "custom-video",
+      "name": " custom-video",
+      "settings": {
+        "video-pc": "shopify://files/videos/2025 atomfresh-tvc-pc.1080.mp4",
+        "video-phone": "shopify://files/videos/2025 atomfresh-tvc-mb.1080.mp4",
+        "txt": "",
+        "link": "",
+        "textColor": "#262428"
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "narrow"
+      }
+    },
+    "custom_product_img_XJm6mA": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_About_us___1_1606e7fe-fcb2-4fdf-bc78-2d7723772b74.png",
+        "image-phone": "shopify://shop_images/ATOM_About_us___1_a0dd0952-0fbb-4d00-814b-3a3b8147a761.jpg",
+        "link": "",
+        "alt": "atomfresh Flavourless Deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_dHHTKF": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about-p.jpg",
+        "image-phone": "shopify://shop_images/about-m.jpg",
+        "link": "",
+        "alt": "atomfresh about",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "20px 0px 0px 0px"
+      }
+    },
+    "video_video_hero_YE4WfX": {
+      "type": "video--video-hero",
+      "disabled": true,
+      "settings": {
+        "video": "shopify://files/videos/AF III 30S DIR V3 压缩版 裁剪.mp4",
+        "url": "",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "fit",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 16,
+        "subheading--text-size": 12,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom-about-img": {
+      "type": "custom-about-img",
+      "blocks": {
+        "image_fT6Mxj": {
+          "type": "image",
+          "settings": {
+            "image2": "shopify://shop_images/20241115-114118_b109c057-4eae-4760-835b-acc6d3a758ab.jpg",
+            "image": "shopify://shop_images/20241115-150151.jpg",
+            "link": "https://www.atomfresh.com/collections/atom-fresh",
+            "title": "ATOMFRESH",
+            "title2": "Deodorant",
+            "richtext": "<p>ATOMFRESH empowers you to start each day with an elegant scent, creating a unique scent memory that ensures you leave a lasting, sophisticated impression in every interaction.</p>"
+          }
+        },
+        "image_exVqMd": {
+          "type": "image",
+          "settings": {
+            "image2": "shopify://shop_images/20241115-114054_77db7313-a6d1-4c59-b2cf-2b88fd476a51.jpg",
+            "image": "shopify://shop_images/ATOM_About_us_-11.png",
+            "link": "https://www.atomfresh.com/products/atomfresh-body-wash",
+            "title": "ATOMFRESH",
+            "title2": "Body Wash",
+            "richtext": "<p>Meticulously crafted, each product reflects a standard of excellence that aligns with the refined demands of urban living. It's about more than freshness; it's an elevated experience that enriches your daily life.</p>"
+          }
+        },
+        "image_dkgckT": {
+          "type": "image",
+          "settings": {
+            "image2": "shopify://shop_images/20241115-114105_650ecbb3-da54-4985-b469-f4b0d5a839aa.jpg",
+            "image": "shopify://shop_images/ATOM_About_us_-12.png",
+            "link": "shopify://products/flavourless-deodorant",
+            "title": "ATOMFRESH",
+            "title2": "test",
+            "richtext": "<p>ATOMFRESH is by your side, whether you're tackling the workday or unwinding afterward. Our products support your work-life balance, enhancing the essence of refined city living.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_fT6Mxj",
+        "image_exVqMd",
+        "image_dkgckT"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_product_img_L8AhRM": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241115-183250.jpg",
+        "image-phone": "shopify://shop_images/20241115-183256.jpg",
+        "link": "",
+        "alt": "AtomFresh  Life",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "image_gallery_QgbmtF": {
+      "type": "image--gallery",
+      "blocks": {
+        "image_zXWbGN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/10_749aae7b-a06a-46ab-8c9e-06fc62e5d5f2.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_icLAaj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/11_dc1f003f-c390-47b1-8a5e-4698b1f2a433.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_A3zeWz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/12_c2e212a0-370e-4f1f-a9a5-3c75ad63b8a7.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_zXWbGN",
+        "image_icLAaj",
+        "image_A3zeWz"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "",
+        "richtext": "",
+        "remove-spacing": true,
+        "full-width": true,
+        "section-width": "content",
+        "content-position": "hide"
+      }
+    },
+    "custom_product_img_fCKLaa": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241121-154643.jpg",
+        "image-phone": "shopify://shop_images/ATOM_About_us___1_8_a201334d-3bb0-4514-addb-75e949230ff0.jpg",
+        "link": "",
+        "alt": "AtomFresh store",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_7jREFK": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_About_us___1_5_2ed36962-e715-4e38-8dc4-bc98459202ac.png",
+        "image-phone": "shopify://shop_images/20241115-152814.jpg",
+        "link": "",
+        "alt": "AtomFresh list of scents",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "image_slideshow_VN4txW": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_Yi4c8w": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_Yi4c8w"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "17177271585fc20544": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_product_img_wa6daJ": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc_23b56f56-6a0d-4410-b5e1-17e92790a6f1.jpg",
+        "image-phone": "shopify://shop_images/100_FRESHNESS_GUARANTEE_1_5af2c5bb-bd3b-4f23-ac30-304f8db2a757.jpg",
+        "link": "shopify://collections/bestsellers",
+        "alt": "Atomfresh About",
+        "margin": "0px 0px 20px 0px",
+        "margin-m": "0px 0px 50px 0px"
+      }
+    },
+    "custom_product_img_EHeWAe": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__1_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_1_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_aHMK4m": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__2_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_2_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_MMbXKk": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__3_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_3_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_nJXQgq": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__4_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_4_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_HEEfX9": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__5_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_5_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_X6UAcX": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__6_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_6_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_agxmck": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/about_us__7_pc.jpg",
+        "image-phone": "shopify://shop_images/about_us_7_m.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom-about-img2": {
+      "type": "custom-about-img2",
+      "blocks": {
+        "image_fT6Mxj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_About_us_-13_058e1b97-597b-4d25-85fb-6a61d282e974.png",
+            "link": "https://www.atomfresh.com/collections/atom-fresh",
+            "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+          }
+        },
+        "image_exVqMd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_About_us_-14_578dfb5c-97e1-4103-a25d-7e58e31c3967.png",
+            "link": "https://www.atomfresh.com/products/atomfresh-body-wash",
+            "richtext": "<p>ATOM FRESH empowers youto start each day with an elegantscent, creating a unique scentmemory that ensures you leave alasting, sophisticated impressionin every interaetion.</p>"
+          }
+        },
+        "image_dkgckT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_About_us_-15_0d50da0b-6d32-4818-b66c-4ca966888542.png",
+            "link": "shopify://products/flavourless-deodorant",
+            "richtext": "<p>ATOM FRESH empowers youto start each day with an elegantscent, creating a unique scentmemory that ensures you leave alasting, sophisticated impressionin every interaetion.</p>"
+          }
+        },
+        "image_Hje6NR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_About_us_-16_2f11dd22-d8ae-4811-a4e0-c0ac7edfc32f.png",
+            "link": "",
+            "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+          }
+        },
+        "image_qAUQNX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_About_us_-17_acc0a305-256b-44d6-ad6a-042b8db00456.png",
+            "link": "",
+            "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_fT6Mxj",
+        "image_exVqMd",
+        "image_dkgckT",
+        "image_Hje6NR",
+        "image_qAUQNX"
+      ],
+      "settings": {
+        "title": "FIND YOUR BALANCEWITH ATOM FRESH NOW",
+        "richtext": "<p>Whether you're powering through the demands of the workday or unwinding inyour personal time, ATÃM FRESH is your ally in maintaining a sense of poise andpresence, Discover the essence of scent confidence with us.</p>"
+      }
+    }
+  },
+  "order": [
+    "custom_video_papWUk",
+    "main",
+    "custom_product_img_XJm6mA",
+    "custom_product_img_dHHTKF",
+    "video_video_hero_YE4WfX",
+    "custom-about-img",
+    "custom_product_img_L8AhRM",
+    "image_gallery_QgbmtF",
+    "custom_product_img_fCKLaa",
+    "custom_product_img_7jREFK",
+    "image_slideshow_VN4txW",
+    "17177271585fc20544",
+    "custom_product_img_wa6daJ",
+    "custom_product_img_EHeWAe",
+    "custom_product_img_aHMK4m",
+    "custom_product_img_MMbXKk",
+    "custom_product_img_nJXQgq",
+    "custom_product_img_HEEfX9",
+    "custom_product_img_X6UAcX",
+    "custom_product_img_agxmck",
+    "custom-about-img2"
+  ]
+}

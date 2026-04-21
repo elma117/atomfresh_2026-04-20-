@@ -1,0 +1,890 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_video_Ae7KrU": {
+      "settings": {
+        "txt": "",
+        "video-pc": "shopify:\/\/files\/videos\/首页视频压缩版.mp4",
+        "video-phone": "shopify:\/\/files\/videos\/首页视频压缩版.mp4",
+        "link": "",
+        "textColor": "#262428"
+      },
+      "disabled": true,
+      "type": "custom-video"
+    },
+    "custom_index_section2_78TxMT": {
+      "settings": {
+        "link": "",
+        "alt": "",
+        "title": "shop by category"
+      },
+      "blocks": {
+        "image_picker_WX6qBG": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index02-pc-20260207-1707.jpg",
+            "link": "shopify:\/\/collections\/body-care",
+            "image-phone": "shopify:\/\/shop_images\/index02-phone-20260207-1707.jpg",
+            "title": "SHOP BODY CARE"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_jbt4Tt": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index01-pc-20260207.jpg",
+            "link": "shopify:\/\/collections\/deodorants",
+            "image-phone": "shopify:\/\/shop_images\/index01-phone-20260207-1654.jpg",
+            "title": "SHOP DEODORANT"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_ypY9nn": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index-20250205_1.jpg",
+            "link": "shopify:\/\/collections\/multi-flavor-set",
+            "image-phone": "shopify:\/\/shop_images\/index-phone-20260205_1__jpg.jpg",
+            "title": "SHOP SETS"
+          },
+          "type": "image_picker"
+        }
+      },
+      "type": "custom-index-section2",
+      "block_order": [
+        "image_picker_jbt4Tt",
+        "image_picker_WX6qBG",
+        "image_picker_ypY9nn"
+      ]
+    },
+    "custom_banner_swiper_Y3UKN3": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "subTitle": "Essential & Intentional. Reset this Black Friday.",
+        "link": "shopify:\/\/pages\/black-friday-2025",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "title": "BACK TO CLARITY",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "blocks": {
+        "image_picker_yCXmfT": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index_banner_pc_20251203-01.jpg",
+            "link": "",
+            "image-phone": "shopify:\/\/shop_images\/index_banner_mobile_2025-12-3-1.jpg",
+            "title": "AtomFresh Deodorant"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_KcNK7d": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index_banner_pc_20251203-04.jpg",
+            "link": "",
+            "image-phone": "shopify:\/\/shop_images\/index_banner_mobile_20251203-4.jpg",
+            "title": "AtomFresh Deodorant"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_7k8T4k": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index_banner_pc_20251203-02.jpg",
+            "link": "",
+            "image-phone": "shopify:\/\/shop_images\/index_banner_mobile_20251203-2.jpg",
+            "title": "AtomFresh Deodorant"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_JAjAPR": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index_banner_pc_20251203-03.jpg",
+            "link": "",
+            "image-phone": "shopify:\/\/shop_images\/index_banner_mobile_20251203-3.jpg",
+            "title": "AtomFresh Deodorant"
+          },
+          "type": "image_picker"
+        }
+      },
+      "name": "custom-banner-swpier",
+      "disabled": true,
+      "type": "custom-banner-swiper",
+      "block_order": [
+        "image_picker_yCXmfT",
+        "image_picker_7k8T4k",
+        "image_picker_JAjAPR",
+        "image_picker_KcNK7d"
+      ]
+    },
+    "custom_block3_gh4gyJ": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/20260207-152731.jpg",
+        "image-phone": "shopify:\/\/shop_images\/index-banner-phone-20260207.jpg",
+        "link": "https:\/\/www.atomfresh.com\/products\/mini-deodorant-deluxe-set",
+        "title1": "A Touch of Spring",
+        "title2": "Wrapped in Delight",
+        "subTitle-mobile": "The deluxe mini set invites you to explore all scents for a joyful moment of spring.",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "subTitle-pc": "The deluxe mini set invites you to explore all scents for a joyful moment of spring.",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "name": "custom-block3",
+      "type": "custom-block3"
+    },
+    "custom_product_item_zhm9DU": {
+      "settings": {
+        "richtext": "",
+        "collection": "urban-style",
+        "title": "Best  Sellers"
+      },
+      "custom_css": [],
+      "type": "custom-product-item"
+    },
+    "custom_index_section2_AAxjww": {
+      "settings": {
+        "link": "",
+        "alt": "",
+        "title": "Shop by Categories"
+      },
+      "blocks": {
+        "image_picker_khiWdP": {
+          "settings": {
+            "link": "shopify:\/\/collections\/multi-flavor-set",
+            "title": ""
+          },
+          "type": "image_picker"
+        },
+        "image_picker_aBExDb": {
+          "settings": {
+            "link": "shopify:\/\/collections\/deodorants",
+            "title": ""
+          },
+          "type": "image_picker"
+        },
+        "image_picker_j8Mhb8": {
+          "settings": {
+            "link": "shopify:\/\/collections\/body-care",
+            "title": ""
+          },
+          "type": "image_picker"
+        }
+      },
+      "disabled": true,
+      "type": "custom-index-section2",
+      "block_order": [
+        "image_picker_aBExDb",
+        "image_picker_khiWdP",
+        "image_picker_j8Mhb8"
+      ]
+    },
+    "video_video_hero_U3rxYA": {
+      "settings": {
+        "mobileHeight": "450",
+        "button-background": "#20362a",
+        "link": "https:\/\/www.atomfreshlab.com\/collections\/scents",
+        "button-text": "#ffffff",
+        "video": "shopify:\/\/files\/videos\/首页视频压缩版.mp4",
+        "desktopHeight": "fullscreen",
+        "title": "",
+        "textColor": "#ffffff",
+        "url": "",
+        "subheading--text-size": 18,
+        "textAlignment": "bottom-left",
+        "heading--text-size": 40,
+        "button_label": "",
+        "subheading": "",
+        "textShadow": false
+      },
+      "disabled": true,
+      "custom_css": [
+        ".hero-video--media video {width: 100%; height: 100% !important;}"
+      ],
+      "type": "video--video-hero"
+    },
+    "custom_product_img_QtUygW": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/20241121-151850.jpg",
+        "image-phone": "shopify:\/\/shop_images\/20241121-151844.jpg",
+        "link": "",
+        "alt": "atomfresh Sea Breeze Deodorant",
+        "title": "",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "disabled": true,
+      "type": "custom-product-img"
+    },
+    "custom-home-img": {
+      "settings": {},
+      "blocks": {
+        "image_exVqMd": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20241111-145813_ffc3830f-35f5-415c-a0b4-73eb45f5dc06.jpg",
+            "link": "shopify:\/\/products\/body-wash",
+            "alt": "atomfresh body wash",
+            "title2": "Body Wash",
+            "title": "ATOMFRESH",
+            "image2": "shopify:\/\/shop_images\/20241112-162153.png"
+          },
+          "type": "image"
+        },
+        "image_fT6Mxj": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20241111-145807_98b48aa7-e649-4af9-a189-641371d9d285.jpg",
+            "link": "shopify:\/\/products\/natural-deodorant-balm",
+            "alt": "ATOMFRESH body",
+            "title2": "Deodorant",
+            "title": "ATOMFRESH",
+            "image2": "shopify:\/\/shop_images\/20241112-162153.png"
+          },
+          "type": "image"
+        }
+      },
+      "disabled": true,
+      "type": "custom-home-img",
+      "block_order": [
+        "image_fT6Mxj",
+        "image_exVqMd"
+      ]
+    },
+    "custom_product_img_bXwjr8": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/s-ingredient-banner-pc.jpg",
+        "image-phone": "shopify:\/\/shop_images\/s-ingredient-banner-m.jpg",
+        "link": "",
+        "alt": "AtomFresh Deodorant",
+        "title": "",
+        "margin-m": "-4px 0px 0px 0px"
+      },
+      "type": "custom-product-img"
+    },
+    "custom_index_section2_DdkeNJ": {
+      "settings": {
+        "link": "",
+        "alt": "",
+        "title": "Text details"
+      },
+      "blocks": {
+        "image_picker_bBEUPQ": {
+          "settings": {
+            "link": "",
+            "title": "Text details"
+          },
+          "type": "image_picker"
+        }
+      },
+      "disabled": true,
+      "type": "custom-index-section2",
+      "block_order": [
+        "image_picker_bBEUPQ"
+      ]
+    },
+    "953071604839701493": {
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "232d1fe3-0d71-433d-b078-89a8be49dc00": {
+          "settings": {},
+          "disabled": true,
+          "type": "shopify:\/\/apps\/dadao-product-reviews\/blocks\/featured-reviews\/3cc4253a-05eb-4164-8778-b76d83ce00cc"
+        }
+      },
+      "disabled": true,
+      "type": "apps",
+      "block_order": [
+        "232d1fe3-0d71-433d-b078-89a8be49dc00"
+      ]
+    },
+    "946311366572841174": {
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "c6b6223f-d32c-447b-91df-25457b3d6586": {
+          "settings": {},
+          "disabled": true,
+          "type": "shopify:\/\/apps\/dadao-product-reviews\/blocks\/featured-fixed-reviews\/3cc4253a-05eb-4164-8778-b76d83ce00cc"
+        }
+      },
+      "disabled": true,
+      "type": "apps",
+      "block_order": [
+        "c6b6223f-d32c-447b-91df-25457b3d6586"
+      ]
+    },
+    "custom_product_img_LjqVnp": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/atom_-04_1a6a7f9a-f1d3-41b7-950f-627937330cf0.jpg",
+        "image-phone": "shopify:\/\/shop_images\/atom_-27_f8c4961e-9f9e-4fa1-8683-81d473776c52.jpg",
+        "link": "https:\/\/www.atomfresh.com\/pages\/about",
+        "alt": "atomfresh deodorant",
+        "title": "",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "disabled": true,
+      "type": "custom-product-img"
+    },
+    "custom_index_swiper2_PqW3RH": {
+      "settings": {
+        "btn_text_color": "#ffffff",
+        "margin": "0px 0px 0px 0px",
+        "btn_bg_color": "rgba(0,0,0,0)",
+        "button_animation": true,
+        "subTitle2_mobile": "Text details",
+        "link": "",
+        "subTitle_pc": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "title": "Text details",
+        "subTitle_mobile": "Text details",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "blocks": {
+        "title_in_center_C4xfc9": {
+          "settings": {
+            "btn_text_color": "#ffffff",
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "button_animation": true,
+            "subTitle2_mobile": "ones & yourself",
+            "image-pc": "shopify:\/\/shop_images\/banner_20251212_pc_02.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner_20251212_mobile_02.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+            "title1": "SHARE CARE",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "title2": "SPREAD JOY",
+            "subTitle_mobile": "Unwrap luxury for important"
+          },
+          "disabled": true,
+          "type": "title_in_center"
+        },
+        "title_in_left_KzQGNg": {
+          "settings": {
+            "btn_bg_color": "#ffffff",
+            "button_animation": false,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/banner-index-20251213-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner_20251212_mobile.jpg",
+            "link": "shopify:\/\/pages\/gift-guide",
+            "title1": "",
+            "title2": "",
+            "title_mobile": "Text details",
+            "subTitle_mobile": "Your guide to small gifts, big smiles, and treasured memories.",
+            "btn_text_color": "#333333",
+            "subTitle_pc": "Your guide to small gifts, big smiles,and treasured memories.",
+            "subTitle_size_mobile": 15
+          },
+          "type": "title_in_left"
+        },
+        "title_in_center_qLeaEF": {
+          "settings": {
+            "btn_text_color": "#ffffff",
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "button_animation": true,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/20251222-banner-02-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20251222-banner-02-mobile.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+            "title1": "SHARE CARE",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "title2": "SPREAD JOY",
+            "subTitle_mobile": "Unwrap luxury for important ones & yourself"
+          },
+          "type": "title_in_center"
+        }
+      },
+      "name": "custom-index-swiper2",
+      "disabled": true,
+      "type": "custom-index-swiper2",
+      "block_order": [
+        "title_in_center_qLeaEF",
+        "title_in_left_KzQGNg",
+        "title_in_center_C4xfc9"
+      ]
+    },
+    "custom_index_swiper_6pyyRn": {
+      "settings": {
+        "btn_text_color": "#333333",
+        "margin": "0px 0px 0px 0px",
+        "btn_bg_color": "#ffffff",
+        "button_animation": false,
+        "subTitle2_mobile": "ones & yourself",
+        "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+        "subTitle_pc": "Unwrap luxury for important ones & yourself",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "title": "SHARE CARE, SPREAD JOY",
+        "subTitle_mobile": "Unwrap luxury for important",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "blocks": {
+        "image_yMD3Nj": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/banner-20251211-pc-02.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner-20251211-mobile-02.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+            "title": "DESIGNED TO GIVE"
+          },
+          "type": "image"
+        },
+        "image_KWCE9h": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/20251203-index-banner-new-pc.webp",
+            "image-phone": "shopify:\/\/shop_images\/20251203-index-banner-mobile.webp",
+            "link": "",
+            "title": "AtomFresh"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_RNjcez": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/mini_banner-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/mini_banner-mb.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/mini-deodorant-starter-set",
+            "title": "Mini Deodorant Starter Set"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_WAXjMB": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/blackfriday-home-banner-pc024.jpg",
+            "image-phone": "shopify:\/\/shop_images\/blackfriday-home-banner-phone024.jpg",
+            "link": "shopify:\/\/products\/body-care-duo",
+            "title": "Sweet Jam Jasmine"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_KVQjdG": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/Halloween-PC.jpg",
+            "image-phone": "shopify:\/\/shop_images\/Halloween-MB.jpg",
+            "link": "shopify:\/\/collections\/bestsellers",
+            "title": "Halloween"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_DqAEWz": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/index-banner-pc-20251120.jpg",
+            "image-phone": "shopify:\/\/shop_images\/index-banner-phone-20251120-new.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/early-black-friday-sales",
+            "title": ""
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_Pm7apk": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/blackfriday-home-banner-pc011.jpg",
+            "image-phone": "shopify:\/\/shop_images\/blackfriday-home-banner-phone011.jpg",
+            "link": "shopify:\/\/pages\/black-friday-2025",
+            "title": "Back To Clarity"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_9KFpwe": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/20251015-190008.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20251015-190921.jpg",
+            "link": "shopify:\/\/products\/natural-hand-lotion",
+            "title": "Hand Lotion"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_KjEiTF": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/20250923-101114.png",
+            "image-phone": "shopify:\/\/shop_images\/brand-m-1.jpg",
+            "link": "shopify:\/\/products\/body-care-deodorant-trio-set",
+            "title": "Daily Body Trio"
+          },
+          "disabled": true,
+          "type": "image"
+        },
+        "image_YgEhLk": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/banner_20251211_pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner-20251211-mobile-01.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/gift-sets",
+            "title": "GIFTS THAT WHISPER JOY"
+          },
+          "type": "image"
+        }
+      },
+      "disabled": true,
+      "custom_css": [
+        ".desc-wrap {justify-content: flex-start;}",
+        ".desc-content {margin-left: calc(5% - 10px); align-items: flex-start;}"
+      ],
+      "type": "custom-index-swiper",
+      "block_order": [
+        "image_YgEhLk",
+        "image_yMD3Nj",
+        "image_KWCE9h",
+        "image_DqAEWz",
+        "image_Pm7apk",
+        "image_WAXjMB",
+        "image_KVQjdG",
+        "image_9KFpwe",
+        "image_KjEiTF",
+        "image_RNjcez"
+      ]
+    },
+    "custom_product_img_QfUQiB": {
+      "settings": {
+        "margin": "0px 0px 100px 0px",
+        "image-pc": "shopify:\/\/shop_images\/20250910-105932.jpg",
+        "image-phone": "shopify:\/\/shop_images\/web-foot-1-m.jpg",
+        "link": "shopify:\/\/products\/shower-care-deodorant-set",
+        "alt": "AtomFresh Deodorant",
+        "title": "",
+        "margin-m": "0px 0px 50px 0px"
+      },
+      "disabled": true,
+      "type": "custom-product-img"
+    },
+    "custom_block1_jmwRNC": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "subTitle": "Cleanse. Hydrate. Glow - the golden duo your skin will love.",
+        "image-pc": "shopify:\/\/shop_images\/20251222-block1-pc.jpg",
+        "image-phone": "shopify:\/\/shop_images\/20251222-block1-mobile.jpg",
+        "link": "shopify:\/\/products\/body-care-duo",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "title": "SWEET JAM JASMINE·FINALLY HERE.",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "name": " custom-block1",
+      "disabled": true,
+      "type": "custom-block1"
+    },
+    "text_rich_text_eHeJHX": {
+      "settings": {
+        "text_alignment_mobile": "left",
+        "section_width": "full-width",
+        "colors": "white",
+        "text_alignment_desktop": "left"
+      },
+      "blocks": {
+        "richtext_LdMhDy": {
+          "settings": {
+            "text_size": 14,
+            "text": "<p>Simply apply 2-3 strokes under your armpit for an amazing scent that keeps you feeling confident and refreshed all day. Experience long-lasting freshness with every application!<\/p>"
+          },
+          "type": "richtext"
+        },
+        "heading_B8jMEW": {
+          "settings": {
+            "heading": "Discover the ultimate freshness with ATOM deodorant"
+          },
+          "type": "heading"
+        }
+      },
+      "disabled": true,
+      "type": "text--rich-text",
+      "block_order": [
+        "heading_B8jMEW",
+        "richtext_LdMhDy"
+      ]
+    },
+    "custom_product_img_KB6Xdi": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/atom_-06_346e9313-d8f9-4cbb-b377-4715e91914c8.jpg",
+        "image-phone": "shopify:\/\/shop_images\/20241114-181832_3c5a96a0-e81c-4c81-abca-baeaef338868.jpg",
+        "link": "",
+        "alt": "atomfresh Oriental Tea Deodorant",
+        "title": "",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "disabled": true,
+      "type": "custom-product-img"
+    },
+    "743195527702268724": {
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "2b5c7c61-5973-40fe-8273-50a8dc634b7c": {
+          "settings": {},
+          "disabled": true,
+          "type": "shopify:\/\/apps\/dadao-product-reviews\/blocks\/kol-reviews\/3cc4253a-05eb-4164-8778-b76d83ce00cc"
+        }
+      },
+      "disabled": true,
+      "type": "apps",
+      "block_order": [
+        "2b5c7c61-5973-40fe-8273-50a8dc634b7c"
+      ]
+    },
+    "custom_index_swiper2_DimUgt": {
+      "settings": {
+        "btn_text_color": "#ffffff",
+        "margin": "0px 0px 0px 0px",
+        "btn_bg_color": "rgba(0,0,0,0)",
+        "button_animation": true,
+        "subTitle2_mobile": "Text details",
+        "link": "",
+        "subTitle_pc": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "title": "Text details",
+        "subTitle_mobile": "Text details",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "blocks": {
+        "title_in_center_HkMiPQ": {
+          "settings": {
+            "btn_text_color": "#ffffff",
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "button_animation": true,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/20251222-banner-02-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20251222-banner-02-mobile.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+            "title1": "SHARE CARE",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "title2": "SPREAD JOY",
+            "subTitle_mobile": "Unwrap luxury for important ones & yourself"
+          },
+          "disabled": true,
+          "type": "title_in_center"
+        },
+        "title_in_left_wAgWPd": {
+          "settings": {
+            "btn_bg_color": "#ffffff",
+            "button_animation": false,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/banner-index-20251213-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner_20251212_mobile.jpg",
+            "link": "shopify:\/\/pages\/gift-guide",
+            "title1": "",
+            "title2": "",
+            "title_mobile": "Text details",
+            "subTitle_mobile": "Your guide to small gifts, big smiles, and treasured memories.",
+            "btn_text_color": "#333333",
+            "subTitle_pc": "Your guide to small gifts, big smiles,and treasured memories.",
+            "subTitle_size_mobile": 15
+          },
+          "disabled": true,
+          "type": "title_in_left"
+        },
+        "title_in_center_tDJb8r": {
+          "settings": {
+            "btn_text_color": "#ffffff",
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "button_animation": true,
+            "subTitle2_mobile": "ones & yourself",
+            "image-pc": "shopify:\/\/shop_images\/banner_20251212_pc_02.jpg",
+            "image-phone": "shopify:\/\/shop_images\/banner_20251212_mobile_02.jpg",
+            "link": "https:\/\/www.atomfresh.com\/collections\/holiday-cheer",
+            "title1": "SHARE CARE",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "title2": "SPREAD JOY",
+            "subTitle_mobile": "Unwrap luxury for important"
+          },
+          "disabled": true,
+          "type": "title_in_center"
+        },
+        "title_in_left_gMMfYU": {
+          "settings": {
+            "btn_bg_color": "#000000",
+            "button_animation": true,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/20260106-banner-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20260106-banner-mobile.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/deluxe-body-duo",
+            "title1": "",
+            "title2": "",
+            "title_mobile": "STEP INTOTHE NEW YEAR SOFTLY",
+            "subTitle_mobile": "Refined Cleanse To Care, Finished With Deodorant Cream.",
+            "btn_text_color": "#ffffff",
+            "subTitle_pc": "Refined Cleanse To Care, Finished With Deodorant Cream.",
+            "subTitle_size_mobile": 15
+          },
+          "disabled": true,
+          "type": "title_in_left"
+        },
+        "title_in_right_LH4zgD": {
+          "settings": {
+            "btn_text_color": "#ffffff",
+            "btn_bg_color": "#000000",
+            "button_animation": true,
+            "title1_mobile": "Confidence Starts With",
+            "image-pc": "shopify:\/\/shop_images\/20260306-190842-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20260306-190847-phone.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/natural-deodorant-balm",
+            "subTitle_pc": "Happy Women’s Day.",
+            "subTitle_size_mobile": 15,
+            "title2_mobile": "Feeling Fresh",
+            "title": "Confidence Starts With Feeling Fresh",
+            "subTitle_mobile": "Happy Women’s Day."
+          },
+          "disabled": true,
+          "type": "title_in_right"
+        },
+        "title_in_left_fPWBDE": {
+          "settings": {
+            "btn_bg_color": "#ffffff",
+            "button_animation": false,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/index-banner-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/index-banner-phone.jpg",
+            "link": "shopify:\/\/pages\/spring-event",
+            "title1": "Spring Awakens",
+            "title2": "Freshness Blooms",
+            "title_mobile": "Spring Awakens, Freshness Blooms",
+            "subTitle_mobile": "The scent of zesty citrus sage lifts your spirits, and whispers the magic of spring in your daily rituals.",
+            "btn_text_color": "#000000",
+            "subTitle_pc": "The scent of zesty citrus sage lifts your spirits, and whispers the magic of spring in your daily rituals.",
+            "subTitle_size_mobile": 15
+          },
+          "type": "title_in_left"
+        },
+        "title_in_left_HrDnie": {
+          "settings": {
+            "btn_bg_color": "#000000",
+            "button_animation": true,
+            "subTitle2_mobile": "",
+            "image-pc": "shopify:\/\/shop_images\/20251229-banner-pc.jpg",
+            "image-phone": "shopify:\/\/shop_images\/20251229-banner-mobile.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/body-care-duo",
+            "title1": "",
+            "title2": "",
+            "title_mobile": "STEP INTO THENEW YEAR SOFTLY",
+            "subTitle_mobile": "Complete Your Body Care Ritual with Deodorant Cream Gently elevate your daily rituals.",
+            "btn_text_color": "#ffffff",
+            "subTitle_pc": "Complete Your Body Care Ritual with Deodorant Cream Gently elevate your daily rituals.",
+            "subTitle_size_mobile": 15
+          },
+          "disabled": true,
+          "type": "title_in_left"
+        }
+      },
+      "name": "custom-index-swiper2",
+      "type": "custom-index-swiper2",
+      "block_order": [
+        "title_in_left_fPWBDE",
+        "title_in_right_LH4zgD",
+        "title_in_left_gMMfYU",
+        "title_in_left_wAgWPd",
+        "title_in_left_HrDnie",
+        "title_in_center_HkMiPQ",
+        "title_in_center_tDJb8r"
+      ]
+    },
+    "custom_block2_7jn7yK": {
+      "settings": {
+        "margin": "0px 0px 0px 0px",
+        "image-pc": "shopify:\/\/shop_images\/luxe-20251212-pc.jpg",
+        "image-phone": "shopify:\/\/shop_images\/luxe-20251212-mobile.jpg",
+        "link": "shopify:\/\/products\/luxe-glow-gift-box",
+        "subTitle-mobile": "Brighten Her Holidays with Warmth, Love, and Festive Charm in One Refined Set.",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions<\/p>",
+        "subTitle-pc": "Brighten Her Holidays with Warmth, Love, and<br>Festive Charm in One Refined Set.",
+        "title": "LUXE GLOW GIFT BOX",
+        "margin-m": "0px 0px 0px 0px"
+      },
+      "name": "custom-block2",
+      "disabled": true,
+      "type": "custom-block2"
+    },
+    "custom_index_section3_wYbbVP": {
+      "settings": {
+        "link": "",
+        "alt": "",
+        "title": "Discover Our  Scent"
+      },
+      "blocks": {
+        "image_picker_bRexE8": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/new_comfy_woody_banner_bb38f125-cc8f-4854-9911-596be781ecff.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/shop-by-comfy-woody",
+            "image-phone": "shopify:\/\/shop_images\/new_comfy_woody_banner_bb38f125-cc8f-4854-9911-596be781ecff.jpg",
+            "title": "COMFY WOODY"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_nWTVpg": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/20251103-112222.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/shop-by-zesty",
+            "image-phone": "shopify:\/\/shop_images\/20251103-112222.jpg",
+            "title": "ZESTY CITRUS SAGE"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_itNgjh": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/new_rose_banner_6d139462-9883-451f-9e7c-bacaa35ab3bb.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/rose",
+            "image-phone": "shopify:\/\/shop_images\/new_rose_banner_6d139462-9883-451f-9e7c-bacaa35ab3bb.jpg",
+            "title": "ROSE FREESIA OUD"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_PDKrcQ": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/new_sweet_scent_banner_8cc0da4d-c514-40e6-b6c5-10463b374111.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/shop-by-sweet-jam-jasmine",
+            "image-phone": "shopify:\/\/shop_images\/new_sweet_scent_banner_8cc0da4d-c514-40e6-b6c5-10463b374111.jpg",
+            "title": "SWEET JAM JASMINE"
+          },
+          "type": "image_picker"
+        },
+        "image_picker_kBCh3M": {
+          "settings": {
+            "image-pc": "shopify:\/\/shop_images\/new_ocean_breeze_banner_9d15bcc8-6c5e-4e8c-90f2-1a274496269e.jpg",
+            "link": "https:\/\/www.atomfresh.com\/products\/marine",
+            "image-phone": "shopify:\/\/shop_images\/new_ocean_breeze_banner_9d15bcc8-6c5e-4e8c-90f2-1a274496269e.jpg",
+            "title": "OCEAN BREEZE"
+          },
+          "type": "image_picker"
+        }
+      },
+      "type": "custom-index-section3",
+      "block_order": [
+        "image_picker_itNgjh",
+        "image_picker_kBCh3M",
+        "image_picker_bRexE8",
+        "image_picker_PDKrcQ",
+        "image_picker_nWTVpg"
+      ]
+    }
+  },
+  "order": [
+    "custom_banner_swiper_Y3UKN3",
+    "custom_index_swiper2_PqW3RH",
+    "custom_index_swiper2_DimUgt",
+    "custom_index_swiper_6pyyRn",
+    "custom_video_Ae7KrU",
+    "video_video_hero_U3rxYA",
+    "custom_product_img_bXwjr8",
+    "custom_product_item_zhm9DU",
+    "custom_product_img_QtUygW",
+    "custom_index_section2_78TxMT",
+    "custom_index_section2_AAxjww",
+    "custom-home-img",
+    "custom_product_img_LjqVnp",
+    "custom_block1_jmwRNC",
+    "custom_index_section3_wYbbVP",
+    "custom_product_img_KB6Xdi",
+    "custom_product_img_QfUQiB",
+    "text_rich_text_eHeJHX",
+    "custom_index_section2_DdkeNJ",
+    "953071604839701493",
+    "946311366572841174",
+    "743195527702268724",
+    "custom_block2_7jn7yK",
+    "custom_block3_gh4gyJ"
+  ]
+}

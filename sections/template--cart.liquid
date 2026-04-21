@@ -1,0 +1,634 @@
+<!-- /templates/cart.liquid -->
+{% comment %}
+
+  For info on test orders:
+    - General http://docs.shopify.com/manual/your-store/orders/test-orders
+    - Shopify Payments - http://docs.shopify.com/manual/more/shopify-payments/testing-shopify-payments
+
+    - V1.0
+    - 未修改版本
+
+    - V2.0
+    - 新增移动端的样式调整
+    - 新增PC和移动端数量同步
+
+    - V3.0
+    - 修改了PC端样式字体样式
+    - 金额并排显示
+    - 移动端单个商品添加原价
+    - 修复总原价重复计算问题
+
+{% endcomment %}
+
+{% comment %} Leon 2026-1-7 {% endcomment %}
+<style>
+    {% comment %} Leon 2026-1-9 {% endcomment %}
+    form.cart.table-wrap span.price-line-through.sale-price, form span.discount--sale-color.discount--line-through {
+        color: #000000;
+        opacity: 0.7;
+    }
+
+    form.cart.table-wrap .standalone-icon--wrapper:not(.icon-no-padding) {
+        margin: 0 !important;
+        padding: 0;
+        min-height: 25px !important;
+        border: 1px solid rgba(0, 0, 0, .1);
+        height: 25px;
+        border-top: 0;
+        border-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    form.cart.table-wrap .js-qty input {
+        min-height: 25px !important;
+        height: 25px;
+        border: 1px solid rgba(0, 0, 0, .1);
+        border-left: 0;
+        border-right: 0;
+        font-size: 14px;
+    }
+
+    form.cart.table-wrap svg.flex-full {
+        margin: 0;
+        min-width: 15px;
+        min-height: 15px;
+    }
+
+    form.cart.table-wrap ul.order-discount--cart-list.discount--sale-color {
+        {% comment %} display: none; {% endcomment %}
+         color: #000;
+    }
+
+    .cart-mobile-cards {
+        display: none;
+    }
+
+    form.cart.table-wrap .btn-wrapper-default .btn {
+        width: 35%;
+        white-space: nowrap;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-flex {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-flex .cart__subtotal-title-text {
+        font-size: 20px;
+        color: #000;
+        font-weight: 500 !important;
+        text-transform: none !important;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        -webkit-text-stroke: 0 !important;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-flex .cart__subtotal-title-tags {
+        background-color: #ededed;
+        color: #000;
+        padding: 5px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-flex span.money {
+        color: #000;
+        font-size: 20px;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-flex span.h3.cart__subtotal {
+        margin-bottom: 20px;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-total .cart__subtotal-title {
+        font-size: 20px;
+        color: #000;
+        font-weight: 500 !important;
+        text-transform: none !important;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+        -webkit-text-stroke: 0 !important;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-total span.h3.cart__subtotal >.money {
+        padding-left: 5px;
+        font-size: 28px;
+        font-weight: 500;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-total span.h3.cart__subtotal .cart__subtotal {
+        margin: 0;
+    }
+
+    form.cart.table-wrap .cart__subtotal-custom-total span.h3.cart__subtotal .cart__subtotal > del >.money {
+        padding-left: 5px;
+        font-size: 28px;
+        font-weight: 500;
+        opacity: 0.7;
+    }
+
+
+    @media screen and (max-width: 768px) {
+        table.cart-table.full.table--responsive {
+            display: none;
+        }
+
+        .cart-mobile-cards {
+            display: block;
+        }
+
+        .cart-mobile-card {
+            display: flex;
+            gap: 15px;
+            padding: 15px 0;
+            border-bottom: 1px solid #e5e5e5;
+            position: relative;
+        }
+
+        .cart-mobile-card__image {
+            width: 80px;
+            flex-shrink: 0;
+        }
+
+        .cart-mobile-card__image img {
+            width: 100%;
+            height: auto;
+        }
+
+        .cart-mobile-card__content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .cart-mobile-card__remove {
+            position: absolute;
+            top: 15px;
+            right: 0;
+            font-size: 20px;
+            color: #999;
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        .cart-mobile-card__title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #000000;
+            text-decoration: none;
+            padding-right: 25px;
+        }
+
+        .cart-mobile-card__variant {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .cart-mobile-card__bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+        }
+
+        .cart-mobile-card__bottom .js-qty {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ddd;
+            margin-bottom: 0 !important;
+        }
+
+        .cart-mobile-card__bottom .js-qty__adjust {
+            width: 25px;
+            height: 25px;
+            background: none;
+            font-size: 16px;
+            cursor: pointer;
+            border: 1px solid rgba(0, 0, 0, .1);
+        }
+
+        .cart-mobile-card__bottom .js-qty__num {
+            width: 100px;
+            height: 25px;
+            text-align: center;
+            border: none;
+            /* border-left: 1px solid #ddd; */
+            /* border-right: 1px solid #ddd; */
+            font-size: 13px;
+        }
+
+        .cart-mobile-card__price {
+            text-align: right;
+        }
+
+        .cart-mobile-card__compare-price {
+            text-decoration: line-through;
+            color: #000000;
+            font-size: 16px;
+            margin-right: 5px;
+            opacity: 0.7;
+        }
+
+        .cart-mobile-card__final-price {
+            font-weight: 600;
+            color: #333;
+        }
+
+        #CartSpecialInstructions::placeholder {
+            color: #999;
+            font-size: 14px;
+            /*font-style: italic;*/
+        }
+
+        form.cart.table-wrap .btn-wrapper-default {
+            justify-content: center !important;
+        }
+
+        form.cart.table-wrap .btn-wrapper-default .btn {
+            width: 45%;
+        }
+    }
+</style>
+{% comment %} Leon 2026-1-7 {% endcomment %}
+
+<div class="wrapper-padded main-page-container">
+
+    {% assign subtotal_compare_at_price = 0 %}
+
+    {% if cart.item_count > 0 %}
+        <div class="sitewide--title-wrapper">
+            <h1 class="page--title">{{ 'cart.general.title' | t }}</h1>
+        </div>
+
+        <form action="{{ routes.cart_url }}" method="post" novalidate class="cart table-wrap" data-wetheme-section-type="template--cart" data-wetheme-section-id="template--cart">
+            <table class="cart-table full table--responsive">
+                <thead class="cart__row cart__header-labels">
+                <th scope="row" colspan="2" class="text-center"></th>
+                <th scope="row" class="text-center">{{ 'cart.label.price' | t }}</th>
+                <th scope="row" class="text-center">{{ 'cart.label.quantity' | t }}</th>
+                <th scope="row" class="text-center">{{ 'cart.label.total' | t }}</th>
+                </thead>
+                <tbody>
+                {% for item in cart.items %}
+                    <tr class="cart__row table__section">
+                        <td data-label="{{ 'customer.order.product' | t }}">
+                            <a href="{{ item.url | within: collections.all }}" class="cart__image">
+                                {% comment %}
+                                  More image size options at:
+                                    - http://docs.shopify.com/themes/filters/product-img-url
+                                {% endcomment %}
+                                {% capture cart_page_product_image_alt %}{{ item.image.alt | default: item.title | escape }}{% endcapture %}
+                                {% render 'responsive-image' with item.image, alt: cart_page_product_image_alt, blur: false %}
+                            </a>
+                        </td>
+                        <td class="cart__row--product-details">
+                            <a class="cart__row--title" href="{{ item.url }}">
+                                {{ item.product.title }}
+                            </a>
+                            <div data-shop-id="{{shop.id}}" product-id="{{item.product.id }}" data-page="cart" class="ddreview-star"></div>
+                            {% unless item.variant.title contains 'Default' %}
+                                <div class="cart__meta-text">
+                                    {% for option in item.product.options %}
+                                        {{ option }}: {{ item.variant.options[forloop.index0] }}<br/>
+                                    {% endfor %}
+                                </div>
+                            {% endunless %}
+
+                            {% if item.selling_plan_allocation %}
+                                <div class="cart__meta-text">
+                    <span>{{ item.selling_plan_allocation.selling_plan.name }}<span>
+                                </div>
+                            {% endif %}
+
+                            {% if settings.cart_vendor_enable %}
+                                <p>{{ item.vendor }}</p>
+                            {% endif %}
+
+                            {% comment %}
+                              Optional, loop through custom product line items if available
+
+                              For more info on line item properties, visit:
+                                - http://docs.shopify.com/support/your-store/products/how-do-I-collect-additional-information-on-the-product-page-Like-for-a-monogram-engraving-or-customization
+                            {% endcomment %}
+                            {% assign property_size = item.properties | size %}
+                            {% if property_size > 0 %}
+                                {% for p in item.properties %}
+                                    {% if p.last != blank and p.first.first != '_' %}
+                                        <div class="cart__row--property">
+                                            {{ p.first }}:
+
+                                            {% comment %}
+                                              Check if there was an uploaded file associated
+                                            {% endcomment %}
+                                            {% if p.last contains '/uploads/' %}
+                                                <a href="{{ p.last }}">{{ p.last | split: '/' | last }}</a>
+                                            {% else %}
+                                                {{ p.last }}
+                                            {% endif %}
+                                        </div>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endif %}
+
+                            <span class="text-link-animated">
+                  <a href="{{ routes.cart_url }}/change?line={{ forloop.index }}&amp;quantity=0" class="cart__remove">
+                    <small>{{ 'cart.general.remove' | t }}</small>
+                  </a>
+                </span>
+                        </td>
+                        <td class="text-center" data-label="{{ 'cart.label.price' | t }}">
+                            {%- if item.product.compare_at_price > item.price -%}
+
+                                <span class="price-line-through sale-price">
+                    <span class="visually-hidden">{{ 'products.general.regular_price' | t }}</span>
+                    {{- item.product.compare_at_price | money -}}
+                  </span>
+
+                                <span class="money item-price">{{ item.price | money }}</span>
+
+                            {% else %}
+
+                                <span class="money">{{ item.price | money }}</span>
+
+                            {% endif %}
+
+                            {% render 'unit-price-measurement-variant', variant: item %}
+                        </td>
+                        <td class="text-center" data-label="{{ 'cart.label.quantity' | t }}">
+                            <div class="js-qty-wrapper">
+                                <div class="js-qty">
+                                    <button type="button" aria-label="{{ 'general.accessibility.quantity.decrease_quantity' | t }}" class="js js-qty__adjust js-qty__adjust--minus icon-fallback-text standalone-icon--wrapper" data-id="" data-qty="0">
+                                        {% render 'theme-icon' with icon: 'minus', iconClasses: 'flex-full', iconAttributes: 'aria-hidden="true"' %}
+                                        <span class="fallback-text">−</span>
+                                    </button>
+                                    <input type="text" class="js-qty__num" value="{{ item.quantity }}" min="1" data-id="" aria-label="quantity" pattern="[0-9]*" name="updates[]" id="updates_{{ item.id }}">
+                                    <button type="button" aria-label="{{ 'general.accessibility.quantity.increase_quantity' | t }}" class="js js-qty__adjust js-qty__adjust--plus icon-fallback-text standalone-icon--wrapper" data-id="" data-qty="11">
+                                        {% render 'theme-icon' with icon: 'plus', iconClasses: 'flex-full', iconAttributes: 'aria-hidden="true"' %}
+                                        <span class="fallback-text">+</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="text-center cart-total-label" data-label="{{ 'cart.label.total' | t }}">
+                            {% assign original_line_price = item.original_line_price %}
+                            {% if item.product.compare_at_price > item.price %}
+                                {% assign original_line_price = item.variant.compare_at_price | times: item.quantity %}
+                            {% endif %}
+                            {% assign subtotal_compare_at_price = subtotal_compare_at_price | plus: original_line_price %}
+                            {%- if original_line_price != item.final_line_price and item.line_level_discount_allocations != blank -%}
+                                <span class="hidden">{{ 'products.general.regular_price' | t }}</span>
+                                <span class="cart-total-label__discount">
+                    <span class="discount--sale-color discount--line-through">{{ original_line_price | money }}</span>
+                  </span>
+                                <span class="hidden">{{ 'products.general.sale_price' | t }}</span>
+                                <span class="cart-total-label__discount">
+                    <span class="money">{{ item.final_line_price | money }}</span>
+                  </span>
+                            {% elsif original_line_price != item.final_line_price and item.line_level_discount_allocations == blank %}
+                                <span class="hidden">{{ 'products.general.regular_price' | t }}</span>
+                                <span class="cart-total-label__discount">
+                    <span class="discount--sale-color discount--line-through">{{ item.variant.compare_at_price | times: item.quantity | money }}</span>
+                  </span>
+                                <span class="hidden">{{ 'products.general.sale_price' | t }}</span>
+                                <span class="cart-total-label__discount">
+                    <span class="money">{{ item.final_line_price | money }}</span>
+                  </span>
+                            {%- else -%}
+                                <span class="money">{{ item.final_line_price | money }}</span>
+                            {%- endif -%}
+
+                            {%- if item.line_level_discount_allocations != blank -%}
+                                <ul class="order-discount--cart-list discount--sale-color" aria-label="{{ 'customer.order.discount' | t }}">
+                                    {%- for discount_allocation in item.line_level_discount_allocations -%}
+                                        <li class="order-discount--item">
+                                            <strong>{{ discount_allocation.discount_application.title }} (-<span class="money">{{ discount_allocation.amount | money }}</span>)</strong>
+                                        </li>
+                                    {%- endfor -%}
+                                </ul>
+                            {%- endif -%}
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+
+            {% comment %} Leon 2026-1-7 {% endcomment %}
+            {% comment %} 移动端购物车卡片布局 {% endcomment %}
+            <div class="cart-mobile-cards">
+                {% for item in cart.items %}
+                    <div class="cart-mobile-card">
+                        <a href="{{ item.url }}" class="cart-mobile-card__image">
+                            {% render 'responsive-image' with item.image, alt: item.title, blur: false %}
+                        </a>
+
+                        <div class="cart-mobile-card__content">
+                            <a href="{{ routes.cart_url }}/change?line={{ forloop.index }}&amp;quantity=0" class="cart-mobile-card__remove" aria-label="{{ 'cart.general.remove' | t }}">
+                                &times;
+                            </a>
+
+                                                        <a href="{{ item.url }}" class="cart-mobile-card__title">{{ item.product.title }}</a>
+<div data-shop-id="{{shop.id}}" product-id="{{item.product.id }}" data-page="cart" class="ddreview-star"></div>
+
+                            {% unless item.variant.title contains 'Default' %}
+                                <div class="cart-mobile-card__variant">
+                                    {% for option in item.product.options %}
+                                        {{ option }}: {{ item.variant.options[forloop.index0] }}{% unless forloop.last %}, {% endunless %}
+                                    {% endfor %}
+                                </div>
+                            {% endunless %}
+
+                            {% comment %} Yanice 2026-1-7 {% endcomment %}
+                            {% comment %} 添加折扣信息 {% endcomment %}
+                            {%- if item.line_level_discount_allocations != blank -%}
+                            <ul class="order-discount--cart-list discount--sale-color" aria-label="{{ 'customer.order.discount' | t }}">
+                                {%- for discount_allocation in item.line_level_discount_allocations -%}
+                                    <li class="order-discount--item" style="font-size: 12px;">
+                                        {{ discount_allocation.discount_application.title }} (-<span class="money">{{ discount_allocation.amount | money }}</span>)
+                                    </li>
+                                {%- endfor -%}
+                            </ul>
+                            {%- endif -%}
+
+                            <div class="cart-mobile-card__bottom">
+                                <div class="js-qty-wrapper">
+                                    <div class="js-qty">
+                                        <button type="button" class="js-qty__adjust js-qty__adjust--minus" data-id="" data-qty="0">−</button>
+                                        <input type="text" class="js-qty__num" value="{{ item.quantity }}" min="1" data-id="" pattern="[0-9]*" id="updates_mobile_{{ item.id }}">
+                                        <button type="button" class="js-qty__adjust js-qty__adjust--plus" data-id="" data-qty="11">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="cart-mobile-card__price" style="display: flex;">
+                                    {% comment %} Yanice 2026-1-7 {% endcomment %}
+                                    {% comment %} 添加原价判断 {% endcomment %}
+                                    {% comment %} {%- if item.product.compare_at_price > item.price -%}
+                                        <span class="cart-mobile-card__compare-price">{{ item.product.compare_at_price | times: item.quantity | money }}</span>
+                                    {%- endif -%}
+                                    <span class="cart-mobile-card__final-price">{{ item.final_line_price | money }}</span> {% endcomment %}
+
+                                    {% assign original_line_price = item.original_line_price %}
+                                    {% if item.product.compare_at_price > item.price %}
+                                        {% assign original_line_price = item.variant.compare_at_price | times: item.quantity %}
+                                    {% endif %}
+                                    {% comment %} {% assign subtotal_compare_at_price = subtotal_compare_at_price | plus: original_line_price %} {% endcomment %}
+                                    {%- if original_line_price != item.final_line_price and item.line_level_discount_allocations != blank -%}
+                                        <span class="hidden">{{ 'products.general.regular_price' | t }}</span>
+                                        <span class="cart-total-label__discount" style="margin-right: 5px;">
+                                    <span class="discount--sale-color discount--line-through">{{ original_line_price | money }}</span>
+                                    </span>
+                                        <span class="hidden">{{ 'products.general.sale_price' | t }}</span>
+                                        <span class="cart-total-label__discount">
+                                    <span class="money">{{ item.final_line_price | money }}</span>
+                                    </span>
+                                    {% elsif original_line_price != item.final_line_price and item.line_level_discount_allocations == blank %}
+                                        <span class="hidden">{{ 'products.general.regular_price' | t }}</span>
+                                        <span class="cart-total-label__discount" style="margin-right: 5px;">
+                                    <span class="discount--sale-color discount--line-through">{{ item.variant.compare_at_price | times: item.quantity | money }}</span>
+                                    </span>
+                                        <span class="hidden">{{ 'products.general.sale_price' | t }}</span>
+                                        <span class="cart-total-label__discount">
+                                    <span class="money">{{ item.final_line_price | money }}</span>
+                                    </span>
+                                    {%- else -%}
+                                        <span class="money">{{ item.final_line_price | money }}</span>
+                                    {%- endif -%}
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+            {% comment %} Leon 2026-1-7 {% endcomment %}
+
+            <div class="grid cart__row">
+                {% if settings.cart_notes_enable %}
+                    <div class="grid__item two-thirds medium--one-whole small--one-whole">
+                        <label for="CartSpecialInstructions" class="label-font" style="text-transform: none">Anything we should know? (Optional)</label>
+                        <textarea name="note" class="input-full" id="CartSpecialInstructions" placeholder="Leave a note for your order here.">{{ cart.note }}</textarea>
+                    </div>
+                {% endif %}
+                {% if settings.giftwrap_gift_note %}
+                    <div class="grid__item two-thirds medium--one-whole small--one-whole">
+                        <label for="CartGiftNote" class="label-font">{{ 'products.general.giftwrap_note' | t }}</label>
+                        <textarea id="CartGiftNote" class="input-full" placeholder="{{ 'products.general.giftwrap_note_placeholder' | t }}" name="attributes[gift_note]">{{ cart.attributes.gift_note }}</textarea>
+                    </div>
+                {% endif %}
+                <div class="grid__item text-right{% if settings.cart_notes_enable %} one-third medium--one-whole small--one-whole{% endif %}">
+                    {%- if cart.cart_level_discount_applications != blank -%}
+                        <div class="cart--order-discount-wrapper custom-font discount--sale-color">
+                            {%- for discount_application in cart.cart_level_discount_applications -%}
+                                <p class="cart__subtotal-custom-flex">
+                <span class="cart__subtotal-title">
+                  <span class="cart__subtotal-title-text">Discount code :</span>
+                  <span class="cart__subtotal-title-tags">
+                    {{- discount_application.title -}}
+                  </span>
+                </span>
+                                    <span class="h3 cart__subtotal">
+                  <span class="cart__subtotal-title-text">Total savings :</span>
+                  <span class="money">{{ discount_application.total_allocated_amount | money }}</span></span>
+                                </p>
+                            {%- endfor -%}
+                        </div>
+                    {%- endif -%}
+
+                    {% comment %} {% if subtotal_compare_at_price != cart.total_price %}
+                      <span class="cart__subtotal">
+                        <del><span class="money">{{ subtotal_compare_at_price | money }}</span></del>
+                      </span>
+                    {% endif %} {% endcomment %}
+                    <p class="cart__subtotal-custom-total">
+                        <span class="cart__subtotal-title">Subtotal :</span>
+                        <span class="h3 cart__subtotal">
+              <span class="money">{{ cart.total_price | money }}</span>
+              {% if subtotal_compare_at_price != cart.total_price %}
+                  <span class="cart__subtotal">
+                <del><span class="money">{{ subtotal_compare_at_price | money }}</span></del>
+              </span>
+              {% endif %}
+            </span>
+                    </p>
+
+                    {%- capture taxes_shipping_checkout -%}
+                        {%- if cart.taxes_included and shop.shipping_policy.body != blank -%}
+                            {{ 'cart.general.taxes_included_and_shipping_policy_html' | t: link: shop.shipping_policy.url }}
+                        {%- elsif cart.taxes_included -%}
+                            {{ 'cart.general.taxes_included_but_shipping_at_checkout' | t }}
+                        {%- elsif shop.shipping_policy.body != blank -%}
+                            {{ 'cart.general.taxes_and_shipping_policy_at_checkout_html' | t: link: shop.shipping_policy.url }}
+                        {%- else -%}
+                            {{ 'cart.general.taxes_and_shipping_at_checkout' | t }}
+                        {%- endif -%}
+                    {%- endcapture -%}
+
+                    <div class="cart__shipping rte text-link-animated"><em>{{ taxes_shipping_checkout }}</em></div>
+
+                    <div class="btn-wrapper-default">
+                        <input type="submit" name="update" class="btn btn--secondary update-cart cart--button-update btn--secondary" aria-label="{{ 'cart.general.update' | t }}" value="{{ 'cart.general.update' | t }}">
+                        <button type="submit" name="checkout" aria-label="{{ 'cart.general.checkout' | t }}" class="btn cart--button-checkout">{{ 'cart.general.checkout' | t }}</button>
+                    </div>
+
+                    {% if additional_checkout_buttons and settings.enable-additional-checkout-buttons %}
+                        <div class="additional-checkout-buttons additional-checkout-buttons--vertical">
+                            {{ content_for_additional_checkout_buttons }}
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </form>
+
+    {% else %}
+        <div class="sitewide--title-wrapper">
+            <h1 class="page--title">{{ 'cart.general.title' | t }}</h1>
+        </div>
+        <div class="cart--empty-cart">
+            <p>{{ 'cart.general.empty' | t }}</p>
+            <a href="{{ routes.all_products_collection_url }}" class="btn">{{ 'general.continue_shopping' | t }}</a>
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.template--cart.name"
+}
+{% endschema %}
+
+{% comment %} Leon 2026-1-7 {% endcomment %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // 移动端数量变化时，同步到桌面端
+        document.querySelectorAll('.cart-mobile-cards .js-qty__num').forEach(function(mobileInput) {
+            mobileInput.addEventListener('change', function() {
+                // 获取对应的桌面端 input（通过 id 匹配）
+                var desktopId = this.id.replace('updates_mobile_', 'updates_');
+                var desktopInput = document.getElementById(desktopId);
+                if (desktopInput) {
+                    desktopInput.value = this.value;
+                }
+            });
+        });
+
+        // 移动端 +/- 按钮点击时也要同步
+        document.querySelectorAll('.cart-mobile-cards .js-qty__adjust').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var wrapper = this.closest('.js-qty');
+                var mobileInput = wrapper.querySelector('.js-qty__num');
+
+                setTimeout(function() {
+                    var desktopId = mobileInput.id.replace('updates_mobile_', 'updates_');
+                    var desktopInput = document.getElementById(desktopId);
+                    if (desktopInput) {
+                        desktopInput.value = mobileInput.value;
+                    }
+                }, 50);
+            });
+        });
+    });
+</script>
+{% comment %} Leon 2026-1-7 {% endcomment %}

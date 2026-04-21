@@ -1,0 +1,208 @@
+<style>
+    .gift-guide1 .banner-wrap {
+        position: relative;
+    }
+
+    .gift-guide1 .banner-wrap picture img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .gift-guide1 .banner-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        color: #FFFFFF;
+        font-weight: 400;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .gift-guide1 .banner-content .leftView {
+        margin-left: calc(10%);
+        font-size: 42px;
+        font-weight: bold;
+        margin-bottom: 0;
+        height: 134px;
+        margin-top: 50px;
+    }
+
+    .gift-guide1 .banner-content .leftView .year {
+        margin-left: 3px;
+        margin-top: -10px;
+    }
+
+    .gift-guide1 .banner-content .rightView {
+        margin-right: calc(8%);
+        font-size: 16px;
+        width: 400px;
+        margin-top: 50px;
+    }
+
+    .gift-guide1 .banner-content .desc-pc {
+      display: block;
+    }
+
+    .gift-guide1 .banner-content .desc-mobile {
+      display: none;
+    }
+
+    .gift-guide1 .banner-content .rightView h2 {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    @media screen and (max-width: 760px) {
+        .gift-guide1 .banner-content {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .gift-guide1 .banner-content .leftView {
+            font-size: 22px;
+            margin-top: 30px;
+            margin-left: 24px;
+            height: auto;
+        }
+
+        .gift-guide1 .banner-content .leftView .year {
+            margin-left: 1px;
+            margin-top: -5px;
+        }
+
+        .gift-guide1 .banner-content .rightView {
+            width: auto;
+            font-size: 13px;
+            margin-left: 24px;
+            margin-bottom: 10px;
+        }
+
+        .gift-guide1 .banner-content .desc-pc {
+          display: none;
+        }
+
+        .gift-guide1 .banner-content .desc-mobile {
+          display: block;
+        }
+
+        .gift-guide1 .banner-content .rightView h2 {
+            font-size: 16px;
+        }
+
+        .gift-guide1 .banner-content .rightView p {
+            line-height: 1.5;
+        }
+    }
+</style>
+<div class="gift-guide1">
+    <div class="banner-wrap">
+        <picture>
+            {%- comment -%} 移动端图片 (≤760px) {%- endcomment -%}
+            <source class="LandingHero__Image" media="(max-width: 760px)" 
+                srcset="{{ section.settings.image_desktop | image_url: width: 828, format: 'webp', quality: 85 }} 828w,
+                        {{ section.settings.image_desktop | image_url: width: 640, format: 'webp', quality: 85 }} 640w"
+                width="100%"
+                height="100%">
+            {%- comment -%} 桌面端图片 (>760px) {%- endcomment -%}
+            <source class="LandingHero__Image" media="(min-width: 761px)" 
+                srcset="{{ section.settings.image_pc | image_url: width: 2100, format: 'webp', quality: 85 }} 2100w,
+                        {{ section.settings.image_pc | image_url: width: 1920, format: 'webp', quality: 85 }} 1920w,
+                        {{ section.settings.image_pc | image_url: width: 1440, format: 'webp', quality: 85 }} 1440w,
+                        {{ section.settings.image_pc | image_url: width: 1200, format: 'webp', quality: 85 }} 1200w"
+                width="100%"
+                height="100%">
+
+            {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+            <img src="{{ section.settings.image_pc | image_url: width: 2100, format: 'webp', quality: 85 }}" 
+                alt="{{ section.settings.alt | escape }}" 
+                width="100%"
+                height="100%"
+                fetchpriority="high"
+                loading="eager"
+                class="LandingHero__Image">
+        </picture>
+        <div class="banner-content">
+            <h1 class="leftView">
+                <div style="font-family: 'Times New Roman', Times, serif;">{{ section.settings.title1 }}</div>
+                <div class="year">2025<span style="font-weight: 600;">-</span>2026</div>
+            </h1>
+            <div class="rightView">
+                <h2>{{ section.settings.title2 }}</h2>
+                <p class="desc-pc">{{ section.settings.desc2-pc }}</p>
+                <p class="desc-mobile">{{ section.settings.desc2-mobile }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "gift-guide1",
+
+  "settings": [
+    {
+      "type": "header",
+      "content": "布局设置"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_pc",
+      "label": "电脑端图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "手机端图片"
+    },
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt"
+    },
+    {
+      "type": "text",
+      "id": "title1",
+      "label": "标题"
+    },
+    {
+      "type": "text",
+      "id": "desc1",
+      "label": "txt",
+      "info": "描述文本"
+    },
+    {
+      "type": "text",
+      "id": "title2",
+      "label": "文案标题"
+    },
+    {
+      "type": "textarea",
+      "id": "desc2-pc",
+      "label": "txt",
+      "info": "电脑端文案描述文本"
+    },
+    {
+      "type": "textarea",
+      "id": "desc2-mobile",
+      "label": "txt",
+      "info": "移动端文案描述文本"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "gift-guide1"
+    }
+  ],
+  "disabled_on": {
+    "templates": ["collection"],
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

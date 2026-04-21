@@ -1,0 +1,73 @@
+{% assign current_page = page %}
+
+<style>
+.custom-page-breadcrumb{
+  /* margin:30px 0; */
+  font-family: var(--header-font-stack);
+    font-size:14px;
+  color:#000;
+}  
+
+@media only screen and (max-width: 750px) {
+  .custom-page-breadcrumb{
+    margin:20px 0;
+      font-size:12px;
+  }
+    
+  
+</style>
+<div class="homepage-sections-wrapper text-link-animated">
+<div class="wrapper-padded"> 
+  
+<div class="custom-page-breadcrumb">
+  <a href="{{ shop.url }}">Home</a> &gt;
+
+  {% if collection %}
+    <a href="{{ collection.url }}">{{ collection.title }}</a> &gt;
+  {% endif %}
+
+  {% if product %}
+    <a href="{{ product.url }}">{{ product.title }}</a> &gt;
+  {% endif %}
+
+  {% if page %}
+    <span>{{ page.title }}</span>
+  {% endif %}
+</div>
+</div>
+</div>
+{% schema %}
+  {
+  "name": "custom-page-breadcrumbs",
+  "class": "section",
+    "settings": [
+       {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Heading",
+          "default": "Text details"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "t:all.Text",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        },
+     {
+      "id": "collection",
+      "type": "collection",
+      "label": "t:all.Collection"
+    },
+    ],
+
+      "presets": [
+    {
+      "name": "custom-page-breadcrumbs",
+
+    }
+  ],
+
+
+    
+  }
+{% endschema %}

@@ -1,0 +1,273 @@
+<style>
+    .custom-body-care-{{ section.id }} {
+        width: 100%;
+        max-width: 1920px;
+        margin: 0 auto;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #333;
+    }
+
+    .custom-body-care-{{ section.id }} * {
+        box-sizing: border-box;
+    }
+
+    .custom-body-care-{{ section.id }} .nav-links {
+        display: flex;
+        gap: 24px;
+    }
+
+    .custom-body-care-{{ section.id }} .nav-links a {
+        text-decoration: none;
+        color: #888;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+    }
+
+    .custom-body-care-{{ section.id }} .nav-links a:hover, 
+    .custom-body-care-{{ section.id }} .nav-links a.active {
+        color: #333;
+    }
+
+    .custom-body-care-{{ section.id }} .image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .custom-body-care-{{ section.id }} .text-wrapper h2 {
+        font-size: 32px;
+        font-weight: 400;
+        letter-spacing: 2px;
+        margin: 0;
+        margin-bottom: 24px;
+        text-transform: uppercase;
+    }
+
+    .custom-body-care-{{ section.id }} .text-wrapper h3 {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin: 0;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+    }
+
+    .custom-body-care-{{ section.id }} .text-wrapper p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #555;
+        margin: 0;
+        max-width: 450px;
+    }
+
+    /* PC Layout */
+    @media screen and (min-width: 769px) {
+        .custom-body-care-{{ section.id }} {
+            display: grid;
+            grid-template-columns: 60% 40%;
+            grid-template-rows: auto 1fr;
+            grid-template-areas: 
+                "img nav"
+                "img text";
+            min-height: 80vh;
+        }
+
+        .custom-body-care-{{ section.id }} .image-wrapper {
+            grid-area: img;
+        }
+
+        .custom-body-care-{{ section.id }} .nav-links {
+            grid-area: nav;
+            padding: 40px 10%;
+            justify-content: flex-start;
+        }
+
+        .custom-body-care-{{ section.id }} .text-wrapper {
+            grid-area: text;
+            padding: 40px 10% 80px;
+            align-self: end;
+        }
+    }
+
+    /* Mobile Layout */
+    @media screen and (max-width: 768px) {
+        .custom-body-care-{{ section.id }} {
+            display: flex;
+            flex-direction: column;
+            padding: 20px 0;
+        }
+
+        .custom-body-care-{{ section.id }} .nav-links {
+            order: 1;
+            padding: 0 20px 20px;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: flex-start;
+            /* 隐藏横向滚动条但允许滚动（如果链接增多） */
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none; 
+        }
+        
+        .custom-body-care-{{ section.id }} .nav-links::-webkit-scrollbar {
+            display: none;
+        }
+
+        .custom-body-care-{{ section.id }} .image-wrapper {
+            order: 2;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+        
+        .custom-body-care-{{ section.id }} .image-wrapper img {
+            height: 60vh;
+        }
+
+        .custom-body-care-{{ section.id }} .text-wrapper {
+            order: 3;
+            padding: 0 20px 40px;
+        }
+
+        .custom-body-care-{{ section.id }} .text-wrapper h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .custom-body-care-{{ section.id }} .text-wrapper h3 {
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .custom-body-care-{{ section.id }} .text-wrapper p {
+            font-size: 13px;
+            max-width: 100%;
+        }
+    }
+</style>
+
+<div class="custom-body-care-{{ section.id }}">
+    <div class="nav-links">
+        {%- for block in section.blocks -%}
+            {%- if block.type == 'link' -%}
+                <a href="{{ block.settings.url | default: '#' }}" 
+                   class="{% if forloop.first %}active{% endif %}"
+                   {{ block.shopify_attributes }}>
+                    {{ block.settings.link_text }}
+                </a>
+            {%- endif -%}
+        {%- else -%}
+            <!-- Placeholder if no blocks present -->
+            <a href="#" class="active">DEODORANT</a>
+            <a href="#">BODY WASH</a>
+            <a href="#">BODY LOTION</a>
+        {%- endfor -%}
+    </div>
+    
+    <div class="image-wrapper">
+        {%- if section.settings.image != blank -%}
+            {{ section.settings.image | image_url: width: 1500 | image_tag: 
+               loading: 'lazy', 
+               sizes: '(max-width: 768px) 100vw, 60vw',
+               alt: section.settings.image.alt | escape
+            }}
+        {%- else -%}
+            {{ 'collection-1' | placeholder_svg_tag: 'placeholder-svg' }}
+        {%- endif -%}
+    </div>
+    
+    <div class="text-wrapper">
+        {%- if section.settings.heading != blank -%}
+            <h2>{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        
+        {%- if section.settings.subheading != blank -%}
+            <h3>{{ section.settings.subheading }}</h3>
+        {%- endif -%}
+        
+        {%- if section.settings.text != blank -%}
+            <p>{{ section.settings.text }}</p>
+        {%- endif -%}
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "202604-module4",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Main Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "BODY CARE"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "NATURAL, LUXURIOUS & SOPHISTICATED"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Description",
+      "default": "Elevate your body care ritual with our creamy, moisture-locking shower gel and antioxidant-rich body lotion—gently cleansing, deeply nourishing, and renewing your skin from morning to night."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "name": "Navigation Link",
+      "limit": 5,
+      "settings": [
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "DEODORANT"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Link URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "202604-module4",
+      "blocks": [
+        {
+          "type": "link",
+          "settings": {
+            "link_text": "DEODORANT"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "link_text": "BODY WASH"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "link_text": "BODY LOTION"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

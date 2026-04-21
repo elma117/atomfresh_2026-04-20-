@@ -1,0 +1,891 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Natural cleanse. Lasting glow.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "custom_liquid_ee3mgA": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ef8491\">Shop Now - <strong>Deodorant Cream Included</strong></p>",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_7mGFR8": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/22.png",
+            "text": "",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_7G3fNU": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Can't Decide?",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Discovery sets",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_UYYxBz": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/10_1.jpg",
+            "text": "● Family Set (10 bottles)",
+            "custom_font": false,
+            "link": "shopify://products/atomfreshlab-deodorant-10-in-1-set",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Body Lotion</strong><br/>Water, Propanediol, Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Glyceryl Stearate Citrate, Butyrospermum Parkii (Shea) Butter, Niacinamide, Hydrogenated Palm Kernel Oil, Hydrogenated Rapeseed Alcohol, Lauroyl Lysine, Saccharide Isomerate, Dipalmitoyl Hydroxyproline, Ceramide Np, Ceramide Ns/Ceramide Ng, Ceramide Ap, Phytosphin Gosine, Jojoba Esters, Alpha-Glucan Oligosaccharide, Beta-Glucan, Vitamin E Cholesterol, Hydroxyacetophenone, Butylene Glycol, Pentylene Glycol, Inulin, Sucrose, Xanthan Gum, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hectorite, Microcrystalline Cellulose, Fragrance, Isononyl Isononanoate, Lactose, Sodium Lauroyl Lactylate, Hydroxyphenyl Propamidobenzoic Acid, Caprylhydroxamic Acid, Glyceryl Caprylate, Caprylyl Glucoside, Hydroxypropyl Methylcellulose, Dimethylmethoxy Chromanol, Iron Oxide</p><p><strong>Body Wash</strong><br/>Rose Fressia Oud:<br/>Ingredients: Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Helianthus Annuus (Sunflower) Seed Oil, Lithospermum Erythrorhizon Extract, Lactobacillus Ferment Lysate, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Red No. 33</p><p>Ocean Breeze:<br/>Ingredients: Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Guaiazulene</p><p>Comfy Woody:<br/>Ingredients: Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Sweet Jam Jasmine:<br/>Ingredients: Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Zesty Citrus Sage:Ingredients: Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Persea Gratissima (Avocado) Oil, Butyrospermum Parkii (Shea) Butter Extract, Lactobacillus Ferment Lysate, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Green No. 5<br/><br/></p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Body Wash<br/>Glutamate & Glucosides— </strong>Rich, dense foam without stripping skin of moisture.<strong><br/>Argan Oil — </strong>Nourishes and softens skin to support smoothness.<br/><strong>Oat Amino Acid — </strong>Helps soothe and comfort sensitive or stressed skin.<br/><strong>Vitamin E — </strong>Antioxidant that supports the skin barrier.<br/><strong><br/>Body Lotion<br/>2% Niacinamide (Vitamin B3) —</strong>Supports barrier function and smooth skin texture.<br/><strong>Lipoamino acid — </strong>Visibly firmer-looking skin.<br/><strong>Triple Ceramide Complex — </strong>Barrier reinforcement and moisture retention.<br/><strong>NMFs & Prebiotics —</strong> keep skin supple and hydrated while promoting healthy skin environment.<br/><strong>Triple Ceramide Complex</strong> — Barrier reinforcement and moisture retention.<br/><strong>Antioxidant Botanicals & Prebiotics</strong> — Defense against environmental stressors.<br/></p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_4FAh6q": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Complete Your Ritual",
+            "cross_sell_product_1": "mini-deodorant-deluxe-set",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_MUJdgP": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon2_DPQgdV": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_ifCNin": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_jtrNct": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_LXBbqY": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "custom_liquid_ee3mgA",
+        "price",
+        "options",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_7mGFR8",
+        "text_with_icon_7G3fNU",
+        "text_with_icon_4GYaMW",
+        "text_with_icon_UYYxBz",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "cross_sells_4FAh6q",
+        "text_with_icon_MUJdgP",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "text_with_icon2_DPQgdV",
+        "text_with_icon2_ifCNin",
+        "text_with_icon2_jtrNct",
+        "text_with_icon2_LXBbqY",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "star_and_title": false,
+        "main_image_radius": false,
+        "show_row": false,
+        "app_margin_bottom": 0,
+        "desc_1": "",
+        "desc_2": "",
+        "desc_3": "",
+        "desc_4": ""
+      }
+    },
+    "custom_product_img_9NcmiH": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/body_lotion-lp-banner-pc.jpg",
+        "image-phone": "shopify://shop_images/body_lotion-lp-banner-mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "110px 0px 30px 0px",
+        "margin-m": "70px 0px 20px 0px"
+      }
+    },
+    "custom_product_img_VwCxGx": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/bc-duo-20251104_2.jpg",
+        "image-phone": "shopify://shop_images/bc-duo-20251104_3.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "110px 0px 0px 0px",
+        "margin-m": "70px 0px 20px 0px"
+      }
+    },
+    "custom_detail_block_7_XX9K6W": {
+      "type": "custom-detail-block-7",
+      "name": "custom-detail-block-7",
+      "settings": {
+        "image_desktop_1": "shopify://shop_images/20260107-095008.png",
+        "image_mobile_1": "shopify://shop_images/20260107-095023.png",
+        "title_1": "SWEET ｜ Your Golden Ritual of Care",
+        "description_1": "Warm. Gentle. Glowing. Skin-loving care warmed by the first golden light of spring. The golden duo that cleanses,  hydrates, and leaves skin soft, comforted, and radiant.",
+        "image_desktop_2": "shopify://shop_images/20260128-175516.jpg",
+        "image_mobile_2": "shopify://shop_images/20260128-175832.jpg",
+        "title_2": "ROSE ｜ Your Romantic Ritual of Care",
+        "description_2": "Blooming. Soft. Confident. Skin-loving care inspired by flowers in full bloom. The floral duo that cleanses, hydrates, and leaves skin silky, radiant, and alive.",
+        "image_desktop_3": "shopify://shop_images/20260128-175520.jpg",
+        "image_mobile_3": "shopify://shop_images/20260128-175829.jpg",
+        "title_3": "OCEAN ｜ Your Coastal Ritual of Care",
+        "description_3": "Airy. Open. Free. Skin-loving care carried on sunlit coastal air. The breezy duo that cleanses, hydrates, and leaves skin fresh, light, and free.",
+        "image_desktop_4": "shopify://shop_images/20260128-175504.jpg",
+        "image_mobile_4": "shopify://shop_images/20260128-175826.jpg",
+        "title_4": "WOODY ｜ Your Cozy Ritual of Care",
+        "description_4": "Calm. Grounded. Held. Skin-loving care for spring’s quieter moments. The cozy duo that cleanses, hydrates, and leaves skin soothed, balanced, and at ease.",
+        "image_desktop_5": "shopify://shop_images/Zesty-Citrus-Sage-pc.jpg",
+        "image_mobile_5": "shopify://shop_images/Zesty-Citrus-Sage-phone.jpg",
+        "title_5": "ZESTY ｜ Your Verdant Ritual of Care",
+        "description_5": "Fresh. Growing. Alive.\nSkin-loving care inspired by spring’s first green rise.The green duo that cleanses, hydrates, and leaves skin awake, renewed, and full of vitality.",
+        "bg_color": "#f5f5f5",
+        "show_hr": true,
+        "hr_color": "#000000",
+        "hr_width": 100,
+        "hr_width_mobile": 100,
+        "hr_height": 1,
+        "hr_height_mobile": 1,
+        "hr_margin_top": 20,
+        "hr_margin_bottom": 20,
+        "hr_margin_top_mobile": 3,
+        "hr_margin_bottom_mobile": 3,
+        "hr_opacity": 100,
+        "title_size_desktop": 28,
+        "desc_size_desktop": 21,
+        "title_size_mobile": 17,
+        "desc_size_mobile": 11,
+        "text_position_top": 14,
+        "text_position_left": 4,
+        "text_position_top_mobile": 6,
+        "text_position_left_mobile": 0,
+        "title_color": "#000000",
+        "desc_color": "#000000",
+        "text_align": "left",
+        "text_max_width": 800,
+        "title_weight": "600",
+        "desc_weight": "300",
+        "title_transform": "none",
+        "title_letter_spacing": 0,
+        "title_margin": 20,
+        "title_margin_mobile": 0,
+        "desc_opacity": 90
+      }
+    },
+    "custom_title_BQLiMP": {
+      "type": "custom-title",
+      "name": "custom-title",
+      "settings": {
+        "title": "What's Included?"
+      }
+    },
+    "text_rich_text_Ky8PDK": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_mmDE74": {
+          "type": "heading",
+          "settings": {
+            "heading": "What's Included?"
+          }
+        },
+        "richtext_tGhiKp": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text block to show store announcements, advertise products and collections, or simply welcome visitors to your store.</p>",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_mmDE74",
+        "richtext_tGhiKp"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "custom_detail_block_5_GcmYVA": {
+      "type": "custom-detail-block-5",
+      "blocks": {
+        "product_slide_CWt7kq": {
+          "type": "product_slide",
+          "settings": {
+            "image_pc": "shopify://shop_images/set_-20.webp",
+            "image_mobile": "shopify://shop_images/balm-phone-066.webp",
+            "title": "Natural Body Wash Refined Edition",
+            "size": "",
+            "subTitle": "",
+            "txt": "Let rich, gentle foam cleanse and nourish your skin, leaving it soft, comforted, and enveloped in a lingering, soothing fragrance."
+          }
+        },
+        "product_slide_mkDpMe": {
+          "type": "product_slide",
+          "settings": {
+            "image_pc": "shopify://shop_images/sweet-jam-jasmine-pc.png",
+            "image_mobile": "shopify://shop_images/Body_Hand_Lotion_Phone.webp",
+            "title": "Natural body & hand lotion",
+            "size": "",
+            "subTitle": "",
+            "txt": "In just 3 minutes, your skin is wrapped in fast-absorbing niacinamide and peptides, which smooth, firm, and hydrate, leaving behind a silky, lingering fragrance."
+          }
+        }
+      },
+      "block_order": [
+        "product_slide_CWt7kq",
+        "product_slide_mkDpMe"
+      ],
+      "name": "custom-detail-block-5",
+      "settings": {
+        "background_color": "#1a1a1a",
+        "text_color": "#ffffff",
+        "accent_color": "#656565",
+        "padding_top": 0,
+        "padding_bottom": 120,
+        "enable_autoplay": true,
+        "autoplay_delay": 5,
+        "enable_loop": true,
+        "show_navigation": false,
+        "show_pagination": true
+      }
+    },
+    "custom_swiper_img_kCYyxb": {
+      "type": "custom-swiper-img",
+      "blocks": {
+        "image_fGCLaG": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/bc-bodywash-pc-20251121_2.webp",
+            "image-phone": "shopify://shop_images/bc-bodywash-mb-20251121_2.webp",
+            "link": ""
+          }
+        },
+        "image_XkeWyn": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/body_lotion-lp-pc.jpg",
+            "image-phone": "shopify://shop_images/body_lotion-lp-mb.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_fGCLaG",
+        "image_XkeWyn"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 40px 0px",
+        "margin-m": "0px 0px 30px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+      }
+    },
+    "custom_product_img_rxk7Un": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_11.20-05.jpg",
+        "image-phone": "shopify://shop_images/20241121-140511.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "image_slideshow_kdU6FV": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_YxzFy6": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/bodyset_02.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        },
+        "image_JtBJTQ": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/bodyset_01.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/bodyset_01_m.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_YxzFy6",
+        "image_JtBJTQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_swiper_img_rdmLgK": {
+      "type": "custom-swiper-img",
+      "blocks": {
+        "image_3iDEww": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/bodyset_02.jpg",
+            "image-phone": "shopify://shop_images/bodyset_02_m.jpg",
+            "link": ""
+          }
+        },
+        "image_PQg4BB": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/bodyset_01.jpg",
+            "image-phone": "shopify://shop_images/bodyset_01_m.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_3iDEww",
+        "image_PQg4BB"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+      }
+    },
+    "video_video_product_jDYCXU": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 沐浴露 压缩版.mp4",
+        "video": "shopify://files/videos/AF III SHORT 沐浴露2 ACO压缩版_4e83ded0-c6dc-4d9c-86fa-312c66652e59.mp4",
+        "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "image_slideshow_LeHxDc": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_xQzUrE": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/ATOM_About_us_-20_e9314353-2a6f-4705-babb-9d1dafa91ece.png",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/ATOM_About_us_-23_682de643-f575-407c-a1fd-94d6c255523a.png",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_xQzUrE"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "image_slideshow_LwFemk": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_3KXtde": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/1__1_6.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/1-04.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_3KXtde"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Why Atom Fresh is perfect for active women?",
+            "text": "<p>A: Best choice for women's outdoor sports with protection against odor, heat, sweat and chafing. It is so skin friendly that can be used on women's private parts.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this natural body wash and lotion safe for sensitive skin?",
+            "text": "<p>A: Yes. Traditional cleansers often use harsh sulfates that strip the skin's acid mantle, leading to irritation. Our natural body wash creates a rich, gentle lather with 100% natural amino acid surfactant that cleanses without disrupting your skin flora. We follow it with a soothing, fragrance-balanced body lotion designed specifically to calm, comfort, and restore the barrier of reactive or sensitive skin.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Is this a non-greasy body lotion that absorbs quickly? ",
+            "text": "<p>A: Absolutely. We formulated this specifically for a frictionless, silky finish. It features a fast-absorbing blend of niacinamide and lipoamino acids that sinks into the skin in just 3 minutes. It delivers deep, comforting moisture without leaving a heavy, sticky, or greasy residue on your clothes.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does body lotion with niacinamide help firm the skin? ",
+            "text": "<p>A: Absolutely. We believe body care should meet the exact same clinical-grade standards as high-end facial skincare. This firming body lotion is powered by a targeted blend of niacinamide, ceramides, natural moisturizing factors and lipoamino acid. Together, these active ingredients work deeply to visibly smooth uneven texture, support your skin's natural elasticity, and restore a supple bounce over time. <a href=\"https://www.atomfresh.com/blogs/blog/the-secret-to-soft-skin-it-s-more-than-just-slapping-on-lotion\" target=\"_blank\" title=\"https://www.atomfresh.com/blogs/blog/the-secret-to-soft-skin-it-s-more-than-just-slapping-on-lotion\">See in details how it works →</a><br/><br/></p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Why does my skin feel tight after showering, and how does this body wash help? ",
+            "text": "<p>A: That \"tight\" or squeaky-clean feeling actually means your skin's protective moisture barrier has been stripped. Our Natural Body Wash Refined Edition is meticulously balanced to cleanse effectively while replenishing your natural lipids. It is specifically designed to work with skin’s natural pH level, and leaves your skin feeling soft, nourished, and deeply comforted the moment you step out of the water.<br/></p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How can I make my body wash and lotion fragrance last longer? ",
+            "text": "<p>A: We design our scents to be an elegant, sophisticated presence rather than an overwhelming cloud. For a beautifully sustained scent that lingers throughout the day, we recommend a layering ritual. Cleanse first with our body wash, then massage the body lotion into your skin while it is still slightly damp. Well-hydrated skin holds fragrance significantly longer than dry skin, allowing the elegant notes to gently unfold and stay with you.</p>"
+          }
+        },
+        "tab_content_D8gjVb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I struggle with 'strawberry legs' and bumps on my arms. Will this Duo help clear my skin?",
+            "text": "<p>A: Absolutely. \"Strawberry legs\" are often caused by clogged, irritated hair follicles. Our Body Wash uses Oat Amino Acids to gently cleanse without clogging pores, while the Body Lotion delivers Niacinamide (Vitamin B3) and deep hydration to calm the redness and dramatically smooth those pesky bumps over time.</p>"
+          }
+        },
+        "tab_content_yp3VdV": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the body wash leave my bathtub dangerously slippery because of the moisturizing oils?",
+            "text": "<p>A: No. We use water-soluble hydration. The Glucosides and plant extracts rinse completely clean from your skin and your tub. You get all the moisture without the hazardous, oily residue left behind by traditional \"moisturizing\" body washes.</p>"
+          }
+        },
+        "tab_content_jt9fan": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: My chest and shoulders always look dull and uneven. Can body care really fix that?",
+            "text": "<p>A: Yes, because we formulate body care like facial skincare. While the wash gently removes dull surface impurities using Soapberry Extract, the lotion delivers clinical-grade Niacinamide. This powerhouse vitamin actively fades dark spots and evens out your skin tone from the neck down.</p>"
+          }
+        },
+        "tab_content_eEj8K7": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I have crepey, aging skin on my body. Is this Duo just for hydration, or is it anti-aging?",
+            "text": "<p>A: This is a full anti-aging regimen. The hydration starts in the shower with Argan Oil Esters. Then, the lotion delivers Dipalmitoyl Hydroxyproline—a firming peptide that mimics collagen support—plus 4 types of Ceramides. It visibly plumps, firms, and restores elasticity to aging or sun-damaged skin.</p>"
+          }
+        },
+        "tab_content_behY4L": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I hate the 20-minute wait for lotion to dry before I can put on my pajamas. Is this greasy?",
+            "text": "<p>A: We solved the \"sticky pajama\" problem. By starting with a wash that doesn't strip your skin, your body isn't desperate for heavy, greasy oils. Our lotion uses a \"dry-oil\" technology (Coco-Caprylate/Caprate) that melts in within seconds. You can go straight from the shower to your silk sheets with zero sticky residue.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH",
+        "tab_content_D8gjVb",
+        "tab_content_yp3VdV",
+        "tab_content_jt9fan",
+        "tab_content_eEj8K7",
+        "tab_content_behY4L"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_A7mNBN": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_YfrnL6": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_YfrnL6"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "custom_product_img_9NcmiH",
+    "custom_product_img_VwCxGx",
+    "custom_detail_block_7_XX9K6W",
+    "custom_title_BQLiMP",
+    "text_rich_text_Ky8PDK",
+    "custom_detail_block_5_GcmYVA",
+    "custom_swiper_img_kCYyxb",
+    "custom_product_img_rxk7Un",
+    "image_slideshow_kdU6FV",
+    "custom_swiper_img_rdmLgK",
+    "video_video_product_jDYCXU",
+    "image_slideshow_LeHxDc",
+    "image_slideshow_LwFemk",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_A7mNBN"
+  ]
+}

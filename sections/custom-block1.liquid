@@ -1,0 +1,345 @@
+<style>
+    .custom-block1-{{ section.id }} .custom-block1-container {
+        display: flex;
+        align-items: stretch;
+        margin-top: 100px;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .leftView {
+        width: 50%;
+        color: #000;
+        display: flex;
+        flex-direction: column;
+        {% comment %} align-items: center; {% endcomment %}
+        justify-content: center;
+        background-color: #f9f6f1;
+    }
+    
+    .custom-block1-{{ section.id }} .custom-block1-container .leftView-content {
+        {% comment %} max-width: 90%; {% endcomment %}
+        padding: 0 90px 0 180px;
+        text-align: start;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container h2 {
+        font-size: 44px;
+        font-weight: 400;
+        margin-bottom: 11px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container p {
+        font-size: 25px;
+        font-family: "Poppins";
+    }
+
+
+    .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+        z-index: 1;
+        display: inline-block;
+        color: #FFFFFF;
+        font-size: 22px;
+        overflow: hidden;
+        position: relative;
+        border-radius: 2px;
+        margin-top: 20px;
+        padding: 12px 60px;
+        border: 1px solid #FFFFFF;
+        background-color: #000000;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button:after {
+      background-image: linear-gradient(90deg, transparent, hsla(0, 0%, 100%, .25), transparent);
+      content: "";
+      height: 100%;
+      left: 150%;
+      position: absolute;
+      top: 0;
+      transform: skew(-20deg);
+      width: 200%;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button:hover:after{
+      animation: shineAgain .75s cubic-bezier(.01, .56, 1, 1);
+    }
+
+    {% comment %} .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button:hover {
+        border: 1px solid #000000;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #000;
+        /* transition: left 0.4s ease; */
+        transition: transform .45s cubic-bezier(.785, .135, .15, .86);
+        transform-origin: right center;
+        transform: scaleX(0);
+        z-index: -1;
+        
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button:hover::before {
+        /* left: 0; */
+        transform: scale(1);
+        transform-origin: left center;
+    } {% endcomment %}
+
+    .custom-block1-{{ section.id }} .custom-block1-container .rightView {
+        width: 50%;
+    }
+
+    .custom-block1-{{ section.id }} .custom-block1-container .rightView img {
+        width: 100%;
+        display: block;
+    }
+
+    @media only screen and (max-width: 1950px) {
+      .custom-block1-{{ section.id }} .custom-block1-container h2 {
+        font-size: 38px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container p {
+        font-size: 26px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+        font-size: 22px;
+        padding: 10px 70px;
+      }
+    }
+
+    @media only screen and (max-width: 1700px) {
+      .custom-block1-{{ section.id }} .custom-block1-container h2 {
+        font-size: 36px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container p {
+        font-size: 24px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+        font-size: 20px;
+        padding: 8px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 1550px) {
+      .custom-block1-{{ section.id }} .custom-block1-container h2 {
+        font-size: 34px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container p {
+        font-size: 22px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+        font-size: 18px;
+        padding: 6px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 1230px) {
+      .custom-block1-{{ section.id }} .custom-block1-container h2 {
+        font-size: 32px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container p {
+        font-size: 20px;
+      }
+
+      .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+        font-size: 18px;
+        padding: 6px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 760px) {
+        .custom-block1-{{ section.id }} .custom-block1-container {
+            margin-top: 0;
+            flex-direction: column-reverse;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container .leftView {
+            width: 100%;
+            align-items: flex-start;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container .leftView-content {
+            margin: 30px;
+            width: 88%;
+            padding: 0;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container h2 {
+            width: 284px;
+            font-size: 26px;
+            line-height: normal;
+            margin-bottom: 10px;
+            word-break: break-all;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container p {
+            font-size: 12px;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container .rightView {
+            width: 100%;
+        }
+
+        .custom-block1-{{ section.id }} .custom-block1-container .custom-animation-button {
+            margin-top: 14px;
+            font-size: 12px;
+            padding: 10px 50px;
+        }
+    }
+</style>
+<div class="custom-block1-{{ section.id }}" style="{% if section.settings.margin %} margin: {{ section.settings.margin }} {% endif %}">
+    <div class="custom-block1-container">
+        <div class="rightView">
+          {% comment %} <img src="{{ section.settings.image-pc | img_url: '1200x' }}" alt="{{ section.settings.alt }}"
+            width="100%"
+            height="100%"> {% endcomment %}
+          {%- liquid
+            assign pc_width = 1920
+            assign phone_width = 828
+            
+            if section.settings.image-pc
+                assign pc_height = pc_width | divided_by: section.settings.image-pc.aspect_ratio | round
+            else
+                assign pc_height = 600
+            endif
+            
+            if section.settings.image-phone
+                assign phone_height = phone_width | divided_by: section.settings.image-phone.aspect_ratio | round
+            else
+                assign phone_height = 1100
+            endif
+          -%}
+          <picture>
+            {%- comment -%} 移动端图片 (≤760px) {%- endcomment -%}
+            <source media="(max-width: 760px)" 
+              srcset="{{ section.settings.image-phone | image_url: width: 828, format: 'webp', quality: 65 }} 828w,
+                      {{ section.settings.image-phone | image_url: width: 640, format: 'webp', quality: 65 }} 640w"
+              width="{{ phone_width }}"
+              height="{{ phone_height }}">
+            
+            {%- comment -%} 桌面端图片 (>760px) {%- endcomment -%}
+            <source media="(min-width: 761px)" 
+              srcset="{{ section.settings.image-pc | image_url: width: 1920, format: 'webp', quality: 65 }} 1920w,
+                      {{ section.settings.image-pc | image_url: width: 1440, format: 'webp', quality: 65 }} 1440w,
+                      {{ section.settings.image-pc | image_url: width: 1200, format: 'webp', quality: 65 }} 1200w"
+              sizes="(min-width: 761px) 672px, 100vw"
+              width="672"
+              height="{{ pc_height }}">
+            
+            {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+            <img src="{{ section.settings.image-pc | image_url: width: 1920, format: 'webp', quality: 65 }}" 
+                alt="{{ section.settings.alt | default: 'AtomFresh' | escape }}" 
+                width="{{ pc_width }}"
+                height="{{ pc_height }}"
+                loading="lazy"
+                decoding="async"
+                fetchpriority="low"
+                style="max-width:100%;height:auto;">
+            </picture>
+        </div>
+        <div class="leftView">
+            <div class="leftView-content">
+                <h2>{{ section.settings.title }}</h2>
+                <p>{{ section.settings.subTitle }}</p>
+                <a href="{{ section.settings.link }}" class="custom-animation-button">Discover Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "custom-block1",
+  "class": "section",
+  "settings": [
+    {
+        "type": "image_picker",
+        "id": "image-pc",
+        "label": "Image",
+        "info": "电脑端图片"
+    },
+    {
+        "type": "image_picker",
+        "id": "image-phone",
+        "label": "Image",
+        "info": "手机端图片"
+    },
+    {
+        "type": "url",
+        "id": "link",
+        "label": "Link",
+        "info": "Optional"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "title",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle",
+      "label": "subTitle",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    }
+  ],
+  "blocks": [
+
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        }
+      ]
+    },
+
+  ],
+  "presets": [
+    {
+      "name":" custom-block1"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

@@ -1,0 +1,238 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image-with-text-overlay": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/2024-03-05_8.48.52.png",
+        "image_height": "original",
+        "bg_image_overlay_opacity": 0,
+        "parallax": false,
+        "title": "",
+        "text": "",
+        "colors": "light",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#262428"
+      }
+    },
+    "accordion": {
+      "type": "accordion",
+      "blocks": {
+        "accordion-0": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Place your question or heading here",
+            "text": "<p>Here you can place an explanation or answer to the question.</p>"
+          }
+        },
+        "accordion-1": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Place your question or heading here",
+            "text": "<p>Here you can place an explanation or answer to the question.</p>"
+          }
+        },
+        "accordion-2": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Place your question or heading here",
+            "text": "<p>Here you can place an explanation or answer to the question.</p>"
+          }
+        },
+        "accordion-3": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Place your question or heading here",
+            "text": "<p>Here you can place an explanation or answer to the question.</p>"
+          }
+        },
+        "accordion-4": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Place your question or heading here",
+            "text": "<p>Here you can place an explanation or answer to the question.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion-0",
+        "accordion-1",
+        "accordion-2",
+        "accordion-3",
+        "accordion-4"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "rich-text": {
+      "type": "text--rich-text",
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "accent"
+      }
+    },
+    "contact-form": {
+      "type": "section--contact-form",
+      "blocks": {
+        "contact-form-0": {
+          "type": "name_input",
+          "disabled": true,
+          "settings": {
+            "required": true,
+            "input_width": "partial"
+          }
+        },
+        "contact-form-1": {
+          "type": "email_input",
+          "disabled": true,
+          "settings": {
+            "required": true,
+            "input_width": "partial"
+          }
+        },
+        "contact-form-3": {
+          "type": "message_input",
+          "disabled": true,
+          "settings": {
+            "required": true,
+            "input_width": "full"
+          }
+        },
+        "custom_input": {
+          "type": "custom_input",
+          "disabled": true,
+          "settings": {
+            "placeholder": "How did you hear about us?",
+            "required": false,
+            "input_width": "full"
+          }
+        }
+      },
+      "block_order": [
+        "contact-form-0",
+        "contact-form-1",
+        "contact-form-3",
+        "custom_input"
+      ],
+      "disabled": true,
+      "settings": {
+        "form_width": "narrow",
+        "form_title": "Contact us",
+        "form_description": "<p>We greatly value the feedback and interactions with our customers! If you have any queries, worries, positive comments, or simply want to drop a greeting, please don't hesitate to utilize the contact form,email us at info@atomfresh.com. Our dedicated team is here to assist you on weekdays between 9am and 5pm ET.</p>",
+        "section_color_scheme": "white"
+      }
+    },
+    "image-with-text": {
+      "type": "image--image-with-text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/20240202-140055.jpg",
+        "text_overlapping_image": false,
+        "section-width": "content",
+        "layout": "left",
+        "text_alignment": "center",
+        "title": "Scent Up",
+        "text": "<p>Each of our deodorants is carefully formulated using natural ingredients, such as plant-based extracts, essential oils, and gentle moisturizers, to provide effective odor protection while respecting your skin's needs. Say goodbye to harsh chemicals and embrace the power of nature with our range of ten delightful scents, tailored to suit your unique preferences and elevate your daily self-care routine.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "light"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter--newsletter",
+      "disabled": true,
+      "settings": {
+        "newsletter_heading": "Join our Mailing List",
+        "newsletter_description": "",
+        "colors": "white"
+      }
+    },
+    "section_contact_form_x3JbaN": {
+      "type": "section--contact-form",
+      "blocks": {
+        "name_input_tDK7tY": {
+          "type": "name_input",
+          "settings": {
+            "required": true,
+            "input_width": "partial"
+          }
+        },
+        "email_input_h4RUcp": {
+          "type": "email_input",
+          "settings": {
+            "required": true,
+            "input_width": "partial"
+          }
+        },
+        "message_input_bg8t6M": {
+          "type": "message_input",
+          "settings": {
+            "required": true,
+            "input_width": "full"
+          }
+        }
+      },
+      "block_order": [
+        "name_input_tDK7tY",
+        "email_input_h4RUcp",
+        "message_input_bg8t6M"
+      ],
+      "disabled": true,
+      "settings": {
+        "form_width": "narrow",
+        "form_title": "Contact us",
+        "form_description": "<p>We greatly value the feedback and interactions with our customers! If you have any queries, worries, positive comments, or simply want to drop a greeting, please don't hesitate to utilize the contact form,email us at info@atomfresh.com. Our dedicated team is here to assist you on weekdays between 9am and 5pm ET.</p>",
+        "section_color_scheme": "white"
+      }
+    },
+    "image_image_with_text_y6EBKb": {
+      "type": "image--image-with-text",
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/20250618-182510_1_1.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "left",
+        "title": "Contact",
+        "text": "<p>We greatly value the feedback and interactions with our customers! If you have any queries, worries, positive comments, or simply want to drop a greeting, please don't hesitate to email us at <strong>info@atomfresh.com</strong>. </p><p>Our dedicated team is here to assist you on weekdays between <strong>9am and 5pm ET.</strong></p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "white"
+      }
+    }
+  },
+  "order": [
+    "image-with-text-overlay",
+    "accordion",
+    "rich-text",
+    "contact-form",
+    "image-with-text",
+    "newsletter",
+    "section_contact_form_x3JbaN",
+    "image_image_with_text_y6EBKb"
+  ]
+}

@@ -1,0 +1,56 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "template--collections-list",
+      "settings": {
+        "banner-image-size": "original",
+        "parallax": true,
+        "show_title": false,
+        "layout": "preview",
+        "items_per_row": 4,
+        "show_options": "selected",
+        "selected_collections": [
+          "bestsellers",
+          "deodorants",
+          "body-care",
+          "multi-flavor-set"
+        ]
+      }
+    },
+    "custom_product_item_ceVjBR": {
+      "type": "custom-product-item",
+      "disabled": true,
+      "name": "custom-product-item",
+      "settings": {
+        "title": "",
+        "richtext": "",
+        "collection": "all"
+      }
+    },
+    "custom_class_product_NHktV9": {
+      "type": "custom-class-product",
+      "disabled": true,
+      "name": "custom-class-product",
+      "settings": {
+        "title": "Text details",
+        "richtext": "",
+        "link": "",
+        "collection": "all"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_product_item_ceVjBR",
+    "custom_class_product_NHktV9"
+  ]
+}

@@ -1,0 +1,393 @@
+<style>
+  .{{ section.id }}{
+    width:100%;
+  }
+  .{{ section.id }} .swiper-button-next svg,.{{ section.id }} .swiper-button-prev svg{
+    display: none
+  }
+  .custom-index-section3{
+    width:100%;
+    {% comment %} padding:90px 0 120px; {% endcomment %}
+    overflow: hidden;
+    margin: 120px 0 80px;
+
+  }
+  .custom-index-section3 h2{
+   font-size: 38px;
+    color: #000;
+    margin: 0 auto 50px;
+    text-align: center;
+   text-transform: uppercase;
+      /* font-family:"Playfair Display", serif; */
+     /* font-family:"Poppins Medium", serif;  */
+     font-family:"Times New Roman", Times, serif;
+    /* font-weight: bolder; */
+     -webkit-text-stroke: 0.3px;
+
+  }
+  .custom-index-section3 .list{
+    width:100%;
+    height:auto;
+    margin:0 auto;
+    {% comment %} display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center; {% endcomment %}
+  }
+  .custom-index-section3 .list .item{
+    {% comment %} width:19%; {% endcomment %}
+    height:auto;
+  }
+
+  .swiper-container-{{ section.id }} .swiper-scrollbar{
+    display:none;
+  }
+  
+  .swiper-wrapper .swiper-slide .item .img{
+    width:100%;
+    overflow: hidden;
+  }  
+
+  .{{ section.id }} .swiper-wrapper .swiper-slide .item {
+    position: relative;
+  }
+  
+  .{{ section.id }} .custom-index-section3 .title {
+    color: #FFFFFF;
+    font-size: 26px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media only screen and (min-width: 1025px) {
+    .{{ section.id }} .swiper-wrapper .swiper-slide {
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+    }
+
+    .{{ section.id }} .swiper-wrapper .swiper-slide .item {
+      transition: all .45s;
+    }
+
+    .{{ section.id }} .swiper-wrapper .swiper-slide .item:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  @media only screen and (max-width: 750px) {
+    .custom-index-section3{
+        padding:0px 30px 40px;
+    }
+    .custom-index-section3 .list{
+      width:100%;
+      margin:0 auto;
+      gap: 10px;
+      padding:0;
+    }
+    .custom-index-section3 .list .item{
+      {% comment %} width:48.5%; {% endcomment %}
+      flex-basis: calc(50% - 5px);
+    }
+
+    .custom-index-section3 .list .item:last-of-type {
+      flex: 1;
+      width: 100%;
+    }
+
+    .custom-index-section3 h2{
+      font-size: 22px;
+      margin: 0 0 20px 0;
+    }
+  }
+
+  .custom-index-section3 .custom-product-pc{
+    display:block;
+  }
+  .custom-index-section3 .custom-product-phone{
+    display:none;;
+  }
+  @media only screen and (max-width: 750px) {
+    .custom-index-section3 {
+      margin: 40px 0 20px;
+    }
+
+    .custom-index-section3 .custom-product-pc{
+      display:none;
+    }
+    .custom-index-section3 .custom-product-phone{
+      display:block;
+    }
+
+    .swiper-container-{{ section.id }} .swiper-scrollbar-{{ section.id }}{
+      display:block;
+      width:100px;
+      margin:0 auto;
+      position: relative;
+      bottom: -14px;
+      left: 0;
+      right: 0;
+      height:1px;  /* 滚动条高度 */
+      background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+    }
+
+      /* 自定义滚动条的样式 */
+    .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+      background-color: #000;  /* 滚动条的拖动部分的颜色 */
+      border-radius: 4px;  /* 滚动条的圆角 */
+      width:30% !important;
+      opacity: 1;
+    }
+
+    .{{ section.id }} .custom-index-section3 .title {
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="{{ section.id }}">
+  <div class="custom-index-section3">
+    <div class="list">
+      <div class="swiper-container-{{ section.id }}">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            <div class="swiper-slide">
+              <div class="item">
+                <div class="img">
+                  <a href="{{ block.settings.link }}">
+                    {% comment %} <img
+                      src="{{ block.settings.image-phone | img_url: '800x' }}"
+                      srcset="
+                        {{ block.settings.image-phone | img_url: '300x' }} 300w,
+                        {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                        {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '600x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '700x' }} 700w,
+                        {{ block.settings.image-phone | img_url: '800x' }} 800w,
+                        {{ block.settings.image-phone | img_url: '1200x' }} 1200w
+                      "
+                      sizes="
+                        (max-width: 500px) 18vw,
+                        (max-width: 800px) 18vw,
+                        (max-width: 1200px) 18vw,
+                        (max-width: 1600px) 18vw,
+                        18vw
+                      "
+                      alt="{{ block.settings.title | escape }}"
+                      loading="lazy"
+                      width="100%"
+                      height="100%"
+                      class="custom-product-phone"
+                    >
+                    <img
+                      src="{{ block.settings.image-pc | img_url: '800x' }}"
+                      srcset="
+                        {{ block.settings.image-pc | img_url: '300x' }} 300w,
+                        {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                        {{ block.settings.image-pc | img_url: '500x' }} 500w,
+                        {{ block.settings.image-pc | img_url: '600x' }} 500w,
+                        {{ block.settings.image-pc | img_url: '700x' }} 700w,
+                        {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                        {{ block.settings.image-pc | img_url: '1200x' }} 1200w
+                      "
+                      sizes="
+                        (max-width: 500px) 18vw,
+                        (max-width: 800px) 18vw,
+                        (max-width: 1200px) 18vw,
+                        (max-width: 1600px) 18vw,
+                        18vw
+                      "
+                      alt="{{ block.settings.title | escape }}"
+                      loading="lazy"
+                      width="100%"
+                      height="100%"
+                      class="custom-product-pc"
+                    > {% endcomment %}
+                      {%- liquid
+                      assign pc_width = 1920
+                      assign phone_width = 828
+
+                      if block.settings['image-pc']
+                        assign pc_height = pc_width | divided_by: block.settings['image-pc'].aspect_ratio | round
+                      else
+                        assign pc_height = 600
+                      endif
+
+                      if block.settings['image-phone']
+                        assign phone_height = phone_width | divided_by: block.settings['image-phone'].aspect_ratio | round
+                      else
+                        assign phone_height = 1100
+                      endif
+                    -%}
+
+                    <picture>
+                      {%- comment -%} 移动端图片 {%- endcomment -%}
+                      <source
+                        media="(max-width: 749px)"
+                        type="image/webp"
+                        srcset="
+                          {{ block.settings.image-phone | image_url: width: 200, format: 'webp', quality: 85 }} 200w,
+                          {{ block.settings.image-phone | image_url: width: 300, format: 'webp', quality: 85 }} 300w,
+                          {{ block.settings.image-phone | image_url: width: 400, format: 'webp', quality: 85 }} 400w
+                        "
+                        sizes="18vw"
+                      >
+
+                      {%- comment -%} 桌面端图片 {%- endcomment -%}
+                      <source
+                        media="(min-width: 750px)"
+                        type="image/webp"
+                        srcset="
+                          {{ block.settings.image-pc | image_url: width: 300, format: 'webp', quality: 85 }} 300w,
+                          {{ block.settings.image-pc | image_url: width: 400, format: 'webp', quality: 85 }} 400w,
+                          {{ block.settings.image-pc | image_url: width: 600, format: 'webp', quality: 85 }} 600w,
+                          {{ block.settings.image-pc | image_url: width: 800, format: 'webp', quality: 85 }} 800w
+                        "
+                        sizes="
+                          (max-width: 1200px) 18vw,
+                          (max-width: 1600px) 15vw,
+                          250px
+                        "
+                      >
+
+                      {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+                      <img
+                        src="{{ block.settings.image-pc | image_url: width: 400, format: 'webp', quality: 85 }}"
+                        alt="{{ block.settings.title | escape }}"
+                        loading="lazy"
+                        width="{{ block.settings.image-pc.width }}"
+                        height="{{ block.settings.image-pc.height }}"
+                        class="custom-product-img"
+                      >
+                    </picture>
+                  </a>
+                </div>
+                <a href="{{ block.settings.link }}" class="title">{{ block.settings.title | escape }}</a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        <div class="swiper-scrollbar-{{ section.id }}"></div>
+      </div>
+    </div>
+  </div>
+  <!-- custom-index-section2 end -->
+</div>
+
+<script>
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+    slidesPerView: 1, // 每次显示1.5个商品
+    spaceBetween: 20, // 每个商品之间的间距（可根据需要调整）
+    loop: false, // 循环滑动
+    scrollbar: {
+      el: '.swiper-scrollbar-{{ section.id }}', // 指定滚动条容器
+      hide: false, // 禁止隐藏滚动条
+      draggable: true, // 启用拖动滚动条
+      dragSize: 'auto', // 自动计算拖动块的大小
+      dragRatio: 0.5, // 设置拖动块的比例，防止超出
+    },
+
+    breakpoints: {
+      // 适配不同屏幕尺寸
+      1024: {
+        slidesPerView: 5, // 在较大屏幕上显示3个商品
+      },
+      768: {
+        slidesPerView: 2, // 在中等屏幕上显示2个商品
+      },
+      480: {
+        slidesPerView: 1.2, // 在小屏幕上显示1个商品
+        spaceBetween: 20,
+      },
+      300: {
+        slidesPerView: 1.2, // 在小屏幕上显示1个商品
+        spaceBetween: 20,
+      },
+    },
+  });
+</script>
+
+{% schema %}
+{
+  "name": "custom-index-section3",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt keyword",
+      "info": "关键词"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text details"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "移动端图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-index-section3"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

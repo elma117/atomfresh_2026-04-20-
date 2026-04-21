@@ -1,0 +1,1391 @@
+<style>
+    .{{ section.id }} .custom-index-swiper-content{
+        margin:{{ section.settings.margin }};
+        width:100%;
+        overflow: hidden;
+        /* padding:0px 30px 0 30px; */
+        box-sizing: border-box;
+        position: relative;
+    }
+    .custom-swiper-wrap{
+        overflow: hidden;
+        position: relative;
+    }
+    .custom-swipoer-phone{
+        display:none;
+    }
+
+    .swiper-container-{{ section.id }}{
+        position: relative;
+    }
+    /* 自定义分页器样式 */
+    .custom-index-swiper-content .swiper-pagination-{{ section.id }} {
+        position: absolute;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        text-align: center;
+    }
+
+
+    .swiper-container-{{ section.id }} .swiper-scrollbar{
+        display:block;
+        width:100px;
+        margin:0 auto;
+        position: relative;
+        bottom:30px;
+        left: 0;
+        right: 0;
+        height:1px;  /* 滚动条高度 */
+        background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+        z-index:10;
+    }
+
+    /* 自定义滚动条的样式 */
+    .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+        background-color: #000;  /* 滚动条的拖动部分的颜色 */
+        border-radius: 4px;  /* 滚动条的圆角 */
+        width:50% !important;
+        opacity: 1;
+    }
+
+    .swiper-wrapper {
+        align-items: flex-end !important;
+    }
+
+    .swiper-wrapper .swiper-slide .item .img{
+
+    }
+    .swiper-wrapper .swiper-slide .item .img img{
+        width:100%;
+        height:auto;
+        {% comment %} max-height: 80vh; {% endcomment %}
+        vertical-align: middle;
+        /* border-radius: 10px; */
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .bannerLink {
+      display: none;
+    }
+
+    {% comment %} 文本样式 {% endcomment %}
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-left {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        display: flex;
+        {% comment %} align-items: center; {% endcomment %}
+        align-items: flex-end;
+        justify-content: flex-start;
+    }
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-center {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        display: flex;
+        align-items: flex-end;
+        {% comment %} align-items: center; {% endcomment %}
+        justify-content: center;
+        margin-bottom: calc(4%);
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-content {
+      color: #FFFFFF;
+      font-size: 20px;
+      letter-spacing: 1px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content {
+      color: #FFFFFF;
+      font-size: 20px;
+      letter-spacing: 0px;
+      display: flex;
+      flex-direction: column;
+      margin-left: calc(5% - 10px);
+      margin-bottom: calc(5%);
+      align-items: flex-start;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content  .desc-wrap-left .desc-content .desc-title {
+      font-size: 50px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      font-style: oblique;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .swiper-slide:first-of-type .desc-wrap-left .desc-content .desc-title {
+      font-size: 35px;
+      display: flex;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-content p {
+      font-size: 18px;
+      margin-bottom: 0;
+    }
+
+    @media only screen and (max-width: 1920px) {
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+        font-size: 44px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .swiper-slide:first-of-type .desc-wrap-left .desc-content .desc-title {
+        font-size: 44px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .desc-content p {
+        font-size: 16px;
+      }
+    }
+
+    @media only screen and (max-width: 1730px) {
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+        font-size: 36px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .desc-content p {
+        font-size: 14px;
+      }
+    }
+
+    @media only screen and (max-width: 1039px) {
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+        font-size: 22px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .swiper-slide:first-of-type .desc-wrap-left .desc-content .desc-title {
+        font-size: 22px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-label {
+        font-size: 10px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .desc-content p {
+        font-size: 10px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .custom-button {
+        padding: 6px 50px !important;
+      }
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-title {
+      font-size: 46px;
+      margin-bottom: 0;
+      letter-spacing: 1px;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-content p {
+      font-size: 20px;
+      margin-bottom: 0;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .custom-button {
+      padding: 8px 80px;
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .custom-button {
+      z-index: 1;
+      display: inline-block;
+      color: {{ section.settings.btn_text_color }};
+      font-size: 17px;
+      font-weight: 600;
+      overflow: hidden;
+      position: relative;
+      border-radius: 0;
+      margin-top: 30px;
+      {% comment %} padding: 15px 80px; {% endcomment %}
+      padding: 13px 40px;
+      {% comment %} border: 1px solid #FFFFFF; {% endcomment %}
+      background-color: {{ section.settings.btn_bg_color }};
+      text-decoration: none;
+      will-change: border-color;
+      transition: border-color 0.3s ease;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button1 {
+    color: #333333;
+    background-color: #ffffff;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button1:active {
+    color: #FFFFFF;
+    background-color: #000000;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button3 {
+    color: #ffffff;
+    background-color: #000000;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button3:after {
+    background-image: linear-gradient(90deg, transparent, hsla(0, 0%, 100%, .25), transparent);
+    content: "";
+    height: 100%;
+    left: 150%;
+    position: absolute;
+    top: 0;
+    transform: skew(-20deg);
+    width: 200%;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button3:hover:after{
+    animation: shineAgain .75s cubic-bezier(.01, .56, 1, 1);
+  }
+
+  {% comment %} .{{ section.id }} .custom-index-swiper-content .custom-animation-button3:active {
+    color: #FFFFFF;
+    background-color: #000000;
+  } {% endcomment %}
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 102%;
+      background: #000;
+      transition: transform .45s cubic-bezier(.785, .135, .15, .86);
+      transform-origin: right center;
+      transform: scaleX(0);
+      z-index: -1;
+      will-change: transform;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover {
+      border-color: #000000;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover::before {
+      transform: scaleX(1);
+      transform-origin: left center;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:focus::before {
+      transform: scaleX(1);
+  }
+
+  .sub-title-pc {
+    display:block;
+  }
+
+  .sub-title-mobile {
+    display:none;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-title-pc {
+    display: block;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-label {
+    {% comment %} color: #FFF; {% endcomment %}
+    font-size: 22px;
+    -webkit-text-stroke: .5px black;
+    {% comment %} font-weight: bold; {% endcomment %}
+    {% comment %} background: #000; {% endcomment %}
+    {% comment %} padding: 0 10px; {% endcomment %}
+    margin-bottom: 10px;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-title-mobile {
+    display: none;
+  }
+
+  .{{ section.id }} .desc-wrap-right {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .{{ section.id }} .desc-wrap-right .desc-content {
+    color: #000000;
+    font-size: 20px;
+    margin-right: calc(6%);
+  }
+
+  .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+    font-size: 54px;
+    letter-spacing: 0;
+    font-style: oblique;
+    margin-bottom: 5px;
+    font-family: "Times New Roman", Times, serif;
+  }
+  
+  .{{ section.id }} .desc-wrap-right .desc-content p {
+    font-size: 23px;
+  }
+
+  .{{ section.id }} .custom-animation-button2 {
+    color: #FFFFFF;
+    background-color: #000000 !important;
+  }
+
+  .{{ section.id }} .desc-wrap-right .desc-content .title-pc {
+    display: block;
+  }
+
+  .{{ section.id }} .desc-wrap-right .desc-content .title-mobile {
+    display: none;
+  }
+
+  .{{ section.id }} .desc-wrap-right .custom-button {
+    font-weight: 400;
+  }
+
+  @media only screen and (max-width: 2400px) {
+    .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+      font-size: 50px;
+    }
+    
+    .{{ section.id }} .desc-wrap-right .desc-content p {
+      font-size: 23px;
+    }
+  }
+
+  @media only screen and (max-width: 2200px) {
+    .{{ section.id }} .desc-wrap-right .desc-content {
+      margin-right: calc(4%);
+    }
+
+    .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+      font-size: 46px;
+    }
+    
+    .{{ section.id }} .desc-wrap-right .desc-content p {
+      font-size: 20px;
+    }
+  }
+
+  @media only screen and (max-width: 1900px) {
+    .{{ section.id }} .desc-wrap-right .desc-content {
+      margin-right: calc(4%);
+    }
+
+    .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+      font-size: 40px;
+    }
+    
+    .{{ section.id }} .desc-wrap-right .desc-content p {
+      font-size: 18px;
+    }
+  }
+
+  @media only screen and (max-width: 1800px) {
+    .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+      font-size: 36px;
+    }
+    
+    .{{ section.id }} .desc-wrap-right .desc-content p {
+      font-size: 16px;
+    }
+  }
+
+    @media only screen and (max-width: 1500px) and (min-width: 1040px) {
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+        font-size: 26px;
+        margin-bottom: 6px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .swiper-slide:first-of-type .desc-wrap-left .desc-content .desc-title {
+        font-size: 26px;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content p {
+        font-size: 12px;
+        text-align: start;
+        letter-spacing: 0;
+      }
+
+      .{{ section.id }} .custom-index-swiper-content .custom-button {
+        padding: 10px 50px;
+      }
+
+      .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+        font-size: 32px;
+      }
+      
+      .{{ section.id }} .desc-wrap-right .desc-content p {
+        font-size: 14px;
+      }
+    }
+
+    @media only screen and (max-width: 1400px) {
+      .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+        font-size: 30px;
+      }
+      
+      .{{ section.id }} .desc-wrap-right .desc-content p {
+        font-size: 13px;
+      }
+    }
+
+    @media only screen and (max-width: 1300px) {
+      .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+        font-size: 28px;
+      }
+      
+      .{{ section.id }} .desc-wrap-right .desc-content p {
+        font-size: 12px;
+      }
+    }
+
+    @media only screen and (max-width: 1200px) {
+      .{{ section.id }} .desc-wrap-right .desc-content {
+        margin-right: calc(4%);
+      }
+
+      .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+        font-size: 22px;
+      }
+      
+      .{{ section.id }} .desc-wrap-right .desc-content p {
+        font-size: 12px;
+      }
+
+      .{{ section.id }} .desc-wrap-right .desc-content .custom-button {
+        padding: 6px 30px !important;
+      }
+    }
+
+    @media only screen and (max-width: 760px) {
+        .{{ section.id }} .custom-index-swiper-content{
+            margin:{{ section.settings.margin-m }};
+            /* padding:0 22px; */
+
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button3 {
+          padding: 5px 50px !important;
+          font-size: 14px !important;
+        }
+
+        .swiper-wrapper .swiper-slide .item .img img{
+            /* max-height:82vh;   */
+            max-height:inherit;
+        }
+        .custom-swiper-pc{
+            display:none;
+        }
+        .custom-swipoer-phone{
+            display:block;
+        }
+
+        .sub-title-pc {
+          display:none;
+        }
+
+        .sub-title-mobile {
+          display:block;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-label {
+          font-size: 12px;
+          margin-bottom: 10px;
+          -webkit-text-stroke: initial;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .bannerLink {
+          display: block;
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          z-index: 1;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left {
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          {% comment %} align-items: flex-start; {% endcomment %}
+          align-items: center;
+          justify-content: center;
+        }
+
+        {% comment %} .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-wrap-center {
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: flex-start;
+          {% comment %} align-items: center; {% endcomment %}
+          justify-content: center;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-wrap-center {
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        } {% endcomment %}
+
+        {% comment %} 上下居中 {% endcomment %}
+        .{{ section.id }} .custom-index-swiper-content .desc-content {
+          width: 450px;
+          max-width: 90%;
+          margin-left: 0;
+          margin-top: 20px;
+          letter-spacing: 0px;
+          align-items: center !important;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center {
+          margin-bottom: 0;
+          margin-top: -40px;
+          align-items: center;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-content {
+          letter-spacing: 0px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+          font-size: 20px;
+          {% comment %} text-align: center; {% endcomment %}
+          {% comment %} font-size: 32px; {% endcomment %}
+          margin-bottom: 6px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content .desc-title {
+          font-size: 24px;
+          line-height: 1.1;
+          margin-bottom: 10px;
+        }
+        
+        .{{ section.id }} .custom-index-swiper-content .swiper-slide:first-of-type .desc-wrap-left .desc-content .desc-title {
+          width: 240px;
+          font-size: 26px;
+          line-height: 1.1;
+          text-align: center;
+          margin-bottom: 10px;
+          flex-direction: column;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-content p {
+          font-size: 12px;
+          text-align: center;
+          letter-spacing: 0;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-title {
+          font-size: 22px;
+          margin-bottom: 2px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-title-pc {
+          display: none;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .desc-title-mobile {
+          display: block;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .desc-content p {
+          {% comment %} font-size: 18px; {% endcomment %}
+          {% comment %} width: 230px; {% endcomment %}
+          font-size: 15px;
+          text-align: center;
+          {% comment %} margin-bottom: 14px; {% endcomment %}
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-button,.{{ section.id }} .custom-index-swiper-content .desc-wrap-center .custom-button {
+            font-size: 16px;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-left .custom-button {
+          padding: 6px 20px !important;
+          font-size: 14px;
+          font-weight: 600;
+          margin-top: 18px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap-center .custom-button {
+          padding: 8px 30px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button::before {
+            display: none;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover {
+            background-color: #000000;
+        }
+
+        .{{ section.id }} .desc-wrap-right {
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          z-index: 1;
+          display: flex;
+          align-items: flex-start;
+          justify-content: center;
+        }
+
+        .{{ section.id }} .desc-wrap-right .desc-content {
+          margin: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin-top: calc(7%);
+        }
+
+        .{{ section.id }} .desc-wrap-right .desc-content .title-pc {
+          display: none;
+        }
+
+        .{{ section.id }} .desc-wrap-right .desc-content .title-mobile {
+          display: block;
+        }
+
+        .{{ section.id }} .desc-wrap-right .desc-content .desc-title {
+          font-size: 22px;
+          line-height: 1.1;
+          text-align: center;
+          margin-bottom: 12px;
+        }
+        
+        .{{ section.id }} .desc-wrap-right .desc-content p {
+          font-size: 12px;
+          text-align: center;
+        }
+
+        .{{ section.id }} .desc-wrap-right .desc-content .custom-button {
+          font-size: 14px;
+          margin-top: 15px;
+          padding: 6px 24px !important;
+        }
+    }
+</style>
+<div class="{{ section.id }}">
+  <div class="custom-index-swiper-content">
+    <!--
+      <div class="top">
+        <h2>{{ section.settings.title }}</h2>
+        <div class="txt">{{ section.settings.richtext }}</div>
+      </div>
+    -->
+
+    <div class="custom-swiper-wrap">
+      <div class="swiper-container-{{ section.id }}">
+        <div class="swiper-wrapper" style="align-items: flex-end !important;">
+          {% for block in section.blocks %}
+            <div class="swiper-slide">
+              <div class="item">
+                <div class="img">
+                  {% if block.settings.link != blank %}
+                    <a href="{{ block.settings.link }}" title="AtomFresh {{ block.settings.title }}">
+                  {% endif %}
+                  {% comment %}
+                    <img src="{{ block.settings.image-pc | img_url: 'master' }}" class="custom-swiper-pc"   alt="AtomFresh {{ block.settings.title }}" >
+                    <img src="{{ block.settings.image-phone | img_url: 'master' }}" class="custom-swipoer-phone"   alt="AtomFresh {{ block.settings.title }}" >
+                  {% endcomment %}
+                  {% if forloop.first %}
+
+                    <img
+                      src="{{ block.settings.image-pc | img_url: '1200x' }}"
+                      srcset="
+                        {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                        {{ block.settings.image-pc | img_url: '600x' }} 600w,
+                        {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                        {{ block.settings.image-pc | img_url: '1200x' }} 1200w,
+                        {{ block.settings.image-pc | img_url: '1600x' }} 1600w,
+                        {{ block.settings.image-pc | img_url: '2100x' }} 2100w,
+                        {{ block.settings.image-pc | img_url: '2500x' }} 2500w,
+                        {{ block.settings.image-pc | img_url: '2900x' }} 2900w
+                      "
+                      sizes="
+                        (max-width: 479px) 85vw,
+                        (max-width: 767px) 85vw,
+                        (max-width: 1199px) 85vw,
+                        (max-width: 1500px) 85vw,
+                        (max-width: 2100px) 100vw,
+                        100vw
+                      "
+                      alt="AtomFresh {{ block.settings.title }}"
+                      width="100%"
+                      height="100%"
+                      loading="eager"
+                      fetchpriority="high"
+                      type="image/webp"
+                      class="custom-swiper-pc"
+                    >
+
+                    <img
+                      src="{{ block.settings.image-phone | img_url: '600x' }}"
+                      srcset="
+                        {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                        {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '600x' }} 600w,
+                        {{ block.settings.image-phone | img_url: '760x' }} 760w,
+                        {{ block.settings.image-phone | img_url: '960x' }} 960w,
+                      "
+                      sizes="
+                        (max-width: 400px) 100vw,
+                        (max-width: 500px) 100vw,
+                        (max-width: 600px) 100vw,
+                        (max-width: 760px) 100vw,
+                        100vw
+                      "
+                      width="100%"
+                      height="100%"
+                      loading="eager"
+                      fetchpriority="high"
+                      type="image/webp"
+                      class="custom-swipoer-phone"
+                      alt="AtomFresh {{ block.settings.title }}"
+                    >
+                  {% else %}
+                    <img
+                      src="{{ block.settings.image-pc | img_url: '1200x' }}"
+                      srcset="
+                        {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                        {{ block.settings.image-pc | img_url: '600x' }} 600w,
+                        {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                        {{ block.settings.image-pc | img_url: '1200x' }} 1200w,
+                        {{ block.settings.image-pc | img_url: '1600x' }} 1600w,
+                        {{ block.settings.image-pc | img_url: '2100x' }} 2100w,
+                        {{ block.settings.image-pc | img_url: '2500x' }} 2500w,
+                        {{ block.settings.image-pc | img_url: '3000x' }} 3000w
+                      "
+                      sizes="
+                        (max-width: 479px) 85vw,
+                        (max-width: 767px) 85vw,
+                        (max-width: 1199px) 85vw,
+                        (max-width: 1500px) 85vw,
+                        (max-width: 2100px) 100vw,
+                        100vw
+                      "
+                      alt="AtomFresh {{ block.settings.title }}"
+                      width="100%"
+                      height="100%"
+                      fetchpriority="high"
+                      class="custom-swiper-pc"
+                    >
+
+                    <img
+                      src="{{ block.settings.image-phone | img_url: '600x' }}"
+                      srcset="
+                        {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                        {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '600x' }} 600w,
+                        {{ block.settings.image-phone | img_url: '760x' }} 760w,
+                        {{ block.settings.image-phone | img_url: '900x' }} 900w,
+                        {{ block.settings.image-phone | img_url: '1000x' }} 1000w,
+                      "
+                      sizes="
+                        (max-width: 400px) 100vw,
+                        (max-width: 500px) 100vw,
+                        (max-width: 600px) 100vw,
+                        (max-width: 760px) 100vw,
+                        100vw
+                      "
+                      width="100%"
+                      height="100%"
+                      fetchpriority="high"
+                      class="custom-swipoer-phone"
+                      alt="AtomFresh {{ block.settings.title }}"
+                    >
+                  {% endif %}
+
+                  {% if block.settings.link != blank %} </a> {% endif %}
+
+                  {% comment %} {% if block.type=='title_in_left' and forloop.first %}
+                    <div class="desc-wrap-left">
+                      <div class="desc-content" style="color: #000;">
+                        {% comment %} <div class="desc-label">THE BEST-SELLING BODY CARE DUO</div> {% endcomment %}
+                        <div class="desc-title desc-title-pc" style="letter-spacing: 0;">{{ block.settings.title }}</div>
+                        <div class="desc-title desc-title-mobile" style="letter-spacing: 0;-webkit-text-stroke: .5px black;">{{ block.settings.title_mobile }}</div>
+                        <div class="sub-title-pc">
+                          <p>{{ block.settings.subTitle_pc }}</p>
+                        </div>
+                        <div class="sub-title-mobile">
+                          <p>{{ block.settings.subTitle_mobile }}</p>
+                          <p>{{ block.settings.subTitle2_mobile }}</p>
+                        </div>
+                        {%- if block.settings.link != blank -%}
+                          <a href="{{ block.settings.link }}" class="custom-button custom-animation-button3">Shop Now</a>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  {% elsif block.type=='title_in_left' %}
+                    <div class="desc-wrap-left">
+                      <div class="desc-content">
+                        <div class="desc-title">{{ block.settings.title }}</div>
+                        <div class="sub-title-pc">
+                          <p>{{ block.settings.subTitle_pc }}</p>
+                        </div>
+                        <div class="sub-title-mobile">
+                          <p>{{ block.settings.subTitle_mobile }}</p>
+                          <p>{{ block.settings.subTitle2_mobile }}</p>
+                        </div>
+                        {%- if block.settings.link != blank -%}
+                          <a href="{{ block.settings.link }}" class="custom-button custom-animation-button1">Shop Gift Ideas</a>
+                        {%- endif -%}
+                      </div>
+                    </div> {% endcomment %}
+
+                  {% if block.type=='title_in_left' %}
+                    <div class="desc-wrap-left">
+                      <div class="desc-content">
+                        <div class="desc-title">
+                          <div>{{ block.settings.title1 }}<span style="font-family: system-ui;margin-right: 4px;">,</span></div>
+                          <div>{{ block.settings.title2 }}</div>
+                        </div>
+                        <div class="sub-title-pc">
+                          <p>{{ block.settings.subTitle_pc }}</p>
+                        </div>
+                        <div class="sub-title-mobile">
+                          <p>{{ block.settings.subTitle_mobile }}</p>
+                          <p>{{ block.settings.subTitle2_mobile }}</p>
+                        </div>
+                        {%- if block.settings.link != blank -%}
+                          <a href="{{ block.settings.link }}" class="custom-button custom-animation-button1">Shop the Spring Collection</a>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  {% elsif block.type=='title_in_center' %}
+                    <div class="desc-wrap-center">
+                      <div class="desc-content">
+                        <div class="desc-title">{{ block.settings.title1 }}<span style="margin-left: 4px;font-family: Poppins, sans-serif">, </span>{{ block.settings.title2 }}</div>
+                        <div class="sub-title-pc">
+                          <p>{{ block.settings.subTitle_pc }}</p>
+                        </div>
+                        <div class="sub-title-mobile">
+                          <p>{{ block.settings.subTitle_mobile }}</p>
+                          <p>{{ block.settings.subTitle2_mobile }}</p>
+                        </div>
+                        {%- if block.settings.link != blank -%}
+                          <a href="{{ block.settings.link }}" class="custom-button custom-animation-button" style="background-color: {{ block.settings.btn_bg_color }};color: {{ block.settings.btn_text_color }};">Shop Up To 40% Off</a>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  {% elsif block.type=='title_in_right' %}
+                    <div class="desc-wrap-right">
+                      <div class="desc-content">
+                        <div class="desc-title title-pc">
+                          <div>{{ block.settings.title }}</div>
+                        </div>
+                        <div class="desc-title title-mobile">
+                          <div>{{ block.settings.title1_mobile }}</div>
+                          <div>{{ block.settings.title2_mobile }}</div>
+                        </div>
+                        <div class="sub-title-pc">
+                          <p>{{ block.settings.subTitle_pc }}</p>
+                        </div>
+                        <div class="sub-title-mobile">
+                          <p>{{ block.settings.subTitle_mobile }}</p>
+                        </div>
+                        {%- if block.settings.link != blank -%}
+                          <a href="{{ block.settings.link }}" class="custom-button custom-animation-button2">Discover Your Balm</a>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  {% endif %}
+                  {%- if block.settings.link != blank -%}
+                    <a href="{{ block.settings.link }}" class="bannerLink"></a>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        {% comment %} <div class="swiper-scrollbar"></div> {% endcomment %}
+      </div>
+
+      {% comment %} <div class="desc-wrap">
+        <div class="desc-content">
+          <h1>{{ section.settings.title }}</h1>
+          <div class="sub-title-pc">
+            <p>{{ section.settings.subTitle_pc }}</p>
+          </div>
+          <div class="sub-title-mobile">
+            <p>{{ section.settings.subTitle_mobile }}</p>
+            <p>{{ section.settings.subTitle2_mobile }}</p>
+          </div>
+          {%- if section.settings.link != blank -%}
+            <a href="{{ section.settings.link }}" class="custom-button {% if section.settings.button_animation %}custom-animation-button{% endif %}">Shop Up To 40% Off</a>
+          {%- endif -%}
+        </div>
+      </div> {% endcomment %}
+    </div>
+    <!-- custom-swiper-m -->
+  </div>
+  <!-- custom-index-swiper-content end -->
+
+  <!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> -->
+  {% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>   {% endcomment %}
+</div>
+<!-- section.id  end -->
+
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+{% comment %}
+  <script>
+    // 初始化 Swiper
+    var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1,
+      spaceBetween: 40,
+      loop: false,
+      speed: 1000,
+      autoplay: {
+        delay: 4000,  // 第一次延迟 4000ms
+        disableOnInteraction: false,
+      },
+      scrollbar: {
+        el: '.swiper-scrollbar',
+        hide: false,
+        draggable: true,
+        dragSize: 'auto',
+        dragRatio: 0.5,
+      },
+      breakpoints: {
+        1024: {
+          slidesPerView: 1,
+        },
+        768: {
+          slidesPerView: 1,
+        },
+        480: {
+          slidesPerView: 1,
+        }
+      },
+      // 监听切换事件
+      on: {
+        slideChange: function() {
+          // 从第二次切换开始,将延迟改为 6000ms
+          if (this.autoplay && this.autoplay.running) {
+            this.params.autoplay.delay = 7000;
+            console.log(this.params.autoplay.delay)
+          }
+        }
+      }
+    });
+  </script>
+{% endcomment %}
+
+<script>
+  // 初始化计数器
+  var slideChangeCount = 0;
+
+  // 初始化 Swiper
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1,
+      spaceBetween: 40,
+      loop: false,
+      speed: 1000,
+      {% comment %} autoplay: false; {% endcomment %}
+      autoplay: {
+          delay: 4000,  // 第一次和第二次延迟 4000ms
+          disableOnInteraction: false,
+      },
+      scrollbar: {
+          el: '.swiper-scrollbar',
+          hide: false,
+          draggable: true,
+          dragSize: 'auto',
+          dragRatio: 0.5,
+      },
+      breakpoints: {
+          1024: {
+              slidesPerView: 1,
+          },
+          768: {
+              slidesPerView: 1,
+          },
+          480: {
+              slidesPerView: 1,
+          }
+      },
+      // 监听自动播放开始事件
+      on: {
+          autoplayTimeLeft: function(s, time, progress) {
+              // 实时输出剩余时间调试信息
+              {% comment %} console.log('剩余时间: ' + Math.ceil(time) + 'ms, 进度: ' + (progress * 100).toFixed(2) + '%'); {% endcomment %}
+          },
+          slideChangeTransitionStart: function() {
+              slideChangeCount++;
+              {% comment %} console.log('=== 第 ' + slideChangeCount + ' 次切换 ==='); {% endcomment %}
+              {% comment %} console.log('当前索引: ' + this.activeIndex); {% endcomment %}
+
+              // 前两次切换后仍保持 4000ms，第三次切换后改为 7000ms
+              if (slideChangeCount >= 2) {
+                  this.params.autoplay.delay = 7000;
+                  {% comment %} console.log('延迟已改为: 7000ms'); {% endcomment %}
+              } else {
+                  {% comment %} console.log('当前延迟: 4000ms'); {% endcomment %}
+              }
+          },
+          autoplayStart: function() {
+              {% comment %} console.log('自动播放已启动'); {% endcomment %}
+          },
+          autoplayStop: function() {
+              {% comment %} console.log('自动播放已停止'); {% endcomment %}
+          }
+      }
+  });
+
+  // 初始状态输出
+  {% comment %} console.log('Swiper 初始化完成'); {% endcomment %}
+  {% comment %} console.log('初始延迟: ' + swiper.params.autoplay.delay + 'ms'); {% endcomment %}
+</script>
+
+{% schema %}
+{
+  "name": "custom-index-swiper2",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle_pc",
+      "label": "电脑端副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle_mobile",
+      "label": "移动端第一个副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle2_mobile",
+      "label": "移动端第二个副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_animation",
+      "label": "显示按钮动画",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "btn_bg_color",
+      "label": "按钮颜色",
+      "default": "transparent"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "按钮字体颜色",
+      "default": "#FFFFFF"
+    },
+  ],
+  "blocks": [
+    {
+      "type": "title_in_left",
+      "name": "文案在左侧",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "label": "标题 逗号左边"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "标题 逗号右边"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_pc",
+          "label": "电脑端副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "title_mobile",
+          "label": "移动端标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_mobile",
+          "label": "移动端第一个副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "subTitle2_mobile",
+          "label": "移动端第二个副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "range",
+          "id": "subTitle_size_mobile",
+          "label": "移动端副标题字号",
+          "min": 8,
+          "max": 60,
+          "step": 1,
+          "default": 15,
+          "unit": "px"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_animation",
+          "label": "显示按钮动画",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "btn_bg_color",
+          "label": "按钮颜色",
+          "default": "transparent"
+        },
+        {
+          "type": "color",
+          "id": "btn_text_color",
+          "label": "按钮字体颜色",
+          "default": "#FFFFFF"
+        },
+      ]
+    },
+    {
+      "type": "title_in_center",
+      "name": "文案在中间",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "label": "标题 逗号左边"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "标题 逗号右边"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_pc",
+          "label": "电脑端副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_mobile",
+          "label": "移动端第一个副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "subTitle2_mobile",
+          "label": "移动端第二个副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_animation",
+          "label": "显示按钮动画",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "btn_bg_color",
+          "label": "按钮颜色",
+          "default": "transparent"
+        },
+        {
+          "type": "color",
+          "id": "btn_text_color",
+          "label": "按钮字体颜色",
+          "default": "#FFFFFF"
+        },
+      ]
+    },
+    {
+      "type": "title_in_right",
+      "name": "文案在右侧",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "标题"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_pc",
+          "label": "电脑端副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "title1_mobile",
+          "label": "移动端第一个标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "title2_mobile",
+          "label": "移动端第二个标题",
+          "default": "Text details"
+        },
+        {
+          "type": "text",
+          "id": "subTitle_mobile",
+          "label": "移动端副标题",
+          "default": "Text details"
+        },
+        {
+          "type": "range",
+          "id": "subTitle_size_mobile",
+          "label": "移动端副标题字号",
+          "min": 8,
+          "max": 60,
+          "step": 1,
+          "default": 15,
+          "unit": "px"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_animation",
+          "label": "显示按钮动画",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "btn_bg_color",
+          "label": "按钮颜色",
+          "default": "transparent"
+        },
+        {
+          "type": "color",
+          "id": "btn_text_color",
+          "label": "按钮字体颜色",
+          "default": "#FFFFFF"
+        },
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-index-swiper2"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

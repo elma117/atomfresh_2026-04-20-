@@ -1,0 +1,1767 @@
+{% assign footer_item_width = '' %}
+{% case section.blocks.size %}
+{% when 1 %}
+	{% assign footer_item_width = 'large--one-whole medium--one-whole small--one-whole' %}
+{% when 2 %}
+	{% assign footer_item_width = 'large--one-half medium--one-half small--one-whole' %}
+{% when 3 %}
+	{% assign footer_item_width = 'large--one-third medium--one-half small--one-whole' %}
+{% when 4 %}
+	{% assign footer_item_width = 'large--one-quarter medium--one-half small--one-whole' %}
+{% endcase %}
+
+
+
+<style>
+/* swiper */
+.swiper-horizontal{
+  {% comment %} display: flex; {% endcomment %}
+}  
+/* FAQ */
+#shopify-section-template--24648949104951__main h2{
+    font-size: 24px;
+    font-weight:600;
+    margin: 0 0 20px 0;
+}
+#shopify-section-template--24648949104951__main  .title-h2{
+    font-size:34px;
+  font-weight: 600;
+  }
+  /*  end */
+/* contatct */
+  #shopify-section-template--24648948875575__image_image_with_text_y6EBKb h2{
+    margin:0 0 200px 0;
+    padding:0 0 10px 0;
+    border-bottom:1px solid #ccc;
+        font-size:38px;
+    font-weight: 600;
+  }
+
+   #shopify-section-template--24648948875575__image_image_with_text_y6EBKb .homepage-featured-content-box-inner, .homepage-map-content-box-inner{
+        text-align: left;
+     padding:30px 50px 30px 80px;
+  }
+
+   #shopify-section-template--24648948875575__image_image_with_text_y6EBKb  .feature-row--no-overlapping .feature_row__image_wrapper{
+    flex-direction: column;
+    justify-content: space-evenly;
+    }
+  .image-with-text-wrapper .featured-row__subtext p{
+    font-size:14px;
+  }
+.feature-row--no-overlapping .homepage-featured-content-wrapper{
+  display: flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+  #shopify-section-template--24648948875575__image_image_with_text_y6EBK  .homepage-content--image img{
+        display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    vertical-align: middle;
+  }
+  .image-with-text-wrapper .homepage-content--image.large--one-half {
+    display: flex;
+    align-items: stretch;
+    width: 70%;
+    height: 100%;
+}
+  /* end */
+
+  /* do-not-sell */
+
+
+#shopify-section-template--24648949334327__main,#shopify-section-template--24648949104951__main {
+    max-width:100% !important;
+   padding:0px 96px; 
+  width:100%;
+}
+#shopify-section-template--24648949334327__main  .grid__item,#shopify-section-template--24648949104951__main .grid__item{
+  padding:0;
+  margin:0;
+}
+/* 全局样式（只保留你需要的） */
+#shopify-section-template--24648949334327__main .content-width,
+#shopify-section-template--24648949334327__main .wrapper-padded, 
+#shopify-section-template--24648949104951__main .content-width, 
+#shopify-section-template--24648949104951__main .wrapper-padded  {
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+#shopify-section-template--24648949334327__main .template-page .main-page-container ,#shopify-section-template--24648949104951__main  .template-page .main-page-container{
+  width: 100%;
+  max-width: 100%;
+  padding: 0 !important;
+}
+
+  #shopify-section-template--24648949334327__main  .grid, .grid--full, .grid--rev, .grid-uniform ,#shopify-section-template--24648949104951__main .grid, .grid--full, .grid--rev, .grid-uniform{
+    margin:0 !important;
+  }
+ #shopify-section-template--24648949334327__main h1,#shopify-section-template--24648949104951__main h1{
+     text-align: left;
+    font-size:24px;
+    font-weight: 600;
+       margin:30px 0 50px 0;
+    padding:0 0 8px 0;
+    border-bottom:1px solid #ccc;
+  }
+ #shopify-section-template--24648949334327__main h3 ,#shopify-section-template--24648949104951__main h3{
+    margin:0 0 10px 0;
+    font-weight: 600;
+        text-align: left;
+    font-size:14px;
+  }
+ #shopify-section-template--24648949334327__main span, #shopify-section-template--24648949334327__main  p,#shopify-section-template--24648949104951__main p,#shopify-section-template--24648949104951__main span{
+    font-size:11px;
+    text-align: left;
+    margin:0px 0 0px 0;
+  }
+    #shopify-section-template--24648949104951__main ol li{
+     font-size:11px;
+    text-align: left;
+    margin:0 0 0px 0;
+  }
+  #pandectes-ccpa-container p{
+  margin:0 0 20px 0 !important;
+}  
+  #ccpa-optout-container button{
+    background: #000;
+    color: #fff;
+    padding: 0 10px;
+  }
+  /* end */
+/* 购物政策  */
+  .shopify-policy__container{
+        max-width:100% !important;
+   padding:0px 96px; 
+  }
+  .shopify-policy__title{
+    margin:30px 0 50px 0;
+    padding:0 0 8px 0;
+    border-bottom:1px solid #ccc;
+  }
+  .shopify-policy__title h1{
+     text-align: left;
+    font-size:24px;
+    font-weight: 600;
+  }
+  .shopify-policy__container h3,.shopify-policy__container h2{
+    margin:0 0 10px 0;
+    font-weight: 600;
+        text-align: left;
+    font-size:14px;
+  }
+  .shopify-policy__container span ,.shopify-policy__container p{
+    font-size:11px;
+    text-align: left;
+    margin:10px 0 4px 0;
+  }
+
+  .shopify-policy__container ul li{
+     font-size:11px;
+    text-align: left;
+    margin:0 0 0px 0;
+
+  }
+.shopify-policy__container table{
+  margin:0 0 12px 0;
+}
+  .shopify-policy__container td {
+     font-size:11px;
+    text-align: left;
+    margin:0 0 4px 0;
+   padding:7px 0;
+    
+  }
+    .shopify-policy__container td,  .shopify-policy__container th{
+      border-bottom:1px solid #ccc;
+    }
+    .shopify-policy__container th {
+      margin:0;
+    padding:0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size:14px;
+         width:47%; 
+  }
+  /* end */
+  
+/* 详情页星星 */
+  .dd-review-star{
+    font-size:10px !important;
+  }
+  /* end */
+/*  Body Care Set产品详情页标题 */
+#shopify-section-template--24648950612279__text_rich_text_CiLzPT h2{
+    font-size:55px;
+  margin:50px 0 0 0;
+} 
+#shopify-section-template--24688793420087__text_rich_text_Ky8PDK h2{
+      font-size:55px;
+  margin:50px 0 0 0;
+}  
+  /* end */
+  
+/* frequently  */
+  .vtl-product-card__title-inner{
+    font-weight:500;
+     -webkit-text-stroke: 0.3px black;
+  }
+  /* end */
+/* by cent 插件 */
+ .hIPjQh .ush-info-title{
+         font-weight: 500;
+    -webkit-text-stroke: 0.5px black;
+ } 
+ .hIPjQh .ush-info-price .ush-price{
+         font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+ } 
+ .hIPjQh .ush-info-price .ush-compare-price{
+            font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+ } 
+ .daczsP{
+       margin: 80px 0 24px 0px;
+ } 
+ .bkiXhZ .ush-bf-left{
+   gap: 4.67vw;
+ } 
+.llWyPR .ush-bf-real-price{
+      font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+}  
+.bkiXhZ .ush-left-price .ush-price .ush-np{
+      font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+}  
+ .jXzzOe .ush-product-title{
+     font-weight:500;
+     -webkit-text-stroke: 0.3px black;
+ }
+ .dVbAsZ .ush-step-item.active .ush-step-icon{
+   border: none;
+ } 
+ .dVbAsZ .ush-step-item-bottom{
+     font-weight:500;
+     -webkit-text-stroke: 0.3px black;
+ } 
+.kNisdN .ush-category-title{
+  font-family: "Times New Roman", Times, serif;
+    font-size: 26px;
+    margin: 89px 0 0 0;
+}  
+  /* end */
+/* 评分 */
+  
+.Spin_ant_spinNestedLoading__1wozJ{
+
+}
+.Layout_collapseCol__1a0eu{
+     background-color:#F6F6F6 !important;
+}  
+.Layout_accordionContent__VsWK9{
+   background-color:#F6F6F6 !important;
+} 
+.ListLayout_standard__1cJ6J{
+   background-color:#F6F6F6 !important;
+}  
+.StarArrange_standard__3CMmL .StarArrange_ratioItem__EeU7_ .StarArrange_ratioVal__1JgnN{
+  min-width:60px !important;
+ /* font-family: "Times New Roman", Times, serif;  */
+  text-align: right;
+}  
+.StarArrange_standard__3CMmL .StarArrange_ratioItem__EeU7_ [class*=ant-].ant-progress{
+      max-width: 180px !important;
+    overflow: hidden;
+   margin-left:8px;
+}  
+.ant-progress-inner{
+      background-color: #999;
+} 
+.StarArrange_standard__3CMmL .StarArrange_ratioItem__EeU7_{
+  justify-content: space-between;
+}  
+  /* end  */
+/* 产品面包屑 */
+  .product-section #breadcrumbs{
+      display: none !important;
+}  
+  /* end  */
+#slidecarthq .item .main-top button{
+  min-width: 15px;
+    height: 15px;
+}
+.tolstoy-carousel-container{
+    margin: 16px 0 100px 0 !important;
+}
+.vtl-rp-main-widget h2{
+      font-size: 35px;
+    font-weight: 600;
+  margin:100px 0 40px 0 !important;
+      text-align: center;
+    padding:0 !important;
+font-family: var(--navigation-font-stack);
+}
+ .vtl-product-card__price{
+   margin:14px 0 0 0; 
+ } 
+ .vtl-product-card__variant-select{
+       margin: 16px 0;
+ } 
+/* 详情页评分插件 */
+.Layout_isMobileAverage__36w0_, .Layout_isMobileReviewsLayout1__3BHXz{
+  align-content: flex-start;
+
+}  
+.ListLayout_standard__1cJ6J {
+      padding: 25px 10px 6px;
+}  
+.ListLayout_paging__1_Ql6{
+      text-align: left !important;
+}  
+.CommonWidget_likecon__7P2RN, .CommonWidget_time__mWBEO{
+      position: relative;
+    top: -9px;
+}  
+.Layout_collapseCol__1a0eu{
+      padding: 0 14px 30px 0;
+    margin: 0px 0 25px 0;
+  background-color:#F6F6F6;
+  height:auto;
+}  
+.AverageRating_standard__1IQ8R{
+  
+}  
+
+.Layout_isPcReviewsLayout1__3D2we{
+  /* padding: 51px 0; */
+  margin: 0 0 34px 0;
+  gap:20px;
+      align-items: center;
+}  
+.Layout_btnAndSort__18xJy{
+  margin-top: -63px;
+}  
+.CommonWidget_avatar__2tgOR{
+      display: none;
+}
+.ListLayout_standard__1cJ6J .ListLayout_basic__PlfGn .ListLayout_flag__35hGH, .ListLayout_standard__1cJ6J .ListLayout_basic__PlfGn .ListLayout_verify__2EGt4{
+    display: block;
+} 
+.ListLayout_verify__2EGt4 span{
+  color: #000 !important;
+}  
+  /* 评分 */
+.ListLayout_standard__1cJ6J .ListLayout_nickAndArea__2yDFV{
+  border:none !important;
+  padding-left:20px;
+     font-weight: 100;
+}  
+.rating-widget-dd-icon{
+  font-size: 10px !important;
+}  
+.CommonWidget_reviewContent__1Pz_d, .CommonWidget_reviewTitle__1PfQM{
+      font-weight: 100;
+    font-size:18px;
+}  
+.CommonWidget_reviewContent__1Pz_d{
+  font-size:16px;
+  color:#595757;
+}  
+.root_comment_div div:empty{
+  height: 2px !important;
+}  
+.ListLayout_standard__1cJ6J .ListLayout_vote__2MVvn{
+  margin:24px 0 0 0;
+  font-size:10px;
+}  
+.ListLayout_standard__1cJ6J .ListLayout_basic__PlfGn .ListLayout_time__ee3sh{
+  display: block;
+}  
+.vtl-product-carousel__title{
+  
+}  
+  /*  end */
+.App_reviewContainer__3-6OQ{
+  max-width:100%;
+}
+.form-success{
+  width: 65%;
+}  
+  /* footer css */
+footer.footer-main{
+  background: #f2f2f2;
+  {% comment %} #000; {% endcomment %}
+  padding:70px 0px;
+}
+.footer-header{
+  color: #757575;
+}  
+.footer-article, .footer-article a, .footer-content a{
+  color: #333 !important;
+  {% comment %} #fff !important; {% endcomment %}
+}  
+.ft-ico ul{
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.ft-ico ul li{
+  margin:0;
+  padding:0;
+}
+.ft-ico ul li svg{
+  color:#fff;
+  margin:0;
+}  
+.ft-ico ul li a{
+  margin:0;
+  padding:0;
+} 
+.ft-ico ul li:nth-child(2){
+ margin-right:4px; 
+}  
+.standalone-icon--wrapper:not(.icon-no-padding){
+  margin:0 12px 0 0 !important;
+  padding:0;
+}
+  
+.ft-grid .ft-grid-item:nth-child(1){
+  {% comment %} width:70%; {% endcomment %}
+  width: 92% !important;
+  margin: auto !important;
+} 
+
+.ft-input-group{
+  width:52%;
+ position: relative; 
+}  
+
+.pc-footer-logo-container {
+  display: none;
+}
+
+@media only screen and (min-width: 751px) {
+  .ft-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .ft-grid .ft-grid-item.newsletter-footer {
+    width: 45% !important;
+    order: 1;
+    flex: 1;
+  }
+  .ft-grid .ft-grid-item.links-footer,
+  .ft-grid .ft-grid-item.content-footer,
+  .ft-grid .ft-grid-item.social-media-footer {
+    width: 12% !important;
+    order: 2;
+  }
+  .ft-input-group {
+    width: 50% !important;
+  }
+  .footer-main .grid__item .h3 {
+    font-size: 14px !important;
+    font-family: var(--header-font-stack, sans-serif) !important;
+    -webkit-text-stroke: 0 !important;
+    margin-bottom: 25px !important;
+  }
+  .grid__item ul li span {
+    font-size: 12px !important;
+    line-height: 2 !important;
+  }
+  .site-desc {
+    font-size: 10px !important;
+    margin-top: 15px !important;
+    max-width: 90%;
+  }
+  .pc-footer-logo-container {
+    display: block;
+    width: 100%;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .pc-footer-logo-container .logo-text {
+    font-size: 15vw;
+    color: #ffffff;
+    font-family: Garamond, Baskerville, Caslon, serif;
+    font-weight: 400;
+    line-height: 0.8;
+    margin: 0;
+    padding: 0;
+  }
+  .pc-footer-logo-container img {
+    width: 100%;
+    height: auto;
+  }
+  .ft-bottom-wrap {
+    margin-top: 10px !important;
+  }
+}
+.ft-btn{
+  position: absolute;
+  right:5px;
+  top:1px;
+  color:#666;
+  border:none;
+  width:40px;
+  height:99%;
+  background:initial;
+font-size: 16px
+}
+.footer-email-input, .newsletter-footer input.footer-email-input{
+  color: #7e7e7e;
+  font-size: 15px;
+  padding: 5px 17px;
+  background: #e5e5e5;
+  border-radius: 50px !important;
+ font-family: var(--header-font-stack); 
+}
+ input::placeholder{
+  color: #7e7e7e !important;
+} 
+.footer-email-input:focus, 
+.newsletter-footer input.footer-email-input:focus {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}  
+
+.text-link-animated p{
+  margin: 10px 0 12px 6px;
+  text-transform: uppercase;
+}  
+ .ft-bottom-wrap{
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: -26px;
+  position: relative;
+  z-index: 100;
+}   
+ .ft-bottom-wrap .ft-txt{
+   color: #333;
+   font-size:10px;
+   width:55%;
+ }  
+
+.ft-ico-phone{
+  display:none
+}
+.ft-ico-pc{
+  display:block;
+  margin-left:-5px;
+}
+  
+  /* 评分 */
+.product-grid--rating{
+      display: none !important;
+}
+.dd-review {
+    margin: 6px 0;
+   /* display: none !important; */
+}
+.AverageRating_standard__1IQ8R .AverageRating_rateVal__3lslL{
+  font-weight: 500;
+    -webkit-text-stroke: 0.4px black;
+  margin-left:-3px;
+}  
+  
+  /* home video */
+ #CartContainer button.text-link-animated .cart-drawer--remove-btn, .text-link-animated a:not(.standalone-icon--wrapper){
+      {% comment %} display: none; {% endcomment %}
+} 
+
+.tolstoy-carousel-title{
+  margin:80px 0 60px 0;
+  font-size:38px !important;
+    /* font-family: "Playfair Display", serif !important;  */
+     /* font-family:"Poppins Medium", serif !important;  */
+   font-family:Garamond, Baskerville, Caslon, serif !important;  
+  /* font-weight: bold !important; */
+ text-transform: uppercase;
+   -webkit-text-stroke: 0.3px;
+}   
+#shopify-section-template--23702033531191__collection_featured_collection_DYChqG{
+  padding:10px 0 25px;
+}
+
+.Layout_collapseCol__1a0eu h2{
+      color: rgb(0, 0, 0);
+    font-size: 35px;
+    font-weight: 600;
+  font-family: var(--navigation-font-stack);
+}
+  
+  /* 插件面包屑字体*/
+.category-breadcrumbs{
+  font-family: var(--header-font-stack);
+  font-size:14px;
+  color:#000;
+}
+ .slider-section--template--23755225858359__image_slideshow_tdEWWn .slideshow--desktop-height-large{
+   height:auto !important； 
+ }   
+  
+.swiper-wrapper{
+
+}  
+.announcement_bar animated-background-text-colors.announcements_only .announcement_wrapper{
+  height:30px;
+  font-size:14px;
+}  
+
+
+.site-nav--mobile a svg, .site-nav--mobile button svg{
+      color: #000;
+}  
+.ft-logo-pc{
+  display:block;
+}  
+.ft-logo-phone{
+  display:none;
+}  
+.site-header.logo_above{
+ padding:0 !important;
+}
+  
+.footer-main{
+   padding:50px 0;  
+}
+  /* 整体宽度 */
+.content-width, .wrapper-padded{
+  /* max-width:100%; */
+  padding:0 30px;
+  max-width:98%;
+  width:98%;
+}
+  /* 详情页推荐产品 */
+#vitals-end-section{
+  width:100%;
+}  
+.ft-img{
+  width:19% !important;
+  height:auto;
+  border-right:1px solid #fff;
+  padding:15px !important;
+}  
+.ft-img img{
+  width:240px;
+  height:auto;
+}
+.ft-grid{
+   display: flex;
+    align-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+justify-content: flex-start;
+  margin:0;
+  
+}
+.ft-grid .ft-grid-item{
+  padding:0;
+  z-index: 101;
+}
+.ft-grid-item{
+    /* margin-left:50px; */
+    width:10%;
+  }
+
+.ft-grid{
+    position: relative;
+}  
+.ft-grid .ft-grid-item:nth-child(5){
+     margin-left: auto !important;
+     /* margin-top:-30px !important; */
+}
+.footer-content span{
+  
+} 
+.grid__item .h3{
+  font-size: 18px;
+  text-transform: uppercase;
+  margin: 0 0 45px 0;
+  {% comment %} font-family: "Times New Roman", Times, serif; {% endcomment %}
+  {% comment %} -webkit-text-stroke: 0.3px; {% endcomment %}
+}
+.grid__item ul li span{
+  font-size:14px;
+  line-height: 28px; 
+  text-transform: uppercase;
+} 
+.standalone-icon--wrapper .pswp__icn, .standalone-icon--wrapper svg{
+  width:18px;
+  height:18px;
+  color:#000;
+  margin:0 12px 0 0;
+}
+
+.links-footer ul li{
+  {% comment %} position: relative; {% endcomment %}
+    z-index: 1000;
+}
+
+.ft-input-title{
+  font-weight: normal;
+      margin: 0px 0 0px 6px;
+}
+
+.site-desc {
+  color: #333333 !important;
+  font-size: 16px;
+  margin-left: 12px;
+  margin-top: 12px;
+}
+
+.site-desc a {
+  border-bottom: 1px solid;
+  color: #333333 !important;
+}
+
+.mobile-footer-logo-container {
+  display: none;
+}
+.accordion-icon {
+  display: none; /* Hidden on desktop */
+}
+  
+  @media only screen and (max-width: 999px) {
+.Layout_collapseCol__1a0eu h2{
+font-size: 28px;
+ margin: 0; 
+}
+.Layout_collapseCol__1a0eu{ 
+display: flex;
+align-items: center;
+justify-content: center;    
+} 
+.standalone-icon--wrapper:not(.icon-no-padding){
+display: flex;
+align-items: center;
+}
+    
+  }
+ 
+@media only screen and (max-width: 750px) {
+
+
+  /* do-not-sell */
+#shopify-section-template--24648949334327__main ,#shopify-section-template--24648949104951__main{
+         max-width: 92% !important;
+        padding: 0;
+        margin: 0 auto;
+}
+#shopify-section-template--24648949334327__main  .grid__item{
+  padding:0;
+}
+
+  #shopify-section-template--24648949334327__main  .grid, .grid--full, .grid--rev, .grid-uniform{
+    margin:0 !important;
+  }
+ #shopify-section-template--24648949334327__main   h1{
+      margin: 20px 0 50px 0;
+        padding: 0 0 8px 0;
+        border-bottom: 1px solid #000;
+   font-size:38px;
+  }
+ #shopify-section-template--24648949334327__main   h2{
+    margin:0 0 10px 0;
+    font-weight: 600;
+        text-align: left;
+    font-size:14px;
+  }
+ #shopify-section-template--24648949334327__main span, #shopify-section-template--24648949334327__main  p{
+    font-size:11px;
+    text-align: left;
+    margin:10px 0 4px 0;
+  }
+  
+  /* end */
+  
+  /* contatct */
+  #shopify-section-template--24648948875575__image_image_with_text_y6EBKb h2{
+    margin:0 0 50px 0;
+    padding:0 0 6px 0;
+    border-bottom:1px solid #ccc;
+    text-align: left;
+    font-size: 38px;
+  }
+
+   #shopify-section-template--24648948875575__image_image_with_text_y6EBKb .homepage-featured-content-box-inner, .homepage-map-content-box-inner{
+        text-align: left;
+          padding:30px;
+  }
+
+     #shopify-section-template--24648948875575__image_image_with_text_y6EBKb  .feature-row--no-overlapping .feature_row__image_wrapper{
+    flex-direction: column;
+    justify-content: space-evenly;
+    }
+  .image-with-text-wrapper .featured-row__subtext p{
+    font-size:12px;
+  }
+.feature-row--no-overlapping .homepage-featured-content-wrapper{
+  flex-wrap: wrap;
+}
+  #shopify-section-template--24648948875575__image_image_with_text_y6EBK  .homepage-content--image img{
+    width:100%;
+  }
+  .image-with-text-wrapper .homepage-content--image.large--one-half {
+    width: 100%;
+    height: 100%;
+}
+  /* end */
+  
+
+/* 购物政策  */
+  .shopify-policy__container{
+        max-width:92% !important;
+   padding: 0; 
+    margin:0 auto;
+  }
+  .shopify-policy__title{
+    margin:20px 0 50px 0;
+    padding:0 0 8px 0;
+    border-bottom:1px solid #000;
+  }
+  .shopify-policy__title h1{
+     text-align: left;
+    font-size:38px;
+  }
+  .shopify-policy__container h3{
+    margin:0 0 10px 0;
+    font-weight: 600;
+        text-align: left;
+    font-size:15px;
+  }
+  .shopify-policy__container span ,.shopify-policy__container p{
+    font-size:13px;
+    text-align: left;
+    margin:0 0 8px 0;
+  }
+  /* end */
+  
+  
+
+/*  Body Care Set产品详情页标题 */
+#shopify-section-template--24648950612279__text_rich_text_CiLzPT h2{
+    font-size:35px;
+  margin:40px 0 0 0;
+} 
+#shopify-section-template--24688793420087__text_rich_text_Ky8PDK h2{
+      font-size:35px;
+  margin:40px 0 0 0;
+}  
+  /* end */
+
+  
+/* by cent 插件 */
+ .daczsP{
+       margin: 40px 0 24px 0px;
+ } 
+ .dVbAsZ.ush-bundle-step-mobile .ush-step-wrapper .ush-step-item.active .ush-step-icon{
+   border:none;
+ } 
+ .bkiXhZ .ush-bf-left{
+   gap: 4.67vw;
+ } 
+.llWyPR .ush-bf-real-price{
+      font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+}  
+.bkiXhZ .ush-left-price .ush-price .ush-np{
+      font-weight: 500;
+    -webkit-text-stroke: 0.3px black;
+}  
+ .jXzzOe .ush-product-title{
+     font-weight:500;
+     -webkit-text-stroke: 0.3px black;
+ }
+ .dVbAsZ .ush-step-item.active .ush-step-icon{
+   border: none;
+ } 
+ .dVbAsZ .ush-step-item-bottom{
+     font-weight:500;
+     -webkit-text-stroke: 0.3px black;
+ } 
+.kNisdN .ush-category-title{
+  font-family: "Times New Roman", Times, serif;
+    font-size: 26px;
+    margin: 30px 0 0 0;
+}  
+  /* end */
+  
+    .Layout_collapseCol__1a0eu .Layout_down__1RWlD{
+    top:15px;
+  }
+  .Layout_isMobileAverage__36w0_{
+    width:300px;
+  }
+ .AverageRating_standard__1IQ8R{
+       display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+      margin: 0 0 20px 0; 
+ } 
+ .AverageRating_standard__1IQ8R .AverageRating_rateVal__3lslL{
+       margin: 0 10px 0 0px;
+   font-size: 30px !important;
+ } 
+ .ListLayout_standard__1cJ6J .ListLayout_rate__18LPc{
+   margin: 2px 0 9px;
+ } 
+ .ListLayout_standard__1cJ6J .ListLayout_basic__PlfGn{
+       position: relative;
+    top: 10px;
+ } 
+ .StarArrange_standard__3CMmL{
+   width: 100%;
+    padding: 0 0px 0 15px;
+    box-sizing: border-box;
+ } 
+ .Layout_btnAndSort__18xJy{
+         padding: 40px 0 30px !important;
+        border-bottom: 1px solid #e3e3e3;
+ } 
+  .anticon svg{
+    /* width:12px;
+    height:12px; */
+    color: #000
+  }
+ .WriteReviewBtn_writeBtn__9V5Lx{
+       font-size: 12px;
+    /* padding: 2px 5px; */
+ } 
+ .CommonWidget_likecon__7P2RN, .CommonWidget_time__mWBEO{
+   top:0;
+   font-size:16px;
+   color:#999;
+ } 
+.CommonWidget_likecon__7P2RN .CommonWidget_likeicon__33dP9{
+    margin: 0 0px 0 14px;
+}  
+footer.footer-main{
+padding: 40px 0;
+} 
+.bottom--footer---links li a{
+font-size:10px;
+} 
+.tolstoy-carousel-container{
+margin: 16px 0 35px 0 !important;
+} 
+#shopify-section-template--24220207481143__text_rich_text_CiLzPT h2{
+font-size:35px;
+margin:40px 0 0 0;
+} 
+.vtl-rp-main-widget h2{
+padding:0 !important;
+font-size:21px;
+}
+.tolstoy-carousel-title{
+margin:30px 0 30px 0;
+font-size: 22px !important;
+} 
+//手机端search产品描述隐藏
+.pro-txt-search{
+display: none !important;
+}
+.pro-txt-search p{
+display: none !important;
+}
+.content-width, .wrapper-padded{
+  padding: 0;
+}
+
+  /* 产品评分 */
+.Layout_btnAndSort__18xJy{
+  margin:0;
+}
+  /* end */
+  .slider-section--template--23755225858359__image_slideshow_tdEWWn .slideshow--desktop-height-large{
+   height:auto !important; 
+ }   
+ #shopify-section-template--23702033531191__1714478525fe331f02{
+   margin:20px 0;
+ }  
+#insta-feed h2{
+  font-size:20px;
+}  
+.shopify-section .homepage-sections-wrapper{
+      padding: 15px 0  !important;
+}
+  /* 插件面包屑字体*/
+.category-breadcrumbs{
+ font-size:12px;
+}  
+  
+  .footer-main{
+    padding:20px;
+  }
+.footer-main  .ft-img{
+  width:100% !important;
+  border-right:none !important;
+  border-bottom:1px solid #fff;
+  padding:10px;
+  }
+.footer-main  .ft-img img{
+  width: 150px !important;
+  height: auto;
+  margin: 0 auto 15px !important;
+  }
+.footer-main .grid__item{
+  margin:0;
+  width:100% !important;
+  }
+
+  .mobile-footer-logo-container {
+    display: block;
+    width: 96%;
+    text-align: center;
+    margin: 10px auto 20px;
+  }
+  .mobile-footer-logo-container img {
+    width: 100%;
+    height: auto;
+  }
+  .mobile-footer-logo-container .logo-text {
+    font-size: 15vw;
+    color: #ffffff;
+    font-family: Garamond, Baskerville, Caslon, serif;
+    font-weight: 400;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 2px;
+  }
+
+  .text-link-animated p {
+    margin-left: 0;
+  }
+
+  .site-desc {
+    margin-left: 0;
+    font-size: 11px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-main .grid__item.newsletter-footer .h3 {
+    font-size:14px;
+    padding:0 0 10px 0;
+    border-top:none;
+    text-align: left;
+    margin: 0px 0 10px 0;
+    font-family: var(--header-font-stack, sans-serif);
+    -webkit-text-stroke: 0;
+  }
+  
+  .footer-mobile-accordion .accordion-title,
+  .social-accordion-title {
+    font-size:14px;
+    padding:10px 16px;
+    border-top:1px solid #dcdcdc;
+    border-bottom:none;
+    text-align: left;
+    margin: 0;
+    font-family: var(--header-font-stack, sans-serif);
+    -webkit-text-stroke: 0;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    color: #767676;
+  }
+  
+  .accordion-icon {
+    display: block;
+    font-size: 20px;
+    font-weight: 300;
+    color: #a0a0a0;
+  }
+
+  .social-accordion-title {
+    border-bottom: 1px solid #dcdcdc;
+  }
+  
+  .footer-mobile-accordion .accordion-content {
+    display: none;
+    padding: 0 20px 0;
+  }
+
+  .footer-content .nav-link-animated{
+      text-align: left;
+  }
+  .footer-main .grid__item ul li span{
+  font-size:12px;
+  text-align: left;
+  } 
+ .footer-main .ft-grid .ft-grid-item{
+   text-align: left;
+  {% comment %} margin:0 0 13px 0; {% endcomment %}
+  } 
+  .footer-bottom .grid, .footer-bottom .grid--full, .footer-bottom .grid--rev, .footer-main .grid, .footer-main .grid--full, .footer-main .grid--rev{
+  flex-wrap: wrap;
+  align-content: flex-start;
+  flex-direction: initial;
+  }
+
+.ft-logo-pc{
+  display:none;
+}  
+.ft-logo-phone{
+  display:none;
+} 
+
+.ft-grid{
+  display: flex;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+}
+.ft-bottom-wrap{
+  flex-wrap: wrap;
+  margin-top: 20px;
+}  
+
+.ft-bottom-wrap .ft-txt{
+  margin: 15px 0 0 12px;
+  display:block;
+  width: 100%;
+  text-align: start;
+} 
+.ft-ico-phone{
+  display:block;
+  margin-left: 0;
+  margin-top: 0;
+  width: 100%;
+}
+.ft-ico-pc{
+  display:none;
+}  
+.standalone-icon--wrapper:not(.icon-no-padding){
+margin: 0 6px 0 0 !important;
+  padding:0;
+}  
+.ft-ico ul li:nth-child(2){
+      margin-right: 3px;
+} 
+
+.ft-input-title{
+  margin:0;
+  font-size: 14px;
+}  
+.footer-email-input, .newsletter-footer input.footer-email-input{
+  margin-left:-5px;
+  font-size: 12px;
+} 
+  
+}
+  
+  
+</style>
+<footer
+  class="footer-main homepage-sections-wrapper--{{ section.settings.color_scheme }} site-footer{% if template contains 'product' %}{% if settings.related_products_enable %}{% else %} product-sticker-stop{% endif %}{% endif %} footer-alignment--{{ section.settings.alignment }}"
+  data-wetheme-section-type="footer-main" data-wetheme-section-id="{{ section.id }}"
+>
+	<div class="wrapper-padded">
+      
+      <div class="mobile-footer-logo-container">
+        {% if section.settings.image2 %}
+          <img src="{{ section.settings.image2 | img_url: 'master' }}" alt="AtomFresh">
+        {% else %}
+          <div class="logo-text">ATOM FRESH</div>
+        {% endif %}
+      </div>
+      
+		<div class="grid ft-grid">
+
+          <!-- <div style="display:none;" class="ft-img ft-grid-item  grid__item large--one-quarter medium--one-half small--one-whole links-footer">
+       
+            <img class="ft-logo-pc" src="{{ section.settings.image | img_url: 'original' }}" alt="AtomFresh and Deodorant">
+             <img class="ft-logo-phone" src="{{ section.settings.image2 | img_url: 'original' }}" alt="AtomFresh and Body Wash">
+          </div>
+           -->
+			{% for block in section.blocks %}
+
+				{% case block.type %}
+        {% comment %}
+				{% when 'social' %}
+
+                 <div class="ft-grid-item grid__item {{ footer_item_width }} social-media-footer" {{ block.shopify_attributes }}>
+                        {% unless block.settings.social_title == "" %}
+                            <div class="h3 footer-header">{{ block.settings.social_title | escape }}</div>
+                        {% endunless %}
+                        {% render 'social-icons' %}
+                    </div>
+        {% endcomment %}      
+                  
+			    {% when 'menu' %}
+
+
+                    {% assign menu = linklists[block.settings.footer_linklist] %}
+                    <div class="grid__item ft-grid-item {{ footer_item_width }} links-footer footer-mobile-accordion" {{ block.shopify_attributes }}>
+                        {% unless block.settings.menu_title == "" %}
+                            <div class="h3 footer-header accordion-title">{{ block.settings.menu_title | escape }} <span class="accordion-icon">+</span></div>
+                        {% endunless %}
+                        {% if menu.links.size > 0 %}
+                            <ul class="footer-content nav-link-animated accordion-content">
+                                {% for link in menu.links %}
+                                    {% if link.links != blank %}
+                                        <li>
+                                            <a href="{{ link.url }}" class="footer--has-dropdown-title"><span class="animated-underline">{{ link.title }}</span></a>
+                                            <ul class="footer--level-2">
+                                                {% for sub_link in link.links %}
+                                                        <li><a href="{{ sub_link.url }}"><span class="animated-underline">{{ sub_link.title | escape }}</span></a></li>
+                                                {% endfor %}
+                                            </ul>
+                                        </li>
+                                    {% else %}
+                                        <li>
+                                            <a href="{{ link.url }}"><span class="animated-underline">{{ link.title }}</span></a>
+                                        </li>
+                                    {% endif %}
+                                {% endfor %}
+                            </ul>
+                        {% endif %}
+                    </div>
+
+				{% when 'text' %}
+
+                    <div class="grid__item ft-grid-item {{ footer_item_width }} content-footer" {{ block.shopify_attributes }}>
+                        {% unless block.settings.title == "" %}
+                            <div class="h3 footer-header">{{ block.settings.title | escape }}</div>
+                        {% endunless %}
+                        {% unless block.settings.title == "" %}
+                            <div class="rte footer-article text-link-animated ft-input-title">{{ block.settings.richtext }}</div>
+                        {% endunless %}
+                    </div>
+
+                {% when 'follow_on_shop' %}
+
+                    <div class="grid__item ft-grid-item {{ footer_item_width }} content-footer" {{ block.shopify_attributes }}>
+                        {% unless block.settings.title == "" %}
+                            <div class="h3 footer-header">{{ block.settings.title | escape }}</div>
+                        {% endunless %}
+                        {% if shop.features.follow_on_shop? %}
+                            {{ shop | login_button: action: 'follow' }}
+                        {% endif %}
+                    </div>
+
+				{% when 'image' %}
+
+					<div class="grid__item  ft-grid-item {{ footer_item_width }} image-footer" {{ block.shopify_attributes }}>
+                    {% if block.settings.image != blank %}
+				      {%- assign img_url = block.settings.image | image_url: width: 600 -%}
+                        {% if block.settings.image.alt != empty %}
+                            {% capture footer_alt %}{{ block.settings.image.alt }}{% endcapture %}
+                        {% else %}
+                            {% if block.settings.title != empty %}
+                                {% capture footer_alt %}{{ block.settings.title }}{% endcapture %}
+                            {% else %}
+                                {% capture footer_alt %}{{ shop.name }}{% endcapture %}
+                            {% endif %}
+                        {% endif %}
+				    {% else %}
+				      {%- assign img_url = '' -%}
+				    {% endif %}
+				    {% if block.settings.link != blank and img_url != blank %}
+				      <a href="{{ block.settings.link }}">
+				    {% elsif img_url != blank %}
+				      <div class="image-bar__item">
+				    {% else %}
+				      <div class="image-bar__item">
+				    {% endif %}
+				    <div class="image-bar__content">
+				      {% if img_url == blank %}
+				          {{ 'image' | placeholder_svg_tag: 'icon icon--placeholder' }}
+				      {% else %}
+						{% render 'responsive-image' with block.settings.image, alt: footer_alt | escape %}
+				      {% endif %}
+				    </div>
+				    {% if block.settings.link != blank and img_url != blank %}
+				      </a>
+				    {% else %}
+				      </div>
+				    {% endif %}
+
+				    {% unless block.settings.title == "" %}
+				      <h3 class="image-bar--title">{{ block.settings.title }}</h3>
+                    {% endunless %}
+					</div>
+
+				{% when 'newsletter' %}
+
+					<div class="grid__item ft-grid-item {{ footer_item_width }} newsletter-footer" {{ block.shopify_attributes }}>
+						{% unless block.settings.newsletter_title == "" %}
+							<div class="h3 footer-header">{{ block.settings.newsletter_title | escape }}</div>
+                        {% endunless %}
+						{% if block.settings.footer_newsletter_description != empty %}
+                            <div class="rte footer-article text-link-animated ft-input-title">{{ block.settings.footer_newsletter_description }}</div>
+						{% endif %}
+						{% form 'customer', id: 'newsletter-footer_form' %}
+							{{ form.errors | default_errors }}
+
+							{% if form.posted_successfully? %}
+								<p class="note form-success">{{ 'general.newsletter_form.confirmation' | t }}</p>
+              
+                {% comment %} leon 2026-2-11 {% endcomment %}     
+                <!-- 弹窗遮罩 -->
+                  <div class="custom">
+                    <div class="overlay" id="popupOverlay"  {% if form.posted_successfully? %} style="display:block;" {% endif %} >
+                      <div class="popup">
+                        <span class="close-btn" onclick="closePopup()">×</span>
+                        <h3>Enjoy Extra 5% Off!</h3>
+                        <p style="font-size: 14px; margin-bottom: 25px; width: 100%; color: #f96a6a;">Take an extra 5% off on top of any deal.</p>
+                        <div class="txt">         
+                          {% comment %} <p>Use Code: <span class="coupon-code" id="couponCode">AT25</span></p> {% endcomment %}
+                          <p><span class="coupon-code" id="couponCode">ALL5</span></p>
+                          <button class="copy-btn" onclick="copyCode()">Copy</button>
+                        </div>
+
+                        <p class="message" id="copyMessage">The coupon code has been copied to your clipboard.</p>
+                        <button class="ok-btn" id="okbtn" onclick="closePopup()">OK</button>
+                      </div>
+                    </div>
+                </div>
+                {% comment %} leon 2026-2-11 {% endcomment %}      
+            
+
+                                      
+            <!-- <p class="note form-success success_section">{{ 'general.newsletter_form_section.thanks' | t }}</p> -->
+                   
+							{% else %}
+								<div class="input-group ft-input-group">
+                  <input type="email" value="{% if customer %}{{ customer.email }}{% endif %}" placeholder="Email address" name="contact[email]" id="Email" class="input-group-field footer-email-input" aria-label="{{ 'general.newsletter_form.newsletter_email' | t }}">
+                  <input type="hidden" name="contact[tags]" value="newsletter">
+                  <!--  id="subscribe"  -->
+                  <button type="submit" class="ft-btn custom-form-btn"  id="newsletter_submit" name="subscribe" >→</button>
+                  <!-- <span>
+                      <button type="submit" class="btn footer-email-submit" name="subscribe" id="subscribe">{{ 'general.newsletter_form.submit' | t }}</button>
+                  </span> -->
+								</div>
+							{% endif %}
+						{% endform %}
+            <p class="site-desc">THIS SITE IS PROTECTED BY RECAPTCHA AND THE GOOGLE <a>PRIVACY POLICY</a> AND <a>TERMS OF SERVICE</a> APPLY.</p>
+					</div>
+			{% endcase %}
+                        
+            {% endfor %}
+                        
+        </div>  <!-- ft grid end -->
+
+      <div class="pc-footer-logo-container">
+        {% if section.settings.image %}
+          <img src="{{ section.settings.image | img_url: 'master' }}" alt="{{ section.settings.image.alt | default: 'AtomFresh' }}">
+        {% else %}
+          <div class="logo-text">ATOM FRESH</div>
+        {% endif %}
+      </div>
+
+<div class="ft-bottom-wrap">   
+
+  {% comment %} <div class="ft-ico ft-ico-phone footer-mobile-accordion" >
+    <div class="h3 footer-header accordion-title social-accordion-title">SOCIAL <span class="accordion-icon">+</span></div>
+    <div class="accordion-content">
+      {% render 'social-icons' %}
+    </div>
+  </div> {% endcomment %}
+
+  {% comment %} Yanice 20260116 h1标签替换了 {{ shop.name }} {% endcomment %}
+  {% comment %} <div class="ft-txt">   <span class="">&copy; {{ 'now' | date: "%Y" }}, <h1 style="font-size: 10px;display: inline;">Atomfresh Official</h1></span></div> {% endcomment %}
+  <div class="ft-txt">
+    <span>&copy; {{ 'now' | date: "%Y" }}, 
+      {% if template.name == 'index' %}
+        <h1 style="font-size: 10px; display: inline;">Atomfresh Official</h1>
+      {% else %}
+        Atomfresh Official
+      {% endif %}
+    </span>
+  </div>
+
+  {% for block in section.blocks %}
+  {% case block.type %}
+  {% when 'social' %}
+  <div class="ft-ico ft-ico-pc" >
+  {% unless block.settings.social_title == "" %}
+  <div class="h3 footer-header">{{ block.settings.social_title | escape }}</div>
+  {% endunless %}
+  {% render 'social-icons' %}
+  </div>
+  {% endcase %}
+  {% endfor %}     <!-- icons for end -->
+
+</div> <!--  ft-bottom-wrap end -->  
+    </div>
+
+
+
+                        
+</footer>
+
+<style>
+  /* 背景遮罩 */
+  .custom  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999999;
+  }
+
+  /* 弹窗样式 */
+  .custom  .popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;  
+    min-height:30vh;
+  }
+
+  .custom .popup .txt{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+  }   
+
+  .custom  .popup .txt p{
+    margin:0;
+    padding:0;
+  }
+  .custom  .popup .txt p span{
+    margin:0;
+    padding:0 15px 0 0;
+  } 
+
+  /* 大标题样式 */
+  .custom  .popup h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    width: 100%;
+    color:#000;
+  }
+
+  /* 优惠码样式 */
+  .custom  .coupon-code {
+    font-size: 32px;
+    color: #000;
+    font-weight: bold;
+  }
+
+  /* 复制按钮样式 */
+  .custom  .copy-btn {
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+
+
+  /* 提示消息样式 */
+  .custom  p.message{
+    display: none;
+    margin:20px auto;
+    color: green;
+    font-size: 16px;
+    width:100%;
+    text-align: center;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 0;
+    right: 15px;
+    font-size:32px;
+    color: #000;
+    cursor: pointer;
+  } 
+
+  /* OK 按钮样式 */
+  .ok-btn {
+    display: none;  
+    padding: 10px 30px;
+    background-color: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin:10px auto;
+    text-align: center;  
+    border-radius: 5px;
+  }
+  
+  @media only screen and (max-width: 750px) {
+    .custom  .popup{
+      min-heiht:50vh;
+      width:90%;
+    }
+  }  
+</style>
+
+{% comment %} leon 2026-2-11  {% endcomment %}     
+<script>
+    // 显示弹窗
+    // document.addEventListener('DOMContentLoaded', function() {
+    //     {% if form.posted_successfully? %}
+    //         document.getElementById("popupOverlay").style.display = "block";
+    //     {% endif %}
+    // });
+
+    // 复制优惠码
+    function copyCode() {
+        var couponCode = document.getElementById("couponCode").textContent;
+        navigator.clipboard.writeText(couponCode).then(function() {
+            // 显示成功消息
+            var message = document.getElementById("copyMessage");
+            var okbtn = document.getElementById("okbtn");
+            message.style.display = "block";
+            okbtn.style.display = "block";
+            // 消失的提示信息
+            // setTimeout(function() {
+            //     message.style.display = "none";
+            // }, 2000);
+        }).catch(function(error) {
+            console.error("error", error);
+        });
+    }
+
+    function closePopup() {
+        document.getElementById("popupOverlay").style.display = "none";
+    }
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  if (window.innerWidth <= 750) {
+    var accordions = document.querySelectorAll('.footer-mobile-accordion .accordion-title');
+    accordions.forEach(function(acc) {
+      acc.addEventListener('click', function() {
+        var content = this.nextElementSibling;
+        var icon = this.querySelector('.accordion-icon');
+        if (content) {
+          if (content.style.display === 'block') {
+            content.style.display = 'none';
+            if(icon) icon.innerHTML = '+';
+          } else {
+            content.style.display = 'block';
+            if(icon) icon.innerHTML = '−';
+          }
+        }
+      });
+    });
+  }
+});
+</script>
+{% comment %} leon 2026-2-11  {% endcomment %} 
+
+
+          
+{% schema %}
+{
+  "name": "t:sections.footer-main.name",
+  "max_blocks": 4,
+  "settings": [
+    {
+      "type": "select",
+      "id": "alignment",
+      "label": "t:sections.footer-main.settings.alignment.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:all.Left"
+        },
+        {
+          "value": "center",
+          "label": "t:all.Center"
+        }
+      ],
+      "default": "left"
+    },
+     {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:all.Image",
+           "info": "电脑端底部LOGO"
+     },
+         {
+          "type": "image_picker",
+          "id": "image2",
+          "label": "t:all.Image",
+           "info": "手机端底部LOGO"
+     },
+      
+    {
+      "type": "header",
+      "content": "t:all.Color"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "t:all.Color_scheme",
+      "default": "accent",
+      "options": [
+        {
+          "value": "white",
+          "label": "t:all.Minimal"
+        },
+        {
+          "value": "light",
+          "label": "t:all.Light"
+        },
+        {
+          "value": "accent",
+          "label": "t:all.Feature"
+        },
+        {
+          "value": "dark",
+          "label": "t:all.Dark"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "t:all.Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Heading",
+          "default": "Text details"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "t:all.Text",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "name": "t:all.Navigation",
+      "settings": [
+        {
+          "type": "text",
+          "id": "menu_title",
+          "label": "t:all.Heading",
+          "default": "Quick links"
+        },
+        {
+          "type": "link_list",
+          "id": "footer_linklist",
+          "label": "t:sections.footer-main.blocks.menu.settings.footer_linklist.label",
+          "default": "footer",
+          "info": "t:sections.footer-main.blocks.menu.settings.footer_linklist.info"
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": "t:all.Newsletter",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "newsletter_title",
+          "label": "t:all.Heading",
+          "default": "Newsletter"
+        },
+        {
+          "type": "richtext",
+          "id": "footer_newsletter_description",
+          "label": "t:sections.footer-main.blocks.newsletter.settings.footer_newsletter_description.label"
+        }
+      ]
+    },
+    {
+      "type": "social",
+      "name": "t:sections.footer-main.blocks.social.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "social_title",
+          "label": "t:all.Heading",
+          "default": "Get connected"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.footer-main.blocks.social.settings.paragraph-1.content"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "name": "t:all.Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:all.Link",
+          "info": "t:all.Optional"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Title",
+          "info": "t:all.Optional"
+        }
+      ]
+    },
+    {
+      "type": "follow_on_shop",
+      "name": "t:sections.footer-main.blocks.follow_on_shop.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "t:sections.footer-main.blocks.follow_on_shop.settings.paragraph-0.content"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Heading",
+          "default": "Follow us on the Shop app"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

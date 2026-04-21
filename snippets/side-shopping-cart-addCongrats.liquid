@@ -1,0 +1,129 @@
+{% comment %} Side shopping cart | Add the gift description for the Body Care Duo to the side shopping cart Yanice 20260122 {% endcomment %}
+<script>
+  function watchSlidecartOverlay() {
+    const overlayElement = document.querySelector('.slidecarthq-overlay');
+    
+    if (!overlayElement) {
+      {% comment %} console.warn('slidecarthq-overlay 元素未找到'); {% endcomment %}
+      return;
+    }
+    
+    // 创建MutationObserver
+    const addCongratsObserver = new MutationObserver(function(mutations) {
+      mutations.forEach(function(mutation) {
+        if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+          const isOpen = overlayElement.classList.contains('open');
+          
+          if (isOpen) {
+            {% comment %} console.log('购物车已打开'); {% endcomment %}
+            onSlidecartOpen();
+          } else {
+            {% comment %} console.log('购物车已关闭'); {% endcomment %}
+            {% comment %} onSlidecartClose(); {% endcomment %}
+          }
+        }
+      });
+    });
+    
+    // 开始观察
+    addCongratsObserver.observe(overlayElement, {
+      attributes: true, // 监听属性变化
+      attributeFilter: ['class'] // 只监听class属性的变化
+    });
+    
+    {% comment %} console.log('已开始监听 slidecarthq-overlay 的 open 类变化'); {% endcomment %}
+  }
+
+  // 购物车打开时的处理函数
+  function onSlidecartOpen() {
+    {% comment %} console.log('触发购物车打开事件'); {% endcomment %}
+    
+    // 显示祝贺消息
+    showBabyCongratsMessage();
+  }
+
+  // 购物车关闭时的处理函数
+  function onSlidecartClose() {
+    {% comment %} console.log('购物车已关闭，可以执行清理操作'); {% endcomment %}
+    
+    // 例如：隐藏消息
+    hideBabyCongratsMessage();
+  }
+
+  // 显示祝贺消息的函数
+  function showBabyCongratsMessage() {
+    // 查找Body Care Duo商品
+    const items = document.querySelectorAll('#slidecarthq .items .item .item-container');
+    
+    for (const item of items) {
+      const title = item.querySelector('.title');
+      if (title && title.textContent.trim() === 'Body Care Duo') {
+        // 检查是否已经添加过消息
+        if (!item.nextElementSibling || 
+            !item.nextElementSibling.classList.contains('baby-congrats-message')) {
+          
+          const congratsDiv = document.createElement('div');
+          congratsDiv.className = 'baby-congrats-message';
+          congratsDiv.innerHTML = `
+            <div style="
+              color: #5D4037;
+              margin-top: 10px;
+              font-size: 12px;
+            ">
+              Congrats! A complimentary Deodorant Cream is yours.
+            </div>
+          `;
+          
+          item.insertAdjacentElement('afterend', congratsDiv);
+          {% comment %} console.log('祝贺消息已添加'); {% endcomment %}
+        }
+        break;
+      }
+    }
+  }
+
+  // 隐藏祝贺消息的函数
+  function hideBabyCongratsMessage() {
+    const messages = document.querySelectorAll('.baby-congrats-message');
+    messages.forEach(message => {
+      message.remove();
+    });
+  }
+
+  const addCongratsObserver2 = new MutationObserver(() => {
+    watchSlidecartOverlay();
+
+    addClickListen();
+  });
+
+  addCongratsObserver2.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+
+  function addClickListen() {
+    // 找到元素并添加点击事件监听
+    const slidecartElement = document.querySelector('#slidecarthq');
+
+    if (slidecartElement) {
+      slidecartElement.addEventListener('click', function(event) {
+        {% comment %} console.log('slidecarthq 被点击了', event); {% endcomment %}
+        // 在这里执行你的代码
+        setTimeout(showBabyCongratsMessage,3000);
+      });
+    }
+  }
+
+  // 页面加载后开始监听
+  document.addEventListener('DOMContentLoaded', function() {
+    addClickListen();
+  });
+
+  // 如果DOM已经加载，直接执行
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addClickListen);
+  } else {
+    addClickListen();
+  }
+</script>
+{% comment %} Side shopping cart | Add the gift description for the Body Care Duo to the side shopping cart Yanice 20260122 {% endcomment %}

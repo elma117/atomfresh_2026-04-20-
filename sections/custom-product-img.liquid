@@ -1,0 +1,224 @@
+{{ 'custom-product-img.css' | asset_url | stylesheet_tag: preload: true }}
+
+<style>
+  .{{ section.id }} .custom-product-img{
+   margin:{{ section.settings.margin }};
+  }
+
+
+  .custom-product-img{
+        display: flex;
+      align-items: center;
+      justify-content: center;
+      align-content: center;
+  }
+   .custom-product-img .img{
+     width:100%;
+         height: auto;
+   }
+  .custom-product-img h1{
+      margin: auto;
+      padding: 0;
+      font-size: 42px;
+      color: #fff;
+      font-weight: 600;
+    position: absolute;
+  }
+
+
+    @media only screen and (max-width: 760px) {
+      .{{ section.id }} .custom-product-img{
+        margin:{{ section.settings.margin-m }};
+      }
+    }
+
+    .section-placeholder {
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #f9f9f9;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .lazy-section.section-loaded .section-placeholder {
+      display: none;
+    }
+</style>
+
+{% comment %} <div class="lazy-section" 
+  data-lazy-section
+  data-section-id="{{ section.id }}"
+  data-section-url="{{ request.path }}?section_id={{ section.id }}">
+  
+  <div class="section-placeholder">
+    <div class="loading-spinner"></div>
+  </div>
+</div> {% endcomment %}
+
+
+
+<div class="{{ section.id }}">
+
+    {% comment %} <div class="">
+      <div class="section-placeholder"></div>
+    </div> {% endcomment %}
+
+  <div class="custom-product-img">
+    {% if section.settings.title != blank %}
+      <h1>{{ section.settings.title }}</h1>
+    {% endif %}
+    <div class="img">
+      {% if section.settings.link %} <a href="{{ section.settings.link }}"> {% endif %}
+      <!-- pc -->
+      {% comment %} <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}"> {% endcomment %}
+      <img
+        src="{{ section.settings.image-pc | img_url: '1200x' }}"
+        srcset="
+          {{ section.settings.image-pc | img_url: '600x' }} 600w,
+          {{ section.settings.image-pc | img_url: '800x' }} 800w,
+          {{ section.settings.image-pc | img_url: '1200x' }} 1200w,
+          {{ section.settings.image-pc | img_url: '1400x' }} 1400w,
+          {{ section.settings.image-pc | img_url: '1600x' }} 1600w,
+          {{ section.settings.image-pc | img_url: '2100x' }} 2100w
+        "
+        sizes="
+          (max-width: 479px) 50vw,
+          (max-width: 767px) 50vw,
+          (max-width: 1199px) 50vw,
+          (max-width: 1500px) 50vw,
+          (max-width: 2100px) 80vw,
+          80vw
+        "
+        alt="AtomFresh {{ section.settings.alt }}"
+        loading="lazy"
+        width="100%"
+        height="100%"
+        class="custom-product-pc"
+      >
+
+      <!-- phone -->
+      {% comment %} <img src="{{ section.settings.image-phone | img_url: 'master' }}" class="custom-product-phone" alt="{{ section.settings.alt }}"> {% endcomment %}
+      <img
+        src="{{ section.settings.image-phone | img_url: '760x' }}"
+        srcset="
+          {{ section.settings.image-phone | img_url: '400x' }} 400w,
+          {{ section.settings.image-phone | img_url: '600x' }} 600w,
+          {{ section.settings.image-phone | img_url: '760x' }} 760w,
+        "
+        sizes="
+          (max-width: 400px) 50vw,
+          (max-width: 760px) 50vw,
+          50vw
+        "
+        loading="lazy"
+        width="100%"
+        height="100%"
+        class="custom-product-phone"
+        alt="AtomFresh {{ section.settings.alt }}"
+      >
+      {% if section.settings.link %} </a> {% endif %}
+    </div>
+  </div>
+  <!-- custom-product-img end -->
+</div>
+<!-- section end -->
+
+{% schema %}
+{
+  "name": "custom-product-img",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "info": "标题"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-phone",
+      "label": "Image",
+      "info": "手机端图片"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt keyword",
+      "info": "关键词"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text details"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "Text",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-product-img"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

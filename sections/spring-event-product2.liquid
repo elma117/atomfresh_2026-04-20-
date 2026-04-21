@@ -1,0 +1,1047 @@
+{% liquid
+  assign collection = collections[section.settings.collection]
+%}
+
+<style>
+  .spring-event-product2 {
+      {% comment %} min-height: 540px; {% endcomment %}
+      background-color: #ffffff;
+      {% comment %} background-color: #e8e1cf; {% endcomment %}
+
+      width: 100%;
+      height: 39.3333333333vw;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+      padding: 50px 0;
+  }
+
+  .spring-event-product2 .GiftSet__Banner {
+      width: 65%;
+      position: relative;
+  }
+
+  .spring-event-product2 .GiftSet__Banner picture {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+  }
+
+  .spring-event-product2 .GiftSet__Banner picture img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      /* aspect-ratio: 200 / 239; */
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent {
+      width: 100%;
+      height: 100%;
+      color: #fbfaf6;
+      display: flex;
+      {% comment %} align-items: end; {% endcomment %}
+      position: relative;
+      /* padding: 44px; */
+      z-index: 5;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer {
+      gap: 4px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2,h3 {
+      margin: 0;
+      font-weight: 400;
+      font-family: "Times New Roman", Times, serif;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2 {
+    margin-bottom: 4px;
+      font-size: 40px;
+      font-style: oblique;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h3 {
+      font-size: 24px;
+      font-family: auto;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .banner-title {
+      padding: 0 0 44px 40px;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer p {
+      margin: 0;
+      font-size: 28px;
+      text-align: right;
+  }
+
+  .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .desc-content {
+      padding: 30px 44px 30px;
+  }
+
+  .spring-event-product2 .list-wrap {
+      display: flex;
+      width: 36%;
+      margin-right: 20px;
+      {% comment %} width: 66.6666666667%; {% endcomment %}
+  }
+
+  .spring-event-product2 .list {
+      display: flex;
+      align-items: center;
+      position: relative;
+      {% comment %} padding-bottom: 24px; {% endcomment %}
+      {% comment %} width: 100%; {% endcomment %}
+      overflow-y: scroll;
+  }
+
+  .spring-event-product2 .sealsubs-target-element {
+      display: none;
+  }
+
+  .swiper-container-{{ section.id }} {
+      width: 100%;
+      height: 100%;
+      overflow-y: scroll;
+      {% comment %} overflow: hidden; {% endcomment %}
+      {% comment %} padding-bottom: 50px; {% endcomment %}
+  }
+
+  .swiper-container-{{ section.id }} .item-wrap {
+      width: 50%;
+      margin-bottom: 40px;
+  }
+
+  .swiper-container-{{ section.id }} .item {
+      width: 100%;
+      height: auto;
+      box-sizing: border-box;
+      overflow: hidden;
+      position: relative;
+      margin: 0 auto;
+      text-align: center;
+  }
+
+  .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      margin: 0 20px;
+      width: auto;
+      height: calc(83%);
+      aspect-ratio: 200 / 239;
+  }
+
+  @media screen and (max-width: 2100px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      margin: 0 20px;
+      width: auto;
+      height: calc(78%);
+      aspect-ratio: 200 / 239;
+    }
+  }
+
+  @media screen and (max-width: 1650px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(75%);
+    }
+  }
+
+  @media screen and (max-width: 1550px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(74%);
+    }
+  }
+
+  @media screen and (max-width: 1500px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+      height: calc(70%);
+    }
+  }
+
+  @media screen and (max-width: 1450px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(73%);
+    }
+  }
+
+  @media screen and (max-width: 1350px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(72%);
+    }
+
+    .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+      height: calc(69%);
+    }
+  }
+
+  @media screen and (max-width: 1250px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(70%);
+    }
+
+    .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+      height: calc(67%);
+    }
+  }
+
+  @media screen and (max-width: 1190px) {
+    .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+      height: calc(65%);
+    }
+
+    .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+      height: calc(65%);
+    }
+  }
+
+  .swiper-container-{{ section.id }} .swiper-wrapper {
+      flex-wrap: wrap;
+  }
+
+  .spring-event-product2 .item {
+      width:100%;
+      height: auto;
+      box-sizing: border-box;
+      overflow: hidden;
+      position: relative;
+      margin:0 auto;
+      text-align: center;
+      padding-inline: 20px;
+  }
+
+  .spring-event-product2 .sale-discount{
+      position: absolute;
+      top:10px;
+      left:30px;
+      background:#ae1e24;
+      border-radius: 2px;
+      color:#fff;
+      font-size:13px;
+      padding: 2px 12px;
+      font-family: "Poppins Medium", serif;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+  }
+
+  .sale-price {
+      color: #000;
+      font-size: 14px;
+  }
+
+  .original-price {
+      color: #888;
+      text-decoration: line-through;
+  }
+
+  .spring-event-product2 .img img {
+      width: 100%;
+      height: auto;
+      margin:0 auto;
+  }
+
+  .spring-event-product2 img {
+          aspect-ratio: 200 / 239;
+  }
+
+  .spring-event-product2 .one-img {
+      display:block;
+      background-color: #f9f9f9;
+      {% comment %} background-color: #e8e1cf; {% endcomment %}
+  }
+  {% comment %} .spring-event-product2 .two-img{
+  display:none;
+  background: #f9f9f9;
+  }
+  .spring-event-product2 .item .product-image:hover .one-img {
+  display:none;
+  }
+  .spring-event-product2 .item .product-image:hover .two-img {
+  display:block;
+  } {% endcomment %}
+
+  .spring-event-product2 .item .box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      align-content: center;
+      justify-content: space-between;
+      margin:17px 0 0 0;
+  }
+  .spring-event-product2 .item .box .box-left {
+      {% comment %} width:70%; {% endcomment %}
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      align-content: center;
+  }
+  .spring-event-product2 .product-title {
+      width:100%;
+      font-size:16px;
+      color:#000;
+      position: relative;
+      box-sizing: border-box;
+      margin:0;
+      text-align: left;
+      text-transform: uppercase;
+      font-family: var(--label-font-stack);
+      font-weight: var(--label-font-weight);
+      font-style: var(--label-font-style);
+      font-weight: 500;
+      /* -webkit-text-stroke: 0.3px #000;  */
+      color: var(--text-color);
+  }
+  .spring-event-product2 .item .box .box-left a {
+      color: var(--text-color) !important;
+      height: 33px;
+      white-space: nowrap;
+  }
+
+  .spring-event-product2 .product-actions {
+      /* margin:20px auto 30px; */
+
+
+  }
+  .spring-event-product2 .product-price {
+      font-size:14px;
+      margin:5px 0;
+  }
+  .spring-event-product2 .product-actions .btn {
+      font-size: 12px;
+      padding: 6px 15px;
+      line-height: normal;
+      border-radius:50px;
+      text-transform: capitalize;
+
+  }
+
+  .swiper-container-{{ section.id }} .swiper-scrollbar-{{ section.id }} {
+      display: none;
+      width: 35% !important;
+      margin: 0 auto !important;
+      position: relative !important;
+      bottom: -34px !important;
+      left: 0 !important;
+      right: 0 !important;
+      height: 0.5px !important;
+      /* 滚动条高度 */
+      background-color: rgba(0, 0, 0, 0.1) !important;
+      /* 背景色 */
+  }
+
+  /* 自定义滚动条的样式 */
+  .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+      background-color: #000;
+      /* 滚动条的拖动部分的颜色 */
+      border-radius: 4px;
+      /* 滚动条的圆角 */
+      {% comment %} width: 15% !important; {% endcomment %}
+      opacity: 1;
+  }
+
+  .swiper-container-{{ section.id }} .swiper-button-next {
+      right: 15px;
+  }
+
+  .swiper-container-{{ section.id }} .swiper-button-prev {
+      left: 20px;
+  }
+
+  .swiper-container-{{ section.id }} .swiper-button-next,
+  .swiper-container-{{ section.id }} .swiper-button-prev {
+      color: #999;
+  }
+
+  .spring-event-product2 .swiper-button-next, .swiper-button-prev {
+      width: 44px !important;
+      height: 44px !important;
+      border-radius: 50% !important;
+      background: #000000 !important;
+  }
+
+  .spring-event-product2 .swiper-button-next:after,
+  .spring-event-product2 .swiper-button-prev:after {
+      color: #FFFFFF;
+      font-size: 15px;
+  }
+
+  .swiper-button-next,
+  .swiper-rtl .swiper-button-prev {
+      left: auto;
+      right: 40px !important;
+  }
+
+  .swiper-button-prev,
+  .swiper-rtl .swiper-button-next {
+      right: auto;
+      left: 40px !important;
+  }
+
+  .spring-event-product2 .swiper-button-next svg, .swiper-button-prev svg {
+      display: none;
+      {% comment %} width: 15px !important;
+      height: 15px !important;
+      color: rgb(94 83 67); {% endcomment %}
+  }
+
+  .spring-event-product2 .swiper-button-disabled {
+      opacity: 0 !important;
+  }
+
+  @media screen and (min-width: 1007px) {
+      .spring-event-product2 .GiftSet__Banner {
+          {% comment %} min-height: 540px; {% endcomment %}
+      }
+  }
+
+  @media screen and (max-width: 1990px) {
+    .spring-event-product2 .product-title {
+      font-size: 14px;
+    }
+  }
+
+  @media screen and (max-width: 1790px) {
+    .spring-event-product2 .product-title {
+      font-size: 12px;
+    }
+  }
+
+  @media screen and (max-width: 1500px) {
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .desc-content {
+          padding: 20px 24px 15px;
+      }
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h3 {
+          font-size: 16px;
+      }
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2 {
+          font-size: 18px;
+          {% comment %} padding: 20px 24px 0; {% endcomment %}
+      }
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer p {
+          font-size: 13px;
+          line-height: 1.5;
+      }
+
+      .spring-event-product2 .item .box .box-left a {
+        white-space: wrap;
+      }
+  }
+
+    .BannerContent {
+        color: #FFFFFF;
+    }
+
+  @media screen and (max-width: 1007px) {
+      .spring-event-product2 {
+          height: auto;
+          flex-direction: column;
+          padding: 0;
+      }
+
+      .spring-event-product2 .GiftSet__Banner {
+          width: 100%;
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer {
+          {% comment %} height: 98.5%; {% endcomment %}
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .desc-content {
+          padding: 20px 24px 20px;
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2,h3 {
+          font-size: 18px;
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2 {
+          padding: 0;
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent__Footer p {
+          font-size: 10px;
+      }
+
+      .spring-event-product2 .list {
+          width: 100%;
+          margin-right: 10px;
+          padding: 30px 10px 0 0;
+          {% comment %} scrollbar-width: none; {% endcomment %}
+      }
+
+      .spring-event-product2 .list-wrap {
+          width: 100%;
+          margin-left: 0;
+          /* padding: 0 20px; */
+      }
+
+      .spring-event-product2 .GiftSet__Banner picture {
+          position: relative;
+          display: block;
+          line-height: 0;
+      }
+
+      .spring-event-product2 .GiftSet__Banner .BannerContent {
+          position: absolute;
+          bottom: 0;
+      }
+
+      .spring-event-product2 .sale-discount{
+          position: absolute;
+          top:10px;
+          left:20px;
+          background:#ae1e24;
+          border-radius: 2px;
+          color:#fff;
+          font-size:8px;
+          padding: 1px 4px;
+          font-family: "Poppins Medium", serif;
+          text-transform: uppercase;
+          letter-spacing: 0.5px;
+      }
+
+      .spring-event-product2 .item {
+          padding-inline: 7px;
+      }
+
+      .spring-event-product2 .item .box .box-left{
+          width:100%;
+      }
+
+      .spring-event-product2 .item .box .box-left{
+          width:100%;
+          height: 66px;
+          justify-content: center;
+          align-content: flex-start;
+      }
+
+      .spring-event-product2 .item .box{
+          margin:11px 0 0px 0;
+          justify-content: center;
+      }
+
+      .spring-event-product2 .product-title {
+          {% comment %} height: 33px; {% endcomment %}
+          font-size: 12px;
+          text-align: center;
+      }
+
+      .spring-event-product2 .product-actions .btn{
+          font-size: 14px;
+          padding: 8px 29px;
+          line-height: normal;
+          border-radius: 50px;
+          text-transform: capitalize;
+      }
+
+      .spring-event-product2 .swiper-container-{{ section.id }} .swiper-scrollbar-{{ section.id }} {
+          display:block;
+      }
+
+      .spring-event-product2 .swiper-button-next, .swiper-button-prev {
+          display: none !important;
+      }
+
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+        margin: 0 10px;
+      }
+
+      .spring-event-product2 .pc-subTitle {
+        display: none;
+      }
+
+      .spring-event-product2 .phone-subTitle {
+        display: block;
+      }
+  }
+
+    @media screen and (min-width: 1008px) {
+      .spring-event-product2 .pc-subTitle {
+        display: block;
+      }
+
+      .spring-event-product2 .phone-subTitle {
+        display: none;
+      }
+    }
+
+    @media screen and (max-width: 1100px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+        height: calc(60%);
+      }
+
+      .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: calc(59%);
+      }
+    }
+
+    @media screen and (max-width: 1007px) {
+        .swiper-container-{{ section.id }} {
+            {% comment %} scrollbar-width: none; {% endcomment %}
+            overflow-y: initial;
+        }
+
+        .swiper-container-{{ section.id }} .swiper-wrapper {
+            flex-wrap: nowrap;
+        }
+
+        .swiper-container-{{ section.id }} .item-wrap {
+            min-width: calc(60%);
+        }
+
+        .swiper-container-{{ section.id }} .item img {
+            width: 94%;
+            height: 80%;
+            aspect-ratio: 200 / 239;
+        }
+
+        .spring-event-product2 {
+            flex-direction: column-reverse;
+        }
+
+        .spring-event-product2 .GiftSet__Banner picture {
+            padding-top: 120px;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .banner-title {
+            color: #000;
+            padding: 30px 0 0 20px !important;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h2 {
+            padding: 0;
+            font-size: 18px;
+        }
+
+        .BannerContent {
+            color: #000000;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer h3 {
+            font-size: 12px;
+            font-style: normal;
+            font-family: initial;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .desc-content {
+            color: #FFFFFF;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer .desc-content p {
+            font-size: 16px;
+        }
+
+        .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+          width: 100%;
+          height: 83%;
+          {% comment %} height: calc(60%); {% endcomment %}
+        }
+
+        .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+          height: 83%;
+        }
+
+        .spring-event-product2 .GiftSet__Banner .BannerContent__Footer {
+            justify-content: flex-start;
+        }
+    }
+
+    @media screen and (max-width: 850px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img {
+        height: 82%;
+      }
+
+      .spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 82%;
+      }
+    }
+
+    @media screen and (max-width: 700px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 78%;
+      }
+    }
+
+    @media screen and (max-width: 600px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 76%;
+      }
+    }
+
+    @media screen and (max-width: 550px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 75%;
+      }
+    }
+
+    @media screen and (max-width: 500px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 73%;
+      }
+    }
+
+    @media screen and (max-width: 450px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 70%;
+      }
+    }
+
+    @media screen and (max-width: 400px) {
+      .spring-event-product2 .swiper-container-{{ section.id }} .item img,.spring-event-product2 .swiper-container-{{ section.id }} .item-wrap:nth-of-type(2) img {
+        height: 67%;
+      }
+    }
+</style>
+
+<div class="spring-event-product2" id="{{ section.settings.block_id | escape }}">
+  <div class="list-wrap">
+    <div class="list">
+      <div class="swiper-container-{{ section.id }}">
+        <div class="swiper-wrapper" style="align-items: flex-start;">
+          {% for product in collection.products %}
+            <div class="item-wrap">
+              <div class="item">
+                <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">
+                  <div class="product-image">
+                    <img
+                      src="{{ product.featured_image | img_url: '473x' }}"
+                      srcset="
+                        {{ product.featured_image | img_url: '300x' }} 300w,
+                        {{ product.featured_image | img_url: '400x' }} 400w,
+                        {{ product.featured_image | img_url: '500x' }} 500w,
+                        {{ product.featured_image | img_url: '600x' }} 600w,
+                        {{ product.featured_image | img_url: '700x' }} 700w,
+                        {{ product.featured_image | img_url: '800x' }} 800w
+                      "
+                      sizes="
+                        (max-width: 767px) 40vw,
+                        (max-width: 1199px) 40vw,
+                        (max-width: 1500px) 25vw,
+                        (max-width: 2100px) 25vw,
+                        25vw
+                      "
+                      alt="AtomFresh {{ product.title }}"
+                      loading="lazy"
+                      width="100%"
+                      height="100%"
+                      style="opacity: 0;"
+                      class="one-img"
+                    >
+                  </div>
+                </a>
+
+                <div class="box">
+                  <div class="box-left">
+                    <h3 class="product-title">
+                                            <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">{{ product.title }}</a>
+<div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div>
+                    </h3>
+
+                    <div class="product-price">
+                      {% if product.available %}
+                        {% if product.compare_at_price > product.price %}
+                          <span class="price original-price">{{ product.compare_at_price | money }}</span>
+                          <span class="price sale-price">{{ product.price | money }}</span>
+                        {% else %}
+                          <span class="price">{{ product.price | money }}</span>
+                        {% endif %}
+                      {% else %}
+                        <span class="sold-out">Sold Out</span>
+                      {% endif %}
+                    </div>
+                  </div>
+
+                  <div class="product-actions">
+                    {% form 'product', product, id: 'CollectionAddToCartForm' %}
+                        {% assign target_variant = nil %}
+                        {% assign debug_found = false %}
+                        
+                        {% comment %} 第一个产品 {% endcomment %}
+                        <!-- 查找指定变体 -->
+                        {% for variant in product.variants %}
+                                                {% if variant.title == 'Rose Freesia Oud' %}
+                            {% assign target_variant = variant %}
+                            {% assign debug_found = true %}
+                            {% break %}
+                        {% endif %}
+                        {% endfor %}
+
+                        {% comment %} 第二个产品 {% endcomment %}
+                        {% comment %} <!-- 查找指定变体 -->
+                        {% for variant in product.variants %}
+                        {% if variant.title == 'Rose Freesia Oud' %}
+                            {% assign target_variant = variant %}
+                            {% assign debug_found = true %}
+                            {% break %}
+                        {% endif %}
+                        {% endfor %}
+
+                        {% comment %} 第三个产品 {% endcomment %}
+                        <!-- 查找指定变体 -->
+                        {% for variant in product.variants %}
+                        {% if variant.title == 'Rose Freesia Oud' %}
+                            {% assign target_variant = variant %}
+                            {% assign debug_found = true %}
+                            {% break %}
+                        {% endif %}
+                        {% endfor %}
+
+                        {% comment %} 第四个产品 {% endcomment %}
+                        <!-- 查找指定变体 -->
+                        {% for variant in product.variants %}
+                        {% if variant.title == 'Rose Freesia Oud' %}
+                            {% assign target_variant = variant %}
+                            {% assign debug_found = true %}
+                            {% break %}
+                        {% endif %}
+                        {% endfor %} {% endcomment %}
+                        
+                        <!-- 兜底：如果没找到，用第一个可用变体 -->
+                        {% unless target_variant %}
+                        {% assign target_variant = product.selected_or_first_available_variant %}
+                        {% endunless %}
+                        
+                        <!-- 获取变体图片，如果变体没有图片则用产品主图 -->
+                        {% if target_variant.featured_image %}
+                        {% assign display_image = target_variant.featured_image %}
+                        {% else %}
+                        {% assign display_image = product.featured_image %}
+                        {% endif %}
+                        
+                        <a href="{{ product.url }}?variant={{ target_variant.id }}" title="AtomFresh {{ product.title }} - {{ target_variant.title }}">
+                        <img
+                            src="{{ display_image | img_url: '473x' }}"
+                            srcset="
+                            {{ display_image | img_url: '300x' }} 300w,
+                            {{ display_image | img_url: '400x' }} 400w,
+                            {{ display_image | img_url: '500x' }} 500w,
+                            {{ display_image | img_url: '600x' }} 600w,
+                            {{ display_image | img_url: '700x' }} 700w,
+                            {{ display_image | img_url: '800x' }} 800w
+                            "
+                            sizes="
+                            (max-width: 767px) 40vw,
+                            (max-width: 1199px) 40vw,
+                            (max-width: 1500px) 25vw,
+                            (max-width: 2100px) 25vw,
+                            25vw
+                            "
+                            alt="AtomFresh {{ product.title }} - {{ target_variant.title }}"
+                            loading="lazy"
+                            width="100%"
+                            height="100%"
+                            class="one-img"
+                            style="position: absolute;top: 0;left: 0;"
+                        >
+                        </a>
+<div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div>
+                        
+                        <input type="hidden" name="id" value="{{ target_variant.id }}">
+                        
+                        <button type="submit" class="btn add-to-cart" {% unless target_variant.available %}disabled{% endunless %}>
+                        {% if target_variant.available %}Add to cart{% else %}Sold Out{% endif %}
+                        </button>
+
+                        {% if product.compare_at_price > product.price %}
+                        <div class="sale-discount">
+                            {% assign discount = product.compare_at_price
+                            | minus: product.price
+                            | times: 100.0
+                            | divided_by: product.compare_at_price
+                            | round
+                            %}
+                            {{ discount }}% OFF
+                        </div>
+                        {% endif %}
+                    {% endform %}
+                </div>
+
+                  {% comment %} <div class="product-actions">
+                    {% form 'product', product, id: 'CollectionAddToCartForm' %}
+                      <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+                      <button
+                        class="btn add-to-cart custom-btn quick-add-button quick-add-button-desktop"
+                        type="submit"
+                        tabindex="0"
+                      >
+                        {{ 'products.product.add_to_cart' | t }}
+                      </button>
+                    {% endform %}
+                  </div> {% endcomment %}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        {% comment %} <div class="swiper-scrollbar-{{ section.id }}" style="opacity: 1 !important;"></div> {% endcomment %}
+      </div>
+    </div>
+  </div>
+  <div class="GiftSet__Banner">
+    <picture>
+      <source
+        class="GiftSet__Image"
+        media="(max-width: 760px)"
+        srcset="{{ section.settings.image_desktop | image_url: width: 640, format: 'webp', quality: 85 }} 640w"
+        width="100%"
+        height="100%"
+      >
+      <source
+        class="GiftSet__Image"
+        media="(min-width: 761px)"
+        srcset="
+          {{ section.settings.image_pc | image_url: width: 1920, format: 'webp', quality: 85 }} 1920w,
+          {{ section.settings.image_pc | image_url: width: 1440, format: 'webp', quality: 85 }} 1440w,
+          {{ section.settings.image_pc | image_url: width: 1200, format: 'webp', quality: 85 }} 1200w
+        "
+        width="100%"
+        height="100%"
+      >
+      <img
+        class="GiftSet__Image"
+        src="{{ section.settings.image_pc | image_url: width: 1920, format: 'webp', quality: 85 }}"
+        width="100%"
+        height="100%"
+      >
+    </picture>
+
+    <div class="BannerContent">
+      {% comment %} <div style="width: 100%;height: 100%;"> {% endcomment %}
+      <div class="BannerContent__Footer" style="width: 100%;height: 100%;">
+        <div class="banner-title">
+          <h2 class="Heading--secondary">{{ section.settings.title }}</h2>
+          <h3 class="Heading--secondary pc-subTitle" style="margin-bottom: 7px;">{{ section.settings.subTitle }}</h3>
+          <h3 class="Heading--secondary phone-subTitle" style="margin-top: 14px;">{{ section.settings.subTitle1 }}</h3>
+          <h3 class="Heading--secondary phone-subTitle">{{ section.settings.subTitle2 }}</h3>
+        </div>
+        {% comment %} <div class="desc-content">
+          <p>
+            {{ section.settings.desc }}
+          </p>
+        </div> {% endcomment %}
+        {% comment %} </div> {% endcomment %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% comment %} <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> {% endcomment %}
+{% comment %}
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script>
+    // 初始化Swiper并启用滚动条
+    var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      // slidesPerView: 1,
+      spaceBetween: 20, // 每个项目之间的间距
+      // loop: true,         // 循环播放
+      scrollbar: {
+        el: '.swiper-scrollbar-{{ section.id }}', // 指定滚动条容器
+        hide: false, // 禁止隐藏滚动条
+        draggable: true, // 启用拖动滚动条
+        dragSize: 'auto', // 自动计算拖动块的大小
+        dragRatio: 1, // 设置拖动块的比例，防止超出
+      },
+      navigation: {
+        nextEl: '.swiper-button-next-{{ section.id }}',
+        prevEl: '.swiper-button-prev-{{ section.id }}',
+      },
+      breakpoints: {
+        1920: {
+          slidesPerView: 2.7,
+        },
+        1404: {
+          slidesPerView: 2.5,
+        },
+        1200: {
+          slidesPerView: 2.5,
+        },
+        900: {
+          slidesPerView: 2.5,
+        },
+        650: {
+          slidesPerView: 1.8,
+        },
+        100: {
+          slidesPerView: 1.8,
+        },
+      },
+    });
+  </script>
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "spring-event-product2",
+
+  "settings": [
+    {
+      "type": "header",
+      "content": "布局设置"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_pc",
+      "label": "电脑端图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "手机端图片"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "标题"
+    },
+    {
+      "type": "text",
+      "id": "subTitle",
+      "label": "电脑端副标题"
+    },
+    {
+      "type": "text",
+      "id": "subTitle1",
+      "label": "移动端副标题1"
+    },
+    {
+      "type": "text",
+      "id": "subTitle2",
+      "label": "移动端副标题2"
+    },
+    {
+      "type": "text",
+      "id": "desc",
+      "label": "txt",
+      "info": "描述文本"
+    },
+    {
+      "type": "text",
+      "id": "block_id",
+      "label": "当前模块id"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "产品"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "spring-event-product2"
+    }
+  ],
+  "disabled_on": {
+    "templates": ["collection"],
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

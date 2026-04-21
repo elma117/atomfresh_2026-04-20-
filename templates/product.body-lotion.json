@@ -1,0 +1,844 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Your Skin’s Power Hour. In Just 3 Minutes.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "custom_liquid_pjmftt": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ef8491\">Buy 1 Get <strong>20% OFF</strong>, Buy 3 Get <strong>30% OFF</strong></p>",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 0
+          }
+        },
+        "seal_subscriptions_subscription_widget_EbQVra": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_7mGFR8": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/22.png",
+            "text": "",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Discovery sets",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Body Lotion</strong> — Water, Propanediol, Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Glyceryl Stearate Citrate, Butyrospermum Parkii (Shea) Butter, Niacinamide, Hydrogenated Palm Kernel Oil, Hydrogenated Rapeseed Alcohol, Lauroyl Lysine, Saccharide Isomerate, Dipalmitoyl Hydroxyproline, Ceramide Np, Ceramide Ns/Ceramide Ng, Ceramide Ap, Phytosphin Gosine, Jojoba Esters, Alpha-Glucan Oligosaccharide, Beta-Glucan, Vitamin E Cholesterol, Hydroxyacetophenone, Butylene Glycol, Pentylene Glycol, Inulin, Sucrose, Xanthan Gum, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hectorite, Microcrystalline Cellulose, Fragrance, Isononyl Isononanoate, Lactose, Sodium Lauroyl Lactylate, Hydroxyphenyl Propamidobenzoic Acid, Caprylhydroxamic Acid, Glyceryl Caprylate, Caprylyl Glucoside, Hydroxypropyl Methylcellulose, Dimethylmethoxy Chromanol, Iron Oxide</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>2% Niacinamide (Vitamin B3)</strong> – Supports barrier, smooths skin, boosts natural glow<br/><strong>Firming Peptides </strong>– Helps firm, lift, and reduce the appearance of fine lines<br/><strong>Triple Ceramide Complex</strong> – Strengthens barrier and locks in moisture<br/><strong>Antioxidant Botanicals & Prebiotics</strong> – Protects against environmental stress and supports healthy skin</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Your 3-Minute Body Ritual<br/><strong>1.After Showering:</strong> Apply to slightly damp skin within the golden 3 minutes.<br/><strong>2.Smooth & Massage:</strong> Gently glide over arms, legs, and hands, focusing on dry or early-aging areas.<br/><strong>3.Absorb & Go:</strong> Lightweight formula absorbs instantly—no greasy residue, ready for your day.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_L6jpWA": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save With Set",
+            "cross_sell_product_1": "deluxe-body-duo",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_Ujd9Hr": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 10
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon2_BFtaTL": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_9RjWDQ": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_wc6caj": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_nhrfa8": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "custom_liquid_pjmftt",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_EbQVra",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_7mGFR8",
+        "text_with_icon_4GYaMW",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "cross_sells_L6jpWA",
+        "text_with_icon_Ujd9Hr",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "text_with_icon2_BFtaTL",
+        "text_with_icon2_9RjWDQ",
+        "text_with_icon2_wc6caj",
+        "text_with_icon2_nhrfa8"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0,
+        "icon_image_1": "shopify://shop_images/Fast-Absorbing_Care.png",
+        "desc_1": "Fast-Absorbing Care",
+        "icon_image_2": "shopify://shop_images/Barrier_Repair.png",
+        "desc_2": "Barrier Repair",
+        "icon_image_3": "shopify://shop_images/Firm_Smooth.png",
+        "desc_3": "Firm & Smooth",
+        "icon_image_4": "shopify://shop_images/Radiant_Glow.png",
+        "desc_4": "Radiant Glow"
+      }
+    },
+    "video_video_product_XeKiqm": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 沐浴露 压缩版.mp4",
+        "video": "shopify://files/videos/AF III SHORT 沐浴露2 ACO压缩版_4e83ded0-c6dc-4d9c-86fa-312c66652e59.mp4",
+        "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom_detail_block_9_4kFm6h": {
+      "type": "custom-detail-block-9",
+      "blocks": {
+        "text_mJeHfi": {
+          "type": "text",
+          "settings": {
+            "data": "Glowing | 2% Niacinamide",
+            "txt": "<p>– strengthens your moisture barrier while visibly evening skin tone and enhancing your natural radiance.</p>"
+          }
+        },
+        "text_ctwPEr": {
+          "type": "text",
+          "settings": {
+            "data": "Firming | Firming Peptides",
+            "txt": "<p>– stimulate collagen to smooth fine lines and lift skin for a firmer, more youthful feel.</p>"
+          }
+        },
+        "text_nAMtNR": {
+          "type": "text",
+          "settings": {
+            "data": "Barrier Repair | Triple Ceramide Complex",
+            "txt": "<p>– reinforces the skin barrier, locking in moisture and protecting against daily stress.</p>"
+          }
+        },
+        "text_TFaBRP": {
+          "type": "text",
+          "settings": {
+            "data": "Protective | Antioxidant-Rich Botanicals",
+            "txt": "<p>– neutralize free radicals and shield skin from environmental damage, keeping your skin healthy and luminous.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_mJeHfi",
+        "text_ctwPEr",
+        "text_nAMtNR",
+        "text_TFaBRP"
+      ],
+      "name": "custom-detail-block-9",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-lotion-03-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-03-phone.webp",
+        "title": "How It Works",
+        "subTitle": "More than hydration, this luxurious body & hand lotion transforms your skin with every application:",
+        "tip": ""
+      }
+    },
+    "custom_detail_block_2_KA4bqk": {
+      "type": "custom-detail-block-2",
+      "blocks": {
+        "list_item_WiXXVg": {
+          "type": "list_item",
+          "settings": {
+            "title": "FAST-ABSORBING HYDRATION",
+            "description": "Melts into skin with zero residue - deeply hydrates without feeling heavy or greasy."
+          }
+        },
+        "list_item_6WqrkG": {
+          "type": "list_item",
+          "settings": {
+            "title": "AGE-DEFYING CARE",
+            "description": "Powered by niacinamide and ceramides to smooth texture, improve elasticity, and visibly boost skin clarity."
+          }
+        },
+        "list_item_jdjCtT": {
+          "type": "list_item",
+          "settings": {
+            "title": "STRENGTHENS & PROTECTS",
+            "description": "Our triple ceramide compiex helps restore the skin barrier, making it feel caim, balanced, and resilient."
+          }
+        },
+        "list_item_9YTqDg": {
+          "type": "list_item",
+          "settings": {
+            "title": "GENTLE RENEWAL",
+            "description": "Exfoliates softly with beta-glucan and inulin - relieving dryness, redness, and dullness over time."
+          }
+        }
+      },
+      "block_order": [
+        "list_item_WiXXVg",
+        "list_item_6WqrkG",
+        "list_item_jdjCtT",
+        "list_item_9YTqDg"
+      ],
+      "name": "custom-detail-block-2",
+      "settings": {
+        "container_width": 100,
+        "gap_desktop": 140,
+        "gap_mobile": 40,
+        "section_padding_top": 120,
+        "section_padding_bottom": 120,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 50,
+        "bg_color": "#ffffff",
+        "image_pc": "shopify://shop_images/body-lotion-02-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-02-phone.webp",
+        "image_border_radius": 0,
+        "main_title": "Product Details",
+        "main_title_color": "#2a1f1d",
+        "main_title_size": 62,
+        "main_title_size_mobile": 32,
+        "main_title_weight": "600",
+        "main_title_margin": 140,
+        "main_title_margin_mobile": 30,
+        "item_title_color": "#181212",
+        "item_title_size": 18,
+        "item_title_size_mobile": 16,
+        "item_title_weight": "600",
+        "item_title_transform": "uppercase",
+        "item_title_margin": 8,
+        "item_title_margin_mobile": 5,
+        "item_desc_color": "#231819",
+        "item_desc_size": 16,
+        "item_desc_size_mobile": 14,
+        "item_desc_weight": "400",
+        "item_desc_opacity": 100,
+        "bullet_color": "#000000",
+        "bullet_size": 15,
+        "bullet_size_mobile": 8,
+        "bullet_radius": 0,
+        "bullet_gap": 35,
+        "bullet_gap_mobile": 15,
+        "list_item_spacing": 35,
+        "list_item_spacing_mobile": 30,
+        "text_color": "#000000"
+      }
+    },
+    "custom_detail_block_4_N3EGF7": {
+      "type": "custom-detail-block-4",
+      "disabled": true,
+      "name": "custom-detail-block-4",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-lotion-03-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-03-phone.webp",
+        "title": "How It Works",
+        "txt_pc": "More than hydration, it visibly smooths, firms, and restores with age-defyingactives, Niacinamide and ceramides strengthen the skin barrier, whileantioxidant-rich botanicals defend against signs of aging - for soft,resilientand radiant skin every day.",
+        "txt_phone": "More than hydration, it visibly smooths, firms, and restores with age-defying actives, Niacinamide and ceramides strengthen the skin barrier, while antioxidant-rich botanicals defend against signs of aging - for soft, resilientand radiant skin every day."
+      }
+    },
+    "custom_product_img_CYUTdV": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/mai-dian-pc.jpg",
+        "image-phone": "shopify://shop_images/mai-dian-mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "100px 0px 120px 0px",
+        "margin-m": "70px 0px 70px 0px"
+      }
+    },
+    "custom_product_img_rxwqe3": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/body_lotion_duibi-pc.png",
+        "image-phone": "shopify://shop_images/body_lotion_duibi-mb.png",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 100px 0px",
+        "margin-m": "0px 0px 70px 0px"
+      }
+    },
+    "custom_button_module_Qz8TMY": {
+      "type": "custom-button-module",
+      "blocks": {
+        "image_picker_DedtdJ": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Saccharide Isomerate",
+            "title2": "From Sugar Cane",
+            "txt": "<p>Binds deep into skin like a “moisture magnet,” offering long-lasting hydration that stays even after rinsing. Keeps dry, flaky skin soft and supple—without the greasy feel.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-1.jpg"
+          }
+        },
+        "image_picker_PNzgTV": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Ceramide Complex",
+            "title2": "NP, NS/NG, AP, Triple Ceramide Blend",
+            "txt": "<p>These skin-repairing lipids mimic what’s naturally found in your skin. They help restore a weakened barrier, lock in moisture, and reduce sensitivity over time.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-2.jpg"
+          }
+        },
+        "image_picker_G7htPq": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Niacinamide",
+            "title2": "Vitamin B3",
+            "txt": "<p>Also known as Vitamin B3, this brightening powerhouse helps fade dark spots, smooth texture, and strengthen the skin’s moisture barrier—all without irritation.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-3.jpg"
+          }
+        },
+        "image_picker_3kRhBi": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Beta-Glucan & Inulin",
+            "title2": "From Oats & Chicory Root",
+            "txt": "<p>Beta-Glucan (from oats) soothes itch and redness, while Inulin (a prebiotic from chicory) feeds your skin’s good bacteria—helping calm sensitive or reactive skin naturally.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-4.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_DedtdJ",
+        "image_picker_PNzgTV",
+        "image_picker_G7htPq",
+        "image_picker_3kRhBi"
+      ],
+      "settings": {
+        "title": "Stronger Barrier, Softer Skin",
+        "link": "",
+        "alt": ""
+      }
+    },
+    "custom_product_img_cCdGRP": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/lp-dy-pc.jpg",
+        "image-phone": "shopify://shop_images/lp-dy-mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "20px 0px 40px 0px"
+      }
+    },
+    "custom_detail_block_3_thMzYg": {
+      "type": "custom-detail-block-3",
+      "blocks": {
+        "text_C3Y9iX": {
+          "type": "text",
+          "settings": {
+            "data": "95%",
+            "txt": "<p>Said their skin felt hydrated, smooth, and refreshed.</p>"
+          }
+        },
+        "text_UwLTpD": {
+          "type": "text",
+          "settings": {
+            "data": "90%",
+            "txt": "<p>Said it instantly improved skin texture and radiance.</p>"
+          }
+        },
+        "text_bir9ig": {
+          "type": "text",
+          "settings": {
+            "data": "87%",
+            "txt": "<p>Said their skin looked visibly younger with continued use.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_C3Y9iX",
+        "text_UwLTpD",
+        "text_bir9ig"
+      ],
+      "name": "custom-detail-block-3",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-lotion-20251120-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-20251120-phone.webp",
+        "title": "Lightweight Care",
+        "subTitle": "Long-Term Anti-aging Results",
+        "tip": "Based on a consumer study of 232 people after 1 week of use"
+      }
+    },
+    "image_slideshow_JNNbHQ": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_e6VLFe": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/20241126-143045.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/20241126-143051.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_e6VLFe"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_product_img_NDn3Fe": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/1__1_6.jpg",
+        "image-phone": "shopify://shop_images/1-04.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_8rBUBJ": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_11.25-21.jpg",
+        "image-phone": "shopify://shop_images/ATOM_11.25__1_9.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_TcDFU8": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241126-104632.jpg",
+        "image-phone": "shopify://shop_images/20241126-104627.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this a non-greasy body lotion that absorbs quickly? ",
+            "text": "<p>A: Yes. We engineered this formula specifically to provide deep, comforting hydration with a frictionless, silky finish. It utilizes a fast-absorbing lipid matrix that sinks into the skin in just 3 minutes. It delivers locked-in moisture without ever leaving a heavy, sticky, or greasy residue, allowing you to get dressed immediately after application.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does body lotion with niacinamide help firm the skin? ",
+            "text": "<p>A: Absolutely. We believe body care should meet the exact same clinical-grade standards as high-end facial skincare. This firming body lotion is powered by a targeted blend of niacinamide, ceramides, natural moisturizing factors and lipoamino acid. Together, these active ingredients work deeply to visibly smooth uneven texture, support your skin's natural elasticity, and restore a supple bounce over time. <a href=\"https://www.atomfresh.com/blogs/blog/the-secret-to-soft-skin-it-s-more-than-just-slapping-on-lotion\" target=\"_blank\" title=\"https://www.atomfresh.com/blogs/blog/the-secret-to-soft-skin-it-s-more-than-just-slapping-on-lotion\">See in details how it works →</a><br/><br/></p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: What is the best body lotion for sensitive skin and barrier repair? ",
+            "text": "<p>A: Many traditional lotions rely on synthetic fillers that sit on the surface and cause irritation. Our formula is built around biocompatible ceramides, fatty acids, and sterols. This specific combination perfectly mimics your skin's natural protective layer, actively repairing the moisture barrier from the inside out to calm, comfort, and protect highly reactive or sensitive skin.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does this lotion provide long-lasting hydration for extremely dry skin? ",
+            "text": "<p>A: You will feel continuous, soothing hydration all day without needing to constantly reapply. The formula works through a highly effective dual-action mechanism: natural moisturizing factors first draw vital moisture into the skin, and then our premium plant-based esters and creamy butter create a breathable, invisible shield. This protects the skin barrier against transepidermal water loss, preventing that tight, dry feeling from returning hours later.</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How long does the fragrance last in this scented body lotion?",
+            "text": "<p>A: We design our scents to be an elegant, sophisticated presence rather than an overwhelming cloud. Formulated to transform your daily routine into a true sensory delight, the fragrance unfolds gently as the lotion warms to your skin. It leaves behind a silky, beautifully lingering scent that acts as a personal, luxurious signature from morning until night.</p>"
+          }
+        },
+        "tab_content_ixeFXH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I'm prone to 'strawberry legs' (clogged pores). Is this lotion non-comedogenic?",
+            "text": "<p>A: Yes. We replaced heavy petroleum and pore-clogging waxes with Hydrogenated Rapeseed Alcohol and Lauroyl Lysine. It delivers intense moisture without trapping bacteria in your hair follicles.</p>"
+          }
+        },
+        "tab_content_n7nYTL": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: A lot of lotions use cheap synthetic fragrances that give me a headache. What do you use?",
+            "text": "<p>A: Our fragrances are hypoallergenic and sophisticated. We use a blend that avoids common headache triggers, focusing on \"clean-luxury\" notes that feel calming and high-end.</p>"
+          }
+        },
+        "tab_content_JLrpRN": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use the Body Lotion on my face in a pinch?",
+            "text": "<p>A: While it contains face-grade actives like Niacinamide and Peptides, it is slightly richer than a facial moisturizer. It’s safe for the face, but if you have oily skin, we recommend sticking to the body.</p>"
+          }
+        },
+        "tab_content_ktWFTp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does it contain Shea Butter? Sometimes Shea feels too heavy for summer.",
+            "text": "<p>A: We use Butyrospermum Parkii (Shea) Butter, but we’ve whipped it into a lightweight emulsion with C15-19 Alkanes. You get all the deep nourishment without the heavy, winter-only feel.</p>"
+          }
+        },
+        "tab_content_brzYJV": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: My hands are constantly dry from washing. Does the Hand Cream wash off the first time I use water?",
+            "text": "<p>A: We added Saccharide Isomerate (a \"Moisture Magnet\"). It binds to the skin’s protein and doesn't easily wash off, providing continuous hydration even through multiple hand washes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_ghazyH",
+        "tab_content_ixeFXH",
+        "tab_content_n7nYTL",
+        "tab_content_JLrpRN",
+        "tab_content_ktWFTp",
+        "tab_content_brzYJV"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_jUrRmd": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_LxwtCX": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_LxwtCX"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "video_video_product_XeKiqm",
+    "custom_detail_block_9_4kFm6h",
+    "custom_detail_block_2_KA4bqk",
+    "custom_detail_block_4_N3EGF7",
+    "custom_product_img_CYUTdV",
+    "custom_product_img_rxwqe3",
+    "custom_button_module_Qz8TMY",
+    "custom_product_img_cCdGRP",
+    "custom_detail_block_3_thMzYg",
+    "image_slideshow_JNNbHQ",
+    "custom_product_img_NDn3Fe",
+    "custom_product_img_8rBUBJ",
+    "custom_product_img_TcDFU8",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_jUrRmd"
+  ]
+}

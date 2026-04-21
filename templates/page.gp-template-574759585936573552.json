@@ -1,0 +1,59 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_574759586020459632": {
+      "settings": {
+        "checksum": "c6535e130d281d9900a002a313cf9f3d580ac02752cae8ee7111b97e3e29d5af_1_1_0_0__1",
+        "gg5Dr-Kiv4w_text": "<p><span style=\"color:#B3B3B3;\">PRODUCTS&nbsp;</span></p>",
+        "ggEHdIhNJ9y_text": "SHIPPING",
+        "ggGA7aKXbGN_text": "<p>A: Our order process is straightforward: you order, we process, and then we ship.</p><p>Once processing is complete, which can take 1 to 3 business days, your order will be handed over to our carrier. It typically takes 5-8 business days for delivery from that point. If your tracking status has not updated, it’s likely because the carrier has not scanned the package into their system yet. Rest assured, you'll receive a notification as soon as your package is on its way.</p>",
+        "ggGqSvpePD2_text": "<p>Q:&nbsp;Do you offer free shipping?</p>",
+        "ggHPjbAgA2E_childItem_0": "<p><a class=\"ck-link_selected\" href=\"https://www.atomfresh.com/pages/faq-deodorant?_ab=0&amp;key=1752114265163\" draggable=\"false\"><span style=\"color:#B3B3B3;\">Deodorant</span></a></p>",
+        "ggHPjbAgA2E_childItem_1": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995233456\"><span style=\"color:#B3B3B3;\">Body Lotion</span></a></p>",
+        "ggHPjbAgA2E_childItem_2": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\" class=\"ck-link_selected\" draggable=\"false\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggLWdTdYMmV_text": "<p>A: We ship to the U.S. for all products.</p>",
+        "ggMBDWQTKTz_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-shipping?_ab=0&amp;key=1752113746505\"><span style=\"color:#000000;\">SHIPPING</span></a></p>",
+        "ggNfrDd7wp-_text": "<p>Q: The tracking information seems to be unchanged and shows my package in pre-shipment. What does this mean?</p>",
+        "ggT-speNpAI_text": "<p>Q: How long will it take for my order to arrive?</p>",
+        "ggYjBSCtcsn_text": "<p>A: After processing, which typically takes 1 to 3 business days, our standard shipping within the U.S. usually takes about 5-8 business days. Once your order is shipped, we'll send you an email with tracking details. Keep in mind that tracking updates may take up to a day to show up after the order has been dispatched.</p>",
+        "ggluNVuBFeh_text": "<p>A: Yes, We offer free shipping in the U.S. on orders over $40 and for our subscription program. Please note that at this moment, Atom Fresh does not provide international shipping options. We appreciate your understanding and are working towards expanding our services in the future. &nbsp;</p>",
+        "ggtZcirYZCl_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-order?_ab=0&amp;key=1752113728681\">ORDERS</a></p>",
+        "ggwRd7yjGQ-_text": "<p>Q: Where do you ship?</p>"
+      },
+      "type": "gp-section-574759586020459632"
+    },
+    "gp_section_574759586020525168": {
+      "settings": {
+        "checksum": "5ad727ee0fcd819255e4bf1531e7187a4f91778920ce14c7c28dfb044f42204d_1_1_0_0__1",
+        "ggJq2H5lyZc_text": "FAQ",
+        "section_preload": "true"
+      },
+      "type": "gp-section-574759586020525168"
+    },
+    "gp_section_575509313045398467": {
+      "settings": {
+        "checksum": "ee77d33c001d5a118c58180c1ce59c17c7606c77150139559aa81b9b40d61315_1_1_0_0__1",
+        "gg1rxQt13U1_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995050749\"><span style=\"color:#B3B3B3;\">Body Lotion</span></a></p>",
+        "gg3y35IMgtn_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggBPWsoEnVn_childItem_0": "<p><span style=\"color:#B2B2B2;\">PRODUCTS</span></p>",
+        "ggBPWsoEnVn_childItem_1": "<p><span style=\"color:#000000;\">SHIPPING</span></p>",
+        "ggBPWsoEnVn_childItem_2": "<p><span style=\"color:#B2B2B2;\">ORDERS</span></p>",
+        "ggCKR7GB481_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-deodorant?_ab=0&amp;key=1752488542978\"><span style=\"color:#B3B3B3;\">Deodorant</span></a></p>"
+      },
+      "type": "gp-section-575509313045398467"
+    }
+  },
+  "order": [
+    "gp_section_574759586020525168",
+    "gp_section_575509313045398467",
+    "gp_section_574759586020459632"
+  ]
+}

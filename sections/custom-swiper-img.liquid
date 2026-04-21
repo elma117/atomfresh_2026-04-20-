@@ -1,0 +1,303 @@
+{% capture page_requires_swiper_js %}
+  true
+{% endcapture %}
+
+<style>
+  .{{ section.id }} .custom-swiper-content{
+   margin:{{ section.settings.margin }};
+        width:100%;
+      overflow: hidden;
+  }
+
+  .custom-swiper-phone{
+    display:none;
+  }
+  .swiper-container-{{ section.id }}{
+    position: relative;
+  }
+
+  /* 自定义分页器样式 */
+  .custom-swiper-content .swiper-pagination-{{ section.id }} {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    text-align: center;
+  }
+
+
+  .swiper-container-{{ section.id }} .swiper-scrollbar{
+  display:block;
+  width:100px;
+  margin:0 auto;
+  position: relative;
+  bottom:30px;
+  left: 0;
+  right: 0;
+  height:1px;  /* 滚动条高度 */
+  background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+  z-index:10;
+  }
+
+  /* 自定义滚动条的样式 */
+  .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+  background-color: #000;  /* 滚动条的拖动部分的颜色 */
+  border-radius: 4px;  /* 滚动条的圆角 */
+  width:50% !important;
+  opacity: 1;
+  }
+
+
+  .swiper-wrapper .swiper-slide .item .img img{
+  width:100%;
+  height:auto;
+  vertical-align: middle;
+  object-fit: cover;
+  object-position: center;
+  }
+
+    /* 轮播箭头按钮 */
+     .swiper-container-{{ section.id }}  .swiper-button-next{
+      right:15px;
+       display:none;
+    }
+   .swiper-container-{{ section.id }}  .swiper-button-prev{
+     left:20px;
+      display:none;
+   }
+  .swiper-container-{{ section.id }}  .swiper-button-next,.swiper-container-{{ section.id }}  .swiper-button-prev{
+    color:#999;
+  }
+  .swiper-container-{{ section.id }} .swiper-button-next:after,.swiper-container-{{ section.id }} .swiper-button-prev:after{
+    font-size:12px;
+  }
+  @media only screen and (max-width: 1299px) {
+
+
+  }
+
+    @media only screen and (max-width: 760px) {
+  .{{ section.id }} .custom-swiper-content{
+   margin:{{ section.settings.margin-m }};
+  }
+   .custom-swiper-pc{
+    display:none;
+  }
+  .custom-swiper-phone{
+   display:block;
+  }
+
+    }
+</style>
+<div class="{{ section.id }}">
+  <div class="custom-swiper-content">
+    <!--
+      <div class="top">
+        <h2>{{ section.settings.title }}</h2>
+        <div class="txt">{{ section.settings.richtext }}</div>
+      </div>
+    -->
+    <div id="includesId" data-title="{{ section.settings.title }}"></div>
+    <div class="custom-swiper-wrap">
+      <div class="swiper-container-{{ section.id }}">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            <div class="swiper-slide">
+              <div class="item">
+                <div class="img">
+                  {% if block.settings.link != blank %}
+                    <a href="{{ block.settings.link }}" title="AtomFresh {{ block.settings.title }}">
+                  {% endif %}
+                  <img
+                    src="{{ block.settings.image-pc | img_url: 'master' }}"
+                    srcset="
+                      {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                      {{ block.settings.image-pc | img_url: '600x' }} 600w,
+                      {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                      {{ block.settings.image-pc | img_url: '1200x' }} 1200w,
+                      {{ block.settings.image-pc | img_url: '1600x' }} 1600w,
+                      {{ block.settings.image-pc | img_url: '2100x' }} 2100w,
+                      {{ block.settings.image-pc | img_url: '2500x' }} 2500w
+                    "
+                    sizes="
+                      (max-width: 479px) 80vw,
+                      (max-width: 767px) 80vw,
+                      (max-width: 1199px) 80vw,
+                      (max-width: 1500px) 80vw,
+                      (max-width: 2100px) 80vw,
+                      80vw
+                    "
+                    width="100%"
+                    height="100%"
+                    class="custom-swiper-pc"
+                    alt="AtomFresh {{ block.settings.title }}"
+                  >
+                  <img
+                    src="{{ block.settings.image-phone | img_url: 'master' }}"
+                    srcset="
+                      {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                      {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                      {{ block.settings.image-phone | img_url: '600x' }} 600w,
+                      {{ block.settings.image-phone | img_url: '760x' }} 760w,
+                    "
+                    sizes="
+                      (max-width: 400px) 100vw,
+                      (max-width: 500px) 100vw,
+                      (max-width: 600px) 100vw,
+                      (max-width: 760px) 100vw,
+                      100vw
+                    "
+                    width="100%"
+                    height="100%"
+                    class="custom-swiper-phone"
+                    alt="AtomFresh {{ block.settings.title }}"
+                  >
+                  {% if block.settings.link != blank %} </a> {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        <div class="swiper-scrollbar"></div>
+
+        <!-- Add Arrows -->
+        <div class="swiper-button-next swiper-button-white"></div>
+        <div class="swiper-button-prev swiper-button-white"></div>
+      </div>
+    </div>
+    <!-- custom-swiper-m -->
+  </div>
+  <!-- custom-swiper-content end -->
+
+  <!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> -->
+  {% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>  {% endcomment %}
+  <script type="text/javascript" src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+</div>
+<!-- section.id  end -->
+
+<script>
+  const el = document.querySelector("#includesId");
+  const title = el.dataset.title;
+  console.log(el.dataset.title);
+  let autoplayParams;
+  if(title==='AtomFresh Luxe Glow Gift Box') {
+    autoplayParams = false;
+  }else {
+    autoplayParams = {
+      delay: 4000, // 每 3000ms（3秒）自动切换
+      disableOnInteraction: false, // 用户滑动后仍然继续自动播放
+    };
+  }
+  // 初始化 Swiper
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+    slidesPerView: 1, // 每次显示1个商品
+    spaceBetween: 0, // 每个商品之间的间距（可根据需要调整）
+    loop: true, // 循环滑动
+    speed: 2000,
+    autoplay: autoplayParams,
+    scrollbar: {
+      el: '.swiper-scrollbar', // 指定滚动条容器
+      hide: false, // 禁止隐藏滚动条
+      draggable: true, // 启用拖动滚动条
+      dragSize: 'auto', // 自动计算拖动块的大小
+      dragRatio: 0.5, // 设置拖动块的比例，防止超出
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      // 适配不同屏幕尺寸
+      1024: {
+        slidesPerView: 1, // 在较大屏幕上显示3个商品
+      },
+      768: {
+        slidesPerView: 1, // 在中等屏幕上显示2个商品
+      },
+      480: {
+        slidesPerView: 1, // 在小屏幕上显示1个商品
+      },
+    },
+  });
+</script>
+
+{% schema %}
+{
+  "name": "custom-swiper-img",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "AtomFresh"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": " custom-swiper-img"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,284 @@
+<style>
+.custom-home-form{
+  border:1px solid #ccc;
+} 
+.custom-home-form .custom-tt{
+  border-right:1px solid #ccc;
+}  
+#newsletter_text{
+  border-bottom:none;
+}  
+/* .custom-form-btn{
+
+}   */
+.newsletter--section .contact-form #newsletter-wrapper #newsletter_submit{
+   padding:6px 14px !important;
+  background: #000;
+  color: #fff;
+  margin: 0 !important;
+  bottom: 0;
+  left:18px;
+}  
+.newsletter--section .newsletter--section--grid_inner.newsletter_title{
+  float:left;
+  width:60%;
+}  
+.form-tt{
+ width:30% !important;
+}  
+.form-input{
+  width:70% !important;
+  padding:0;
+}
+.newsletter--section .row--table{
+  margin:0 !important;
+}  
+@media only screen and (max-width: 750px) {
+  .custom-home-form{
+    border:none;
+  }
+.newsletter--section.homepage-sections-wrapper--white #newsletter_text{
+  border:1px solid #ccc;
+      text-align: left;
+    padding: 9px;
+  font-size:14px;
+}
+.newsletter--section .newsletter--section--grid_inner.newsletter_title {
+        width:100%;
+} 
+.custom-home-form .custom-tt{
+  border-right:none;
+}   
+#newsletter_text{
+  text-align: center;
+  margin:0 0 5px 0;
+}  
+.newsletter--section .contact-form #newsletter-wrapper #newsletter_submit{
+  left:0;
+  margin:10px 0;
+  padding:2px 8px;
+  font-size:14px;
+}
+
+.form-tt{
+ width:100% !important;
+ padding:0 !important;
+  border-top: 1px solid #ccc;
+}  
+.form-input{
+  width:100% !important;
+  margin:5px 0 20px 0;
+}
+.newsletter--section #newsletter_text {
+  height:auto;
+ padding: 9px 0;
+  border: 1px solid #ccc;
+} 
+.shopify-section .homepage-sections-wrapper{
+  padding:0 !important;
+}  
+}
+  
+</style>
+<div class="wrapper show-on-scroll">
+    <div class="grid row--table custom-home-form">
+        <div class="form-tt grid__item large--one-half medium--one-half small--one-whole newsletter--section--grid vertical--align">
+
+            <div class="newsletter--section--grid_inner newsletter_title custom-tt">
+                <h3 class="homepage-sections--title">{{ section.settings.newsletter_heading }} </h3>
+
+                {% if section.settings.newsletter_description != empty %}
+                    <div class="rte text-link-animated">{{ section.settings.newsletter_description }}</div>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="form-input grid__item large--one-half medium--one-half small--one-whole newsletter--section--grid vertical--align">
+            <div class="newsletter--section--grid_inner newsletter_form_section">
+                {% form 'customer', id: form_id %}
+                    {{ form.errors | default_errors }}
+
+                    {% if form.posted_successfully? %}
+                        <!-- <p class="note form-success success_section">{{ 'general.newsletter_form_section.thanks' | t }}</p> -->
+ <!-- 弹窗遮罩 -->
+ <div class="custom"
+    <div class="overlay" id="popupOverlay"  {% if form.posted_successfully? %} style="display:block;" {% endif %} >
+        <div class="popup">
+               <span class="close-btn" onclick="closePopup()">×</span>
+            <h3>New Arrivals 25% Off!</h3>
+          <div class="txt">         
+            <p>Use Code: <span class="coupon-code" id="couponCode">BF25</span></p>
+            <button class="copy-btn" onclick="copyCode()">Copy</button>
+          </div>
+
+            <p class="message" id="copyMessage">The coupon code has been copied to your clipboard.</p>
+ <button class="ok-btn" id="okbtn" onclick="closePopup()">OK</button>
+  
+          
+        </div>
+    </div>
+ </div>
+                      
+                      
+                    {% else %}
+                        <input type="hidden" name="contact[tags]" value="newsletter">
+<!-- {{ 'general.newsletter_form_section.newsletter_text' | t }} -->
+                        <div id="newsletter-wrapper">
+                            <input id="newsletter_text" type="email" value="{% if customer %}{{ customer.email }}{% endif %}" placeholder="Email" name="contact[email]" class="input-group-field email" aria-label="{{ 'general.newsletter_form_section.newsletter_email' | t }}" autocorrect="off" autocapitalize="off">
+                            <!-- <button id="newsletter_submit" type="submit" aria-label="{{ 'general.accessibility.contact_form.submit' | t }}" class="standalone-icon--wrapper">{% render 'theme-icon' with icon: 'chevron_right', iconSize: 20 %}</button> -->
+                      <button id="newsletter_submit" type="submit" aria-label="{{ 'general.accessibility.contact_form.submit' | t }}" class="standalone-icon--wrapper custom-form-btn">Subscribe</button>
+                        </div>
+                    {% endif %}
+                {% endform %}
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+/* 背景遮罩 */
+.custom  .overlay {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5);
+z-index: 999;
+}
+
+/* 弹窗样式 */
+.custom  .popup {
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+background: white;
+padding: 20px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+z-index: 1000;
+border-radius: 10px;
+text-align: center;
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+align-content: center;
+justify-content: center;  
+min-height:30vh;
+}
+.custom .popup .txt{
+display: flex;
+align-items: center;
+align-content: center;
+justify-content: center;
+}   
+.custom  .popup .txt p{
+margin:0;
+padding:0;
+}
+.custom  .popup .txt p span{
+margin:0;
+padding:0 15px 0 0;
+} 
+
+/* 大标题样式 */
+.custom  .popup h3 {
+font-size: 24px;
+margin-bottom: 20px;
+width: 100%;
+}
+
+/* 优惠码样式 */
+.custom  .coupon-code {
+font-size: 32px;
+color: red;
+font-weight: bold;
+}
+
+/* 复制按钮样式 */
+.custom  .copy-btn {
+padding: 10px 20px;
+background-color: #000;
+color: #fff;
+border: none;
+cursor: pointer;
+font-size: 16px;
+border-radius: 5px;
+}
+
+
+
+/* 提示消息样式 */
+.custom  p.message{
+display: none;
+margin:20px auto;
+color: green;
+font-size: 16px;
+width:100%;
+text-align: center;
+  
+}
+
+.close-btn {
+position: absolute;
+top: 0;
+right: 15px;
+font-size:32px;
+color: #000;
+cursor: pointer;
+} 
+/* OK 按钮样式 */
+.ok-btn {
+display: none;  
+padding: 10px 30px;
+background-color: #000;
+color: white;
+border: none;
+cursor: pointer;
+font-size: 16px;
+margin:10px auto;
+text-align: center;  
+border-radius: 5px;
+}
+  
+@media only screen and (max-width: 750px) {
+  .custom  .popup{
+    min-heiht:50vh;
+    width:90%;
+  }
+}  
+</style>
+
+    <script>
+     // 显示弹窗
+    // document.addEventListener('DOMContentLoaded', function() {
+    //     {% if form.posted_successfully? %}
+    //         document.getElementById("popupOverlay").style.display = "block";
+    //     {% endif %}
+    // });
+
+        // 复制优惠码
+        function copyCode() {
+            var couponCode = document.getElementById("couponCode").textContent;
+            navigator.clipboard.writeText(couponCode).then(function() {
+                // 显示成功消息
+                var message = document.getElementById("copyMessage");
+                var okbtn = document.getElementById("okbtn");
+                message.style.display = "block";
+                okbtn.style.display = "block";
+                // 消失的提示信息
+                // setTimeout(function() {
+                //     message.style.display = "none";
+                // }, 2000);
+            }).catch(function(error) {
+                console.error("error", error);
+            });
+        }
+
+       function closePopup() {
+            document.getElementById("popupOverlay").style.display = "none";
+        }
+      
+    </script>

@@ -1,0 +1,96 @@
+<style>
+    .spring-event-text {
+        padding: 80px 0;
+    }
+
+    .spring-event-text h2 {
+        font-size: 30px;
+        text-align: center;
+        font-style: oblique;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .spring-event-text p {
+        font-size: 22px;
+        text-align: center;
+        font-style: oblique;
+        margin: 0 0 5px 0;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .spring-event-text .content {
+        margin: 20px 0;
+    }
+
+    /* 响应式设计 */
+    @media (max-width: 768px) {
+        .spring-event-text {
+            padding: 40px 0 10px;
+        }
+
+        .spring-event-text h2 {
+            font-size: 20px;
+        }
+        .spring-event-text p {
+            font-size: 16px;
+            margin: 0 0 2px 0;
+        }
+
+        .spring-event-text .content {
+            margin-top: 10px;
+        }
+    }
+
+    @media (min-width: 769px) {
+        
+    }
+</style>
+<div class="spring-event-text">
+    <h2>{{ section.settings.title }}</h2>
+    <div class="content">
+        <p>{{ section.settings.subTitle1 }}</p>
+        <p>{{ section.settings.subTitle2 }}</p>
+    </div>
+    <p>{{ section.settings.subTitle3 }}</p>
+</div>
+
+{% schema %}
+{
+  "name": "spring-event-text",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "标题",
+      "default": "Which Spring Are You Choosing?"
+    },
+    {
+      "type": "text",
+      "id": "subTitle1",
+      "label": "文本1",
+      "default": "Not Performance."
+    },
+    {
+      "type": "text",
+      "id": "subTitle2",
+      "label": "文本2",
+      "default": "Not Parameters."
+    },
+    {
+      "type": "text",
+      "id": "subTitle3",
+      "label": "文本3",
+      "default": "Just The Feeling You're Ready To Return To."
+    },
+  ],
+  "presets": [
+    {
+      "name": "spring-event-text"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

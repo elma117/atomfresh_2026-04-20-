@@ -1,0 +1,311 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_category_FVg8iJ": {
+      "type": "custom-category",
+      "settings": {
+        "title": "Shop"
+      }
+    },
+    "image_slideshow_tdEWWn": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_MtM7Y6": {
+          "type": "image",
+          "settings": {
+            "title": "New Arrivals",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/Set_PC.jpg",
+            "desktop-caption-heading-size": 50,
+            "desktop-caption-body-text-size": 28,
+            "text_position": "center",
+            "mobile_image": "shopify://shop_images/atom_-26_1_1e11b940-13c7-4b1f-8974-801882789cd9.jpg",
+            "mobile-caption-heading-size": 20,
+            "mobile-caption-body-text-size": 12,
+            "mobile_text_position": "center",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 15,
+            "caption-text": "#ffffff",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_MtM7Y6"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "text_rich_text_KED4D9": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_VMFBXK": {
+          "type": "heading",
+          "settings": {
+            "heading": "The New Signature Scent Deodorant"
+          }
+        },
+        "richtext_Hj3kcd": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>Discover the artistry of scent with our new deodorant collection. Whether it's the refined elegance of Iris Cedar Marine or the luxurious warmth of Rose Freesia Oud, our formulas provide 72-hour odor protection, a non-greasy finish, and a touch of sophistication that lingers.</p>",
+            "text_size": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_VMFBXK",
+        "richtext_Hj3kcd"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "image_slideshow_QUEUDE": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_BTDxra": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/all",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/atom_-03_37accf1c-b455-4df7-a0ae-d82bdea46954.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_BTDxra"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "collection-header": {
+      "type": "template--collection--header",
+      "blocks": {
+        "collection-image": {
+          "type": "collection_image",
+          "disabled": true,
+          "settings": {
+            "collection-image-size": "20vh"
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "collection-image",
+        "title"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_class_product_WBzGEd": {
+      "type": "custom-class-product",
+      "name": "custom-class-product",
+      "settings": {
+        "title": "New Arrivals",
+        "richtext": "",
+        "image-pc": "shopify://shop_images/banner20240424-12.jpg",
+        "image-phone": "shopify://shop_images/banner20240424-23.jpg",
+        "link": "",
+        "collection": "bestsellers"
+      }
+    },
+    "product-grid": {
+      "type": "template--collection",
+      "disabled": true,
+      "settings": {
+        "products-per-page": 4,
+        "desktop-products-per-row": 4,
+        "mobile-products-per-row": "2",
+        "pagination_options": "pagination_infinite_scrolling",
+        "desktop_position": "topbar",
+        "enable_collection_title": false,
+        "enable_collection_description": false,
+        "enable_filtering": false,
+        "show_swatch_filter_labels": false,
+        "enable_sorting": false
+      }
+    },
+    "159499053747727383": {
+      "type": "apps",
+      "blocks": {
+        "fc0bbaac-07b9-4af8-a564-33dba6892308": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fc0bbaac-07b9-4af8-a564-33dba6892308"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_page_product_item_MMqQXG": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "The New Signature Scent Deodorant",
+        "richtext": "<p>Discover the artistry of scent with our new deodorant collection. Whether it's the refined elegance of Iris Cedar Marine or the luxurious warmth of Rose Freesia Oud, our formulas provide 72-hour odor protection, a non-greasy finish, and a touch of sophistication that lingers.</p>",
+        "link": "",
+        "collection": "new-arrivals"
+      }
+    },
+    "text_testimonials_GBr4Fw": {
+      "type": "text--testimonials",
+      "blocks": {
+        "text_rT7jXB": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20241031-141132.jpg",
+            "testimonial_text": "<p>\"I have tried MANY natural deodorants. Cheap & expensive. I don’t even care that this is $20, it actually works. Other ones I’ve tried it’s like I’m not even wearing & I still smell. It goes on mostly clear & will last me all day.\"</p>",
+            "customer_name": "Tara",
+            "link": "shopify://products/natural-deodorant-balm",
+            "stars": 5
+          }
+        },
+        "text_T3JihA": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20241031-152107.jpg",
+            "testimonial_text": "<p>\"Wow, this is some great deodorant! Take a little dab and rub it on your armpits and I swear you’re good to go for days! 2-3 lol you know if you’re staying home not working and doing errands and such it really does last that long! Amazing stuff. When I wear it to work I don’t sweat or smell and am able to wear my work uniform again for a second time cuz the pits area don’t stink and I’m a flight attendant. I highly recommend this deodorant!\"</p>",
+            "customer_name": "Gabriela",
+            "link": "shopify://products/cream-deodorant",
+            "stars": 5
+          }
+        },
+        "text_WrfTcf": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20241030-153651.jpg",
+            "testimonial_text": "<p>\"Deodorant Balm smells great, with a clean, fresh scent that isn’t overpowering. The best part? It lasts all day, even during workouts, and is made with natural ingredients, so no harsh chemicals. It’s gentle on the skin and actually works, which can be hard to find in natural deodorants.\"</p>",
+            "customer_name": "Rocio",
+            "link": "shopify://products/deodorant-balm-duo-set",
+            "stars": 5
+          }
+        },
+        "text_YzVfir": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20241031-143329.jpg",
+            "testimonial_text": "<p>\"If you haven't tried atomfresh products yet, this is your sign to give them a go. I have bad skin issues and sensitivity due to chronic illnesses. No matter what I've used or tried, all soaps and washes have made it worse so bad to the point I stopped using body washes all together and used baby soaps. Decided even though it's a little more pricey than other products, it's worth it completely. Not only does it smell amazing but it also cleans without leaving residue and it has helped save my skin. 10/10 recommend.\"</p>",
+            "customer_name": "Kristin",
+            "link": "shopify://products/the-body-wash-duo",
+            "stars": 5
+          }
+        }
+      },
+      "block_order": [
+        "text_rT7jXB",
+        "text_T3JihA",
+        "text_WrfTcf",
+        "text_YzVfir"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "circle_images": true,
+        "title": "Tried & Loved"
+      }
+    },
+    "image_slideshow_wpUexL": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_fnaaLF": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/caring_service2.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/caring_service1.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_fnaaLF"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "custom_category_FVg8iJ",
+    "image_slideshow_tdEWWn",
+    "text_rich_text_KED4D9",
+    "image_slideshow_QUEUDE",
+    "collection-header",
+    "custom_class_product_WBzGEd",
+    "product-grid",
+    "159499053747727383",
+    "custom_page_product_item_MMqQXG",
+    "text_testimonials_GBr4Fw",
+    "image_slideshow_wpUexL"
+  ]
+}

@@ -1,0 +1,767 @@
+<style>
+    .custom-detail-module_5 {
+        width: 90%;
+        margin: 80px auto 60px;
+        border-radius: 16px;
+        background: #f9f9f9;
+        padding: 60px;
+        {% comment %} padding: 60px 140px 60px 60px; {% endcomment %}
+    }
+    
+    .container-phone {
+        display: none;
+    }
+
+    .custom-detail-module_5 .ritual-header {
+        color: #505050;
+        margin-bottom: 30px;
+    }
+
+    .custom-detail-module_5 .ritual-header h2 {
+        font-size: 50px;
+        font-weight: 600;
+        margin: 0 0 30px 0;
+        color: #505050;
+        font-style: oblique;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_5 .txt-pc {
+        width: 600px;
+        display: block;
+    }
+
+    .custom-detail-module_5 .txt-phone {
+        display: none;
+    }
+
+    .custom-detail-module_5 .ritual-container {
+        display: grid;
+        grid-template-columns: 1.04fr 1fr;
+        /* 左右各占 50% */
+        gap: calc(1.3%);
+        /* 左右间距 */
+        align-items: stretch;
+        /* 强制拉伸，确保等高 */
+        position: relative;
+    }
+
+    .custom-detail-module_5 .ritual-left,
+    .custom-detail-module_5 .ritual-right {
+        flex: 1;
+        /* 虽然用了Grid，保留这个防止兼容性问题 */
+        border-radius: 30px;
+        overflow: hidden;
+        position: relative;
+        /* 为Swiper定位基础 */
+    }
+
+    /* 3. 左侧图片：完全自适应且保持比例不被拉伸 */
+    .custom-detail-module_5 .ritual-left img {
+        width: 100%;
+        {% comment %} height: 100%; {% endcomment %}
+        /* 填满容器高度 */
+        {% comment %} object-fit: cover; {% endcomment %}
+        /* 保持比例裁剪，防止图片变形 */
+        display: block;
+    }
+
+    /* 4. 右侧 Swiper 容器：强制横向排列 */
+    .custom-detail-module_5 .ritual-right {
+        height: 100%;
+        padding-right: 0;
+        /* 继承父容器高度 */
+    }
+
+    /* 5. Swiper 内部 Slide：强制横向填满 */
+    .custom-detail-module_5 .swiper-slide {
+        {% comment %} width: 100% !important; {% endcomment %}
+        /* 强制 Slide 宽度填满 */
+        {% comment %} height: 100%; {% endcomment %}
+        /* 强制 Slide 高度填满 */
+        display: flex;
+        /* 开启 Flex 用于内部对齐 */
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* 6. Swiper 内部图片：保持原比例自适应 */
+    .custom-detail-module_5 .swiper-slide img {
+        width: 100%;
+        max-width: 100%;
+        /* 防止图片超出 Slide 宽度 */
+        height: 100%;
+        /* 保持比例 */
+        max-height: 100%;
+        /* 限制最大高度，给下方文字留出空间 */
+        object-fit: contain;
+        /* 关键：保持比例缩放，确保图片完整显示（不裁剪、不拉伸） */
+        display: block;
+        border-radius: 30px;
+    }
+
+    /* .ritual-left img, .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    } */
+
+    .custom-detail-module_5 .swiper-container-{{ section.id }} {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .custom-detail-module_5 .swiper-wrapper {
+        display: flex;
+    }
+
+    .custom-detail-module_5 .swiper-button-prev {
+        right: auto !important;
+        left: 10px !important;
+    }
+
+    .custom-detail-module_5 .swiper-button-next {
+        right: 10px !important;
+        left: auto !important;
+    }
+    
+    .custom-detail-module_5 .swiper-button-prev,
+    .custom-detail-module_5 .swiper-button-next {
+        width: 50px;
+        height: 50px;
+        color: #FFFFFF;
+        /* font-size: 30px; */
+        border-radius: 50%;
+        background-color: rgba(0, 0, 0, 0.1);
+        right: 0;
+    }
+
+    .custom-detail-module_5 .swiper-button-next:after, .custom-detail-module_5 .swiper-button-prev:after {
+        color: #FFFFFF;
+        font-size: 20px !important;
+    }
+
+    @media screen and (max-width: 2000px) {
+        .custom-detail-module_5 .ritual-header h2 {
+            font-size: 50px;
+        }
+
+        .custom-detail-module_5 .swiper-button-next {
+            width: 50px;
+            height: 50px;
+        }
+
+        .custom-detail-module_5 .swiper-button-next:after, .swiper-rtl .swiper-button-prev:after {
+            font-size: 24px !important;
+        }
+    }
+
+    @media screen and (max-width: 1750px) {
+        .custom-detail-module_5 .ritual-header h2 {
+            font-size: 40px;
+        }
+
+        .custom-detail-module_5 {
+            padding: 40px 60px;
+        }
+
+        .custom-detail-module_5 .ritual-header h2 {
+            font-size: 32px;
+        }
+
+        .custom-detail-module_5 .ritual-header p {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_5 .ritual-right {
+            {% comment %} padding-right: 60px; {% endcomment %}
+        }
+        
+        .custom-detail-module_5 .swiper-button-prev, .custom-detail-module_5 .swiper-button-next {
+            width: 40px;
+            height: 40px;
+        }
+
+        .custom-detail-module_5 .swiper-button-next:after, .swiper-rtl .swiper-button-prev:after {
+            font-size: 20px !important;
+        }
+
+        .custom-detail-module_5 .ritual-container {
+            {% comment %} grid-template-columns: 1fr 1.13fr; {% endcomment %}
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+        .container-pc {
+            display: none !important;
+        }
+
+        .container-phone {
+            display: block !important;
+        }
+
+        .custom-detail-module_5 {
+            width: 92%;
+            margin: 20px auto;
+            padding: 20px 16px 40px;
+            border-radius: 8px;
+        }
+
+        .custom-detail-module_5 .txt-pc {
+            display: none;
+        }
+
+        .custom-detail-module_5 .txt-phone {
+            display: block;
+        }
+
+        .custom-detail-module_5 .ritual-header {
+            margin-bottom: 18px;
+        }
+
+        .custom-detail-module_5 .ritual-header h2 {
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+        
+        .custom-detail-module_5 .ritual-header p {
+            font-size: 11px;
+        }
+
+        .custom-detail-module_5 .swiper-button-next {
+            display: none;
+        }
+
+        .custom-detail-module_5 .ritual-right {
+            padding-right: 0;
+        }
+
+        .custom-detail-module_5 .ritual-left, .custom-detail-module_5 .ritual-right {
+            border-radius: 15px;
+        }
+
+        .custom-detail-module_5 .swiper-slide img {
+            border-radius: 15px;
+        }
+
+        .custom-detail-module_5-swiper-scrollbar-{{ section.id }} {
+            display: block;
+            width: 100px;
+            margin: 0 auto;
+            position: relative;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            height: 1px;
+            z-index: 10;
+            border-radius: 2px;
+
+            background-color: #c5c5c3;
+            border-radius: 2px;
+            width: 50% !important;
+            opacity: 1;
+            cursor: grab;
+        }
+
+        .custom-detail-module_5-swiper-scrollbar-{{ section.id }} .swiper-scrollbar-drag {
+            background: #000000;
+        }
+    }
+</style>
+<div class="custom-detail-module_5">
+    <div class="ritual-header">
+        <h2>{{ section.settings.title }}</h2>
+        <p class="txt-pc">{{ section.settings.txt }}</p>
+        <p class="txt-phone">{{ section.settings.txt_phone }}</p>
+    </div>
+
+    <div class="ritual-right container-phone">
+        <div class="swiper-container-{{ section.id }}">
+            <div class="swiper-wrapper">
+                {% for block in section.blocks %}
+                    {% if block.settings.swiper_image_desktop != blank %}
+                        <div class="swiper-slide">
+                            {%- liquid
+                                assign phone_width = 1042
+                                
+                                if block.settings.swiper_image_desktop
+                                    assign phone_height = phone_width | divided_by: block.settings.swiper_image_desktop.aspect_ratio | round
+                                else
+                                    assign phone_height = 773
+                                endif
+                            -%}
+
+                            <picture>
+                                <source media="(max-width: 760px)" 
+                                    srcset="{{ block.settings.swiper_image_desktop | image_url: width: 828 }} 828w,
+                                            {{ block.settings.swiper_image_desktop | image_url: width: 640 }} 640w"
+                                    width="{{ phone_width }}"
+                                    height="{{ phone_height }}">                            
+                                <img src="{{ block.settings.swiper_image_desktop | image_url: width: 1920 }}" 
+                                    alt="{{ block.settings.swiper_main_title | default: 'AtomFresh ' | escape }}" 
+                                    width="{{ phone_width }}"
+                                    height="{{ phone_height }}"
+                                    loading="lazy"
+                                    class="custom-banner-swpier-img">
+                            </picture>
+                        </div>
+                    {% endif %}
+                    {% comment %} <div class="swiper-slide">
+                    {% if block.settings.swiper_image_desktop != blank %}
+                        {%- liquid
+                            assign pc_width = 1608
+                            assign phone_width = 1042
+                            
+                            if block.settings.swiper_image_pc
+                                assign pc_height = pc_width | divided_by: block.settings.swiper_image_pc.aspect_ratio | round
+                            else
+                                assign pc_height = 964
+                            endif
+                            
+                            if block.settings.swiper_image_desktop
+                                assign phone_height = phone_width | divided_by: block.settings.swiper_image_desktop.aspect_ratio | round
+                            else
+                                assign phone_height = 773
+                            endif
+                        -%}
+
+                        <picture>
+                        <source media="(max-width: 760px)" 
+                                srcset="{{ block.settings.swiper_image_desktop | image_url: width: 828 }} 828w,
+                                        {{ block.settings.swiper_image_desktop | image_url: width: 640 }} 640w"
+                                width="{{ phone_width }}"
+                                height="{{ phone_height }}">
+                        
+                        <source media="(min-width: 761px)" 
+                                srcset="{{ block.settings.swiper_image_pc | image_url: width: 1920 }} 1920w,
+                                        {{ block.settings.swiper_image_pc | image_url: width: 1440 }} 1440w,
+                                        {{ block.settings.swiper_image_pc | image_url: width: 1200 }} 1200w"
+                                width="{{ pc_width }}"
+                                height="{{ pc_height }}">
+                        
+                        <img src="{{ block.settings.swiper_image_pc | image_url: width: 1920 }}" 
+                            alt="{{ block.settings.swiper_main_title | default: 'AtomFresh ' | escape }}" 
+                            width="{{ pc_width }}"
+                            height="{{ pc_height }}"
+                            loading="lazy"
+                            class="custom-banner-swpier-img">
+                        </picture>
+                    {% endif %}
+                    </div> {% endcomment %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div class="custom-detail-module_5-swiper-scrollbar-{{ section.id }} container-phone"></div>
+
+    <div class="ritual-container container-pc">
+        <div class="ritual-left">
+            {% if section.settings.image_desktop != blank %}
+                {%- liquid
+                assign pc_width = 1608
+                assign phone_width = 1042
+                
+                if section.settings.image_pc
+                    assign pc_height = pc_width | divided_by: section.settings.image_pc.aspect_ratio | round
+                else
+                    assign pc_height = 964
+                endif
+                
+                if section.settings.image-phone
+                    assign phone_height = phone_width | divided_by: section.settings.image-phone.aspect_ratio | round
+                else
+                    assign phone_height = 773
+                endif
+            -%}
+
+            <picture>
+                <source media="(max-width: 760px)" 
+                        srcset="{{ section.settings.image_desktop | image_url: width: 828 }} 828w,
+                                {{ section.settings.image_desktop | image_url: width: 640 }} 640w"
+                        width="{{ phone_width }}"
+                        height="{{ phone_height }}">
+                
+                <source media="(min-width: 761px)" 
+                        srcset="{{ section.settings.image_pc | image_url: width: 1920 }} 1920w,
+                                {{ section.settings.image_pc | image_url: width: 1440 }} 1440w,
+                                {{ section.settings.image_pc | image_url: width: 1200 }} 1200w"
+                        width="{{ pc_width }}"
+                        height="{{ pc_height }}">
+                
+                <img src="{{ section.settings.image_pc | image_url: width: 1920 }}" 
+                    alt="{{ section.settings.main_title | default: 'AtomFresh Natural Deodorant Banner' | escape }}" 
+                    width="{{ pc_width }}"
+                    height="{{ pc_height }}"
+                    loading="lazy"
+                    class="custom-banner-swpier-img">
+            </picture>
+            {% endif %}
+        </div>
+
+        <div class="ritual-right">
+            <div class="swiper-container-{{ section.id }}">
+                <div class="swiper-wrapper">
+                    {% for block in section.blocks %}
+                        {% if block.settings.swiper_image_pc != blank %}
+                        <div class="swiper-slide">
+                            {%- liquid
+                                assign pc_width = 1608
+                                assign phone_width = 1042
+                                
+                                if block.settings.swiper_image_pc
+                                    assign pc_height = pc_width | divided_by: block.settings.swiper_image_pc.aspect_ratio | round
+                                else
+                                    assign pc_height = 964
+                                endif
+                                
+                                if block.settings.swiper_image_desktop
+                                    assign phone_height = phone_width | divided_by: block.settings.swiper_image_desktop.aspect_ratio | round
+                                else
+                                    assign phone_height = 773
+                                endif
+                            -%}
+
+                            <picture>
+                            <source media="(max-width: 760px)" 
+                                    srcset="{{ block.settings.swiper_image_desktop | image_url: width: 828 }} 828w,
+                                            {{ block.settings.swiper_image_desktop | image_url: width: 640 }} 640w"
+                                    width="{{ phone_width }}"
+                                    height="{{ phone_height }}">
+                            
+                            <source media="(min-width: 761px)" 
+                                    srcset="{{ block.settings.swiper_image_pc | image_url: width: 1920 }} 1920w,
+                                            {{ block.settings.swiper_image_pc | image_url: width: 1440 }} 1440w,
+                                            {{ block.settings.swiper_image_pc | image_url: width: 1200 }} 1200w"
+                                    width="{{ pc_width }}"
+                                    height="{{ pc_height }}">
+                            
+                            <img src="{{ block.settings.swiper_image_pc | image_url: width: 1920 }}" 
+                                alt="{{ block.settings.swiper_main_title | default: 'AtomFresh ' | escape }}" 
+                                width="{{ pc_width }}"
+                                height="{{ pc_height }}"
+                                loading="lazy"
+                                class="custom-banner-swpier-img">
+                            </picture>
+                        </div>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</div>
+
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+<script>
+    {% comment %} window.addEventListener('load', () => {
+        const swiper = new Swiper('.custom-detail-module_5 .swiper-container-{{ section.id }}', {
+            slidesPerView: 2,    /* 同时显示两张，模拟图中效果 */
+            spaceBetween: 15,
+            loop: false,
+            navigation: {
+                prevEl: '.custom-detail-module_5 .swiper-button-prev',
+                nextEl: '.custom-detail-module_5 .swiper-button-next',
+            },
+            scrollbar: {
+                el: '.custom-detail-module_5-swiper-scrollbar-{{ section.id }}',
+                draggable: true,
+            },
+            breakpoints: {
+                1201: { slidesPerView: 1 },
+                0: { slidesPerView: 1.2 } /* 移动端显示 1.2 张，增加滑动感 */
+            }
+        });
+    }); {% endcomment %}
+
+    const screenWidth = window.screen.width;
+    const skuElement = Array.from(document.querySelectorAll('.swatch-element'));
+    window.addEventListener('load', () => {
+        // 1. 初始化 Swiper 并存储到变量中
+        const swiper = new Swiper('.custom-detail-module_5 .swiper-container-{{ section.id }}', {
+            slidesPerView: 2,
+            spaceBetween: 15,
+            loop: false,
+            navigation: {
+                prevEl: '.custom-detail-module_5 .swiper-button-prev',
+                nextEl: '.custom-detail-module_5 .swiper-button-next',
+            },
+            scrollbar: {
+                el: '.custom-detail-module_5-swiper-scrollbar-{{ section.id }}',
+                draggable: true,
+            },
+            breakpoints: {
+                1201: { slidesPerView: 1 },
+                0: { slidesPerView: 1.2 } /* 移动端显示 1.2 张，增加滑动感 */
+            }
+        });
+
+        // 2. 定义标签与轮播图索引的映射表 (请根据你的实际情况修改)
+        let labelToIndexMap = {};
+        {% comment %} console.log('skuElement',skuElement); {% endcomment %}
+        skuElement.forEach((item,index) => {
+            const label = item.querySelector('label');
+            const labelText = label ? label.textContent.trim() : null;
+            {% comment %} console.log('labelText',labelText); {% endcomment %}
+            labelToIndexMap[labelText] = index;
+        })
+        {% comment %} console.log('labelToIndexMap',labelToIndexMap); {% endcomment %}
+
+        // 3. 修改你的监听函数
+        const updateAndJump = () => {
+            const activeElement = document.querySelector('.swatch-element.active');
+            if (activeElement) {
+                const label = activeElement.querySelector('label');
+                const labelText = label ? label.textContent.trim() : null;
+                
+                {% comment %} console.log("当前选中标签:", labelText); {% endcomment %}
+
+                // 4. 执行跳转逻辑
+                if (labelText && labelToIndexMap[labelText] !== undefined) {
+                    const targetIndex = labelToIndexMap[labelText];
+                    {% comment %} console.log("当前选中标签:", targetIndex,'swiper',swiper); {% endcomment %}
+                    if(screenWidth>1200) {
+                        swiper[1].slideTo(targetIndex, 500); // 500ms 平滑跳转
+                    }else {
+                        swiper[0].slideTo(targetIndex+1, 500); // 500ms 平滑跳转
+                    }
+                }
+            }
+        };
+
+        // 5. 监听点击事件
+        // 假设你的选项父容器是 .swatch-container，使用事件委托更高效
+        const swatchContainer = document.querySelector('.main-product-form'); // 请替换为你实际的父类名
+        if (swatchContainer) {
+            swatchContainer.addEventListener('click', () => {
+                // 给一小段延迟，确保 active 类名已经切换完成
+                setTimeout(updateAndJump, 10);
+            });
+        }
+
+        // 【核心】页面刷新后立即执行一次
+        // 使用 requestAnimationFrame 确保 Swiper 已经计算好尺寸
+        requestAnimationFrame(() => {
+            updateAndJump();
+        });
+    });
+</script>
+
+{% comment %} <script>
+  class ActiveSwatchObserver {
+  constructor() {
+    this.observer = null;
+    this.activeLabel = null;
+    this.list = null; // 存储列表
+    this.init();
+  }
+
+  init() {
+    // 初始获取图片列表
+    this.updateItemList();
+    
+    // 初始获取当前label
+    this.updateActiveLabel();
+
+    // 初始执行图片切换逻辑
+    if (this.activeLabel) {
+      this.handleLabelChange(this.activeLabel);
+    }
+
+    // 设置监听器
+    this.setupObserver();
+  }
+
+  updateItemList() {
+    this.list = Array.from(document.querySelectorAll('.perfume-swiper-wrap'));
+  }
+
+  updateActiveLabel() {
+    const activeElement = document.querySelector('.swatch-element.active');
+    if (activeElement) {
+      const label = activeElement.querySelector('label');
+      this.activeLabel = label ? label.textContent.trim() : null;
+    } else {
+      this.activeLabel = null;
+    }
+  }
+
+  setupObserver() {
+    // 监听整个文档中class的变化
+    this.observer = new MutationObserver((mutations) => {
+      let shouldUpdate = false;
+
+      mutations.forEach((mutation) => {
+        if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+          // 检查是否是swatch元素的class变化
+          if (mutation.target.classList.contains('swatch-element')) {
+            const wasActive = mutation.oldValue && mutation.oldValue.includes('active');
+            const isNowActive = mutation.target.classList.contains('active');
+
+            if (wasActive !== isNowActive) {
+              shouldUpdate = true;
+            }
+          }
+        }
+
+        // 如果是子节点变化（label内容变化）
+        if (mutation.type === 'childList' || mutation.type === 'characterData') {
+          // 检查变化是否发生在active swatch内
+          const activeSwatch = document.querySelector('.swatch-element.active');
+          if (activeSwatch && activeSwatch.contains(mutation.target)) {
+            shouldUpdate = true;
+          }
+        }
+      });
+
+      if (shouldUpdate) {
+        const oldLabel = this.activeLabel;
+        this.updateActiveLabel();
+
+        if (oldLabel !== this.activeLabel) {
+          this.onLabelChange(oldLabel, this.activeLabel);
+        }
+      }
+    });
+
+    // 开始观察
+    this.observer.observe(document.body, {
+      attributes: true,
+      attributeOldValue: true,
+      attributeFilter: ['class'],
+      childList: true,
+      subtree: true,
+      characterData: true,
+    });
+  }
+
+  onLabelChange(oldLabel, newLabel) {
+    // 触发自定义事件
+    this.dispatchChangeEvent({
+      oldLabel,
+      newLabel,
+      timestamp: Date.now(),
+      element: document.querySelector('.swatch-element.active'),
+    });
+
+    // 执行你的业务逻辑
+    this.handleLabelChange(newLabel);
+  }
+
+  handleLabelChange(labelText) {
+    // 确保图片列表是最新的
+    if (!this.list || this.list.length === 0) {
+      this.updateImageList();
+    }
+
+    {% comment %} 隐藏列表 {% endcomment %}
+    this.list.forEach(item => {
+      if(item.dataset.name === labelText) {
+        item.style.display = 'block';
+      }else {
+        item.style.display = 'none';
+      }
+    });
+    
+  }
+
+  dispatchChangeEvent(detail) {
+    const event = new CustomEvent('activeswatch:label:changed', {
+      bubbles: true,
+      detail: detail,
+    });
+    document.dispatchEvent(event);
+  }
+
+  destroy() {
+    if (this.observer) {
+      this.observer.disconnect();
+      {% comment %} console.log('监听器已停止'); {% endcomment %}
+    }
+  }
+}
+
+// 使用示例
+const swatchObserver = new ActiveSwatchObserver();
+
+// 如果需要，你仍然可以监听自定义事件
+{% comment %} document.addEventListener('activeswatch:label:changed', (e) => {
+  console.log('收到active swatch变化事件:', e.detail);
+}); {% endcomment %}
+</script> {% endcomment %}
+
+{% schema %}
+{
+    "name": "custom-detail-module_5",
+    "settings": [
+        {
+            "type": "header",
+            "content": "布局设置"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_pc",
+            "label": "电脑端图片"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_desktop",
+            "label": "手机端图片"
+        },
+        {
+            "type": "text",
+            "id": "title",
+            "label": "标题",
+            "default": "A Self-Care Ritual in Every Scent"
+        },
+        {
+            "type": "textarea",
+            "id": "txt",
+            "label": "pc端txt",
+            "info": "文本",
+            "default": "Discover all five Atom Fresh signature scents in one beautifully curated set.<br>Explore the entire collection and find your favorites — no guessing needed.<br>Beautifully boxed, perfect to enjoy yourself."
+        },
+        {
+            "type": "textarea",
+            "id": "txt_phone",
+            "label": "移动端txt",
+            "info": "文本",
+            "default": "Discover all five Atom Fresh signature scents in one beautifully curated set. Explore the entire collection and find your favorites — no guessing needed. Beautifully boxed, perfect to enjoy yourself."
+        }
+    ],
+    "blocks": [
+        {
+            "type": "image",
+            "name": "swiper_image",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "swiper_image_pc",
+                    "label": "电脑端图片"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "swiper_image_desktop",
+                    "label": "移动端图片"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "custom-detail-module_5",
+        }
+    ],
+    "disabled_on": {
+        "groups": [
+            "header",
+            "footer"
+        ]
+    }
+}
+{% endschema %}

@@ -1,0 +1,192 @@
+{% assign headings = content | split: '<h2' %}
+{% if headings.size > 1 %}
+  <style>
+    ol {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    .scroll-container {
+      max-height: 500px;
+      overflow-x: hidden;
+      overflow-y: auto;
+      margin-bottom: 15px ;
+      border-top: 1px solid var(--text-color-lighten70);
+    }
+    /* 设置滚动条的样式 */
+    .scroll-container::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+      margin: 8px;
+    }
+    /* 滚动槽 */
+    .scroll-container::-webkit-scrollbar-track {
+      border-radius: 6px;
+      background-color: #fff;
+    }
+    /* 滚动条滑块 */
+    .scroll-container::-webkit-scrollbar-thumb {
+      background: #666666;
+      border-radius: 6px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:hover {
+      background: #969696;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:window-inactive {
+      background: #666666;
+      border-radius: 6px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:window-inactive:hover {
+      background: #969696;
+    }
+
+    .nav-close .expand-icon:hover {
+      box-shadow: rgb(187, 187, 187) 0px 0px 8px 3px !important;
+      transform: rotate(180deg) !important;
+    }
+
+    .nav-close .expand {
+      display: none;
+    }
+    .table-of-contents-none {
+      display: none;
+    }
+    html {
+      scroll-padding-top: 100px;
+    }
+    .h2-nav {
+      font-size: 16px !important;
+      margin-bottom: 16px;
+    }
+    .h2-nav:last-child{
+      margin-bottom:0;
+    }
+    .h3-nav {
+      font-size: 14px !important;
+    }
+
+    .table-of-contents ol {
+      list-style-type: none;
+    }
+    #blog-navbar ol li {
+      position: relative;
+      margin-bottom: 6px;
+      padding-right: 12px;
+    }
+    #blog-navbar ol li a {
+      display: inline-block;
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      padding-left: 10px;
+      border-radius: 4px;
+      transition: background 100ms ease 0s !important;
+    }
+    .nav-icon {
+      position: absolute;
+      left: -6px;
+      top: 12px;
+      width: 12px;
+      height: 8px;
+      -webkit-transition: transform 0.2s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+      transition: transform 0.2s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+      -webkit-transform: rotate(90deg);
+      transform: translate(-100%, 0) rotate(90deg);
+    }
+    #blog-navbar.table-of-contents ol a {
+      color: black;
+      text-decoration: none;
+      font-weight: normal;
+    }
+    .table-of-contents a:hover,
+    li.h2Title-scroll-active > a {
+      background: rgba(193, 193, 193, 0.8);
+    }
+    .h2Title{
+      margin-top: 15px ;
+    }
+    ol ol,
+    ul ul {
+      margin: 4px 0 5px 12px !important;
+    }
+
+
+    @media screen and (max-width: 1400px) {
+      .desktop-nav-container{
+      display:none;
+    }
+    }
+  </style>
+
+  <div class="expand desktop-nav-container">
+    <div class="h4">Table of Contents</div>
+    <div class="scroll-container">
+      <ol class="h2Title">
+        {% for heading in headings %}
+          {% unless forloop.first %}
+            {% assign heading_parts = heading | split: '</h2>' %}
+            {% assign headingContentHTML = '<h2 ' | append: heading_parts[0] | append: '</h2>' | strip_html %}
+            {% if headingContentHTML != '' %}
+              {% assign children_parts = heading_parts[1] | split: '</h3>' %}
+              <li class="h2-nav">
+                {% comment %}添加 allow-hash-change 防止theme.js中逻辑冲突 {% endcomment %}
+                <a
+                  allow-hash-change
+                  href="#{{ headingContentHTML | strip }}"
+                  title="{{ headingContentHTML }}"
+                  class="{% unless children_parts.size > 1 %}no-child{% endunless %}"
+                >
+                  {{- headingContentHTML -}}
+                </a>
+                {% if children_parts.size > 1 %}
+                  <ol class="childTitle">
+                    {% for headingsChild in children_parts %}
+                      {% assign H3headings = headingsChild | split: '<h3' %}
+                      {% if H3headings.size > 1 %}
+                        {% for H3Heading in H3headings %}
+                          {% unless forloop.first %}
+                            {% assign H3headingContentHTML = '<h3 '
+                              | append: H3Heading
+                              | append: '</h3>'
+                              | strip_html
+                            %}
+                            <li class="h3-nav">
+                              <a allow-hash-change href="#{{H3headingContentHTML}}" title="{{H3headingContentHTML}}">
+                                {{- H3headingContentHTML -}}
+                              </a>
+                            </li>
+                          {% endunless %}
+                        {% endfor %}
+                      {% endif %}
+                    {% endfor %}
+                  </ol>
+                {% endif %}
+              </li>
+            {% endif %}
+          {% endunless %}
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    function debounce(func, delay = 50) {
+      let timeoutId;
+
+      return function() {
+        const context = this;
+        const args = arguments;
+
+        clearTimeout(timeoutId);
+        timeoutId = setTimeout(() => {
+          func.apply(context, args);
+        }, delay);
+      };
+    }
+    document.addEventListener('DOMContentLoaded',()=>{
+        const articleTitle = Array.from(document.querySelectorAll('[data-blog-title]'))
+        articleTitle.forEach(item => !item.id && (item.id=item.textContent.trim()))
+    })
+  </script>
+{% endif %}

@@ -1,0 +1,352 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "text_testimonials_GBr4Fw": {
+      "settings": {
+        "circle_images": true,
+        "title": "From Our Customers",
+        "colors": "white"
+      },
+      "blocks": {
+        "text_T3JihA": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IMG_5418.jpg",
+            "testimonial_text": "<p>\"I am very impressed with this product for being natural and aluminum-free. The smell is a little different than I imagined, not bad, just different. I like the light scent. It easy glides on doesn't flake off. I like using it, very easy to use and light on my skin.\"<\/p>",
+            "link": "",
+            "customer_name": "Asiye Karakus",
+            "stars": 5
+          },
+          "type": "text"
+        },
+        "text_rT7jXB": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IMG_2095_99076def-0792-460b-98f3-b03b522b6c5f.jpg",
+            "testimonial_text": "<p>\"Smells great and keeps me fresh, even through intense workouts and lots of perspiration. It does not stain my clothing like others do. It slides on easily and feels comfortable on. I reapply it throughout the day. \"<\/p>",
+            "link": "",
+            "customer_name": "Emily Conley",
+            "stars": 5
+          },
+          "type": "text"
+        },
+        "text_YzVfir": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IMG_4726.jpg",
+            "testimonial_text": "<p>\"I absolutely love ATOMFRESH's deodorant! All other deodorants irritate my skin big time to the point where it's not even worth using it, this is the only one I can use. I am a customer for life!\"<\/p>",
+            "link": "",
+            "customer_name": "Vanessa McLaughlin",
+            "stars": 5
+          },
+          "type": "text"
+        },
+        "text_WrfTcf": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20240708-114627.jpg",
+            "testimonial_text": "<p>\"I don't sweat a ton or have bad bo, unless it's extremely hot or I do a strenuous workout, but I wear deodorant just incase. Even after working out, I still feel dry and not stinky with this. I'm not sure if I think it fully smells like roses and amber, but I does have a fresh floral smell. I like it.\"<\/p>",
+            "link": "",
+            "customer_name": "Sokes",
+            "stars": 5
+          },
+          "type": "text"
+        }
+      },
+      "disabled": true,
+      "type": "text--testimonials",
+      "block_order": [
+        "text_rT7jXB",
+        "text_T3JihA",
+        "text_YzVfir",
+        "text_WrfTcf"
+      ]
+    },
+    "custom_product_img_fjzidH": {
+      "settings": {
+        "image-pc": "shopify:\/\/shop_images\/atom_-25_2.jpg",
+        "image-phone": "shopify:\/\/shop_images\/atom_-26_1_1e11b940-13c7-4b1f-8974-801882789cd9.jpg",
+        "link": "",
+        "alt": ""
+      },
+      "disabled": true,
+      "type": "custom-product-img"
+    },
+    "text_text_adverts_aMyMV3": {
+      "settings": {
+        "colors": "dark"
+      },
+      "blocks": {
+        "text_PKqcAt": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA"
+          },
+          "type": "text"
+        },
+        "text_R3YBKJ": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING"
+          },
+          "type": "text"
+        },
+        "text_cHRjkY": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "VEGAN | CRUELTY FREE｜NO PARABEN"
+          },
+          "type": "text"
+        }
+      },
+      "disabled": true,
+      "type": "text--text-adverts",
+      "block_order": [
+        "text_PKqcAt",
+        "text_cHRjkY",
+        "text_R3YBKJ"
+      ]
+    },
+    "custom_class_product_a3Hkcd": {
+      "settings": {
+        "image-pc": "shopify:\/\/shop_images\/banner20240424-12.jpg",
+        "image-phone": "shopify:\/\/shop_images\/banner20240424-23.jpg",
+        "link": "",
+        "richtext": "",
+        "collection": "bestsellers",
+        "title": ""
+      },
+      "name": "custom-class-product",
+      "type": "custom-class-product"
+    },
+    "product-grid": {
+      "settings": {
+        "enable_collection_description": false,
+        "mobile-products-per-row": "2",
+        "enable_filtering": false,
+        "show_swatch_filter_labels": false,
+        "pagination_options": "pagination_infinite_scrolling",
+        "desktop-products-per-row": 4,
+        "products-per-page": 4,
+        "desktop_position": "topbar",
+        "enable_collection_title": false,
+        "enable_sorting": false
+      },
+      "disabled": true,
+      "type": "template--collection"
+    },
+    "text_rich_text_KED4D9": {
+      "settings": {
+        "text_alignment_mobile": "center",
+        "section_width": "narrow",
+        "colors": "white",
+        "text_alignment_desktop": "center"
+      },
+      "blocks": {
+        "richtext_Hj3kcd": {
+          "settings": {
+            "text_size": 12,
+            "text": "<p>From deodorant balms to creams and body washes, the skin-loving formulas combine long-lasting freshness, luxurious fragrances, and natural ingredients for a refined experience that accompanies you through every moment.<\/p>"
+          },
+          "type": "richtext"
+        },
+        "heading_VMFBXK": {
+          "settings": {
+            "heading": "The Signature Scent Collection"
+          },
+          "type": "heading"
+        }
+      },
+      "custom_css": [],
+      "type": "text--rich-text",
+      "block_order": [
+        "heading_VMFBXK",
+        "richtext_Hj3kcd"
+      ]
+    },
+    "custom_page_product_item_kUEPwh": {
+      "settings": {
+        "link": "",
+        "richtext": "<p>From deodorant balms to creams and body washes, the skin-loving formulas combine long-lasting freshness, luxurious fragrances, and natural ingredients for a refined experience that accompanies you through every moment.<\/p>",
+        "collection": "body-care",
+        "title": "The Signature Scent Collection"
+      },
+      "disabled": true,
+      "type": "custom-page-product-item"
+    },
+    "159499053747727383": {
+      "settings": {
+        "include_margins": true
+      },
+      "blocks": {
+        "fc0bbaac-07b9-4af8-a564-33dba6892308": {
+          "settings": {},
+          "disabled": true,
+          "type": "shopify:\/\/apps\/dadao-product-reviews\/blocks\/featured-reviews\/3cc4253a-05eb-4164-8778-b76d83ce00cc"
+        }
+      },
+      "disabled": true,
+      "type": "apps",
+      "block_order": [
+        "fc0bbaac-07b9-4af8-a564-33dba6892308"
+      ]
+    },
+    "text_text_adverts_8xT4af": {
+      "settings": {
+        "colors": "white"
+      },
+      "blocks": {
+        "text_M4Khgm": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA"
+          },
+          "type": "text"
+        },
+        "text_33YNP7": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING"
+          },
+          "type": "text"
+        },
+        "text_Gc3cWz": {
+          "settings": {
+            "heading": "",
+            "link": "",
+            "subheading": "VEGAN    |   CRUELTY FREE｜NO PARABEN"
+          },
+          "type": "text"
+        }
+      },
+      "disabled": true,
+      "type": "text--text-adverts",
+      "block_order": [
+        "text_M4Khgm",
+        "text_Gc3cWz",
+        "text_33YNP7"
+      ]
+    },
+    "image_slideshow_tdEWWn": {
+      "settings": {
+        "slide_transition_delay": 7,
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars"
+      },
+      "blocks": {
+        "image_MtM7Y6": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Set_PC.jpg",
+            "mobile-caption-heading-size": 20,
+            "second_button_link": "",
+            "mobile_text_position": "center",
+            "button-background": "#242424",
+            "caption-text": "#ffffff",
+            "button-text": "#ffffff",
+            "title": "Save with Set",
+            "desktop-caption-body-text-size": 28,
+            "text_position": "center",
+            "image_overlay": "#262428",
+            "mobile_image": "shopify:\/\/shop_images\/atom_-26_1_1e11b940-13c7-4b1f-8974-801882789cd9.jpg",
+            "first_button_label": "",
+            "first_button_link": "",
+            "text": "",
+            "second_button_label": "",
+            "mobile-caption-body-text-size": 12,
+            "image_overlay_opacity": 15,
+            "desktop-caption-heading-size": 50
+          },
+          "type": "image"
+        }
+      },
+      "disabled": true,
+      "type": "image--slideshow",
+      "block_order": [
+        "image_MtM7Y6"
+      ]
+    },
+    "collection-header": {
+      "settings": {},
+      "blocks": {
+        "collection-image": {
+          "settings": {
+            "collection-image-size": "20vh"
+          },
+          "type": "collection_image"
+        },
+        "title": {
+          "settings": {},
+          "disabled": true,
+          "type": "title"
+        }
+      },
+      "type": "template--collection--header",
+      "block_order": [
+        "collection-image",
+        "title"
+      ]
+    },
+    "image_slideshow_DGRaXV": {
+      "settings": {
+        "slide_transition_delay": 7,
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars"
+      },
+      "blocks": {
+        "image_eURqbC": {
+          "settings": {
+            "image": "shopify:\/\/shop_images\/caring_service2.jpg",
+            "mobile-caption-heading-size": 36,
+            "second_button_link": "",
+            "mobile_text_position": "center_left",
+            "button-background": "#242424",
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "title": "",
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "image_overlay": "#262428",
+            "mobile_image": "shopify:\/\/shop_images\/caring_service1.jpg",
+            "first_button_label": "",
+            "first_button_link": "shopify:\/\/collections\/all",
+            "text": "",
+            "second_button_label": "",
+            "mobile-caption-body-text-size": 16,
+            "image_overlay_opacity": 0,
+            "desktop-caption-heading-size": 80
+          },
+          "type": "image"
+        }
+      },
+      "type": "image--slideshow",
+      "block_order": [
+        "image_eURqbC"
+      ]
+    }
+  },
+  "order": [
+    "custom_product_img_fjzidH",
+    "text_rich_text_KED4D9",
+    "custom_class_product_a3Hkcd",
+    "image_slideshow_tdEWWn",
+    "collection-header",
+    "text_text_adverts_aMyMV3",
+    "text_text_adverts_8xT4af",
+    "custom_page_product_item_kUEPwh",
+    "product-grid",
+    "159499053747727383",
+    "text_testimonials_GBr4Fw",
+    "image_slideshow_DGRaXV"
+  ]
+}

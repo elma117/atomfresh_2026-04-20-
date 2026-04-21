@@ -1,0 +1,565 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h1",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Pure & effective freshness for all skin types",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": false,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>If you're just starting out, it's a good idea to apply daily until you notice you've gone 24 hours odor free. From there, you can begin to experiment with how often you need to apply.<br/><br/>Swipe onto clean, dry underarms or other body parts as needed. Apply 2 to 3 swipes every morning for the best all-day experience. Sniffing after applying is highly recommended.<br/><br/>Each time you shower, you will need to reapply. Experiment with how much and how often to apply to suit your lifestyle and circumstances. Each body is unique.<br/><br/><strong>WARNING</strong>: For external use only. Do not apply to broken skin. We recommend performing a patch test on a small area of healthy skin prior to applying the product to a larger area. Discontinue use if irritation develops.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p>Coconut Oil, Tapioca Starch, Kaolin, Calcium Carbonate, Zinc Oxide, Copper Sulfate, Ozokerite, Cetearyl Alcohol, Hydroxystearic Acid, Tocopheryl Acetate, Silica, Stearic Acid, Caprylic/Capric Triglyceride, Tribehenin</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_ArFmMk": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save with Sets",
+            "cross_sell_product_1": "atomfreshlab-deodorant-10-in-1-set",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon2_TPKtz8": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_VWRKRg": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "link": ""
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "price",
+        "options",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "collapsible_tab_cUgrQB",
+        "cross_sells_ArFmMk",
+        "text_with_icon_4GYaMW",
+        "text_with_icon2_TPKtz8",
+        "text_with_icon2_VWRKRg",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0
+      }
+    },
+    "image_slideshow_UMrzHy": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_ahpwLz": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/xir-02.png",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/xir-03.png",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_ahpwLz"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_h9wwBy": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_hLAttH": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/PC-why_atomfresh.png",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/Mobile-why_atomfresh.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_hLAttH"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_FiaejW": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_iP3XC7": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/20240726-115237.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/20240726-115233.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_iP3XC7"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "text_rich_text_Ky8PDK": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_mmDE74": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Heading"
+          }
+        },
+        "richtext_tGhiKp": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text block to show store announcements, advertise products and collections, or simply welcome visitors to your store.</p>",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_mmDE74",
+        "richtext_tGhiKp"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "image_slideshow_EjGnVV": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_hMN8Nd": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/1-PC.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/1_MB.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_hMN8Nd"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Why Atom Fresh is perfect for active women?",
+            "text": "<p>A: Best choice for women's outdoor sports with protection against odor, heat, sweat and chafing. It is so skin friendly that can be used on women's private parts.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the deodorant stain clothes? How should it be cleaned?",
+            "text": "<p>A: If you use an excessive amount, it may stain the clothes under the armpits. Rub gently with water and soap, and it will be washed off very easily. To achieve an even and uniform application of the product, you may also massage gently with your fingertips to create a smoother coating after applying the deodorant.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is Atom Fresh deodorant clinically-proven and dermatologically-tested?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle. <a href=\"https://cdn.shopify.com/s/files/1/0752/5036/8823/files/Skin_Test_Report.pdf\" title=\"Determination of Cutaneous Tolerance and Sensitization on Healthy Participants by Human Repeat Insult Patch Test (HRIPT)\"><strong>View the verification report.</strong></a></p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your products suitable for sensitive skin?",
+            "text": "<p>A: Our aluminum-free, baking-soda free, paraben-free deodorants are gentle and suitable for all skin types. For hypersensitive skin, please check out our no fragrance option or consult a specialist. Please feel free to contact our team if you have any doubt.</p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on my whole body? Underarm, under breasts and private areas?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are gentle to apply anywhere externally.</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can Atom Fresh combat odor and chafing?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are designed to get rid of odor and reduce chafing. Atom Fresh deodorant boasts a uniquely moisturizing texture that forms a delicate protective layer on the surface of your skin. This barrier significantly reduces the friction typically experienced during direct skin contact, especially during exercise or activities that may cause rubbing of body parts. Upon applying Atom Fresh deodorant, the initially tacky and moist feel gives way after a few minutes to a protective film that synergizes well with perspiration. This reduction in direct skin-on-skin friction not only minimizes the discomfort or risk of friction-related issues (such as abrasion or swelling) but also effectively neutralizes body odor for enduring freshness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_3EFHb7": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_AFfLJq": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_AFfLJq"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "205864159402012316": {
+      "type": "apps",
+      "blocks": {
+        "0925b439-75de-45ba-80d6-05c879f263a7": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0925b439-75de-45ba-80d6-05c879f263a7"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "image_slideshow_UMrzHy",
+    "image_slideshow_h9wwBy",
+    "image_slideshow_FiaejW",
+    "text_rich_text_Ky8PDK",
+    "image_slideshow_EjGnVV",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_3EFHb7",
+    "205864159402012316"
+  ]
+}

@@ -1,0 +1,187 @@
+<style>
+    .custom-paking-box img {
+      width: 100%;
+      display: block;
+      margin-bottom: -1px;
+    }
+
+    .custom-paking-box .gift-box {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .custom-paking-box .gift-box .gift-box-item {
+      width: 50%;
+      position: relative;
+    }
+
+    .custom-paking-box .gift-box .gift-box-item a {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+    }
+
+    .custom-paking-box .gift-box .gift-box-item-pc {
+      display: block;
+    }
+
+    .custom-paking-box .gift-box .gift-box-item-phone {
+      display: none;
+    }
+
+    @media only screen and (max-width: 750px) {
+      .custom-paking-box .gift-box .gift-box-item {
+        width: 100%;
+      }
+
+      .custom-paking-box .gift-box .gift-box-item:nth-of-type(2) {
+        margin-bottom: 16px;
+      }
+
+      .custom-paking-box .gift-box .gift-box-item-phone {
+        display: block;
+      }
+
+      .custom-paking-box .gift-box .gift-box-item-pc {
+        display: none;
+      }
+    }
+</style>
+<div class="custom-paking-box">
+    <div class="gift-box">
+        {% for block in section.blocks %}
+        <div class="gift-box-item">
+            <a {% if block.settings.link %} href="{{ block.settings.link }}" {% endif %} title="AtomFresh"></a>
+            <img
+              src="{{ block.settings.image-pc | img_url: '800x' }}"
+              srcset="
+                {{ block.settings.image-pc | img_url: '500x' }} 500w,
+                {{ block.settings.image-pc | img_url: '600x' }} 500w,
+                {{ block.settings.image-pc | img_url: '700x' }} 700w,
+                {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                {{ block.settings.image-pc | img_url: '1200x' }} 1200w
+              "
+              sizes="
+                (max-width: 500px) 60vw,
+                (max-width: 800px) 60vw,
+                (max-width: 1200px) 60vw,
+                (max-width: 1600px) 60vw,
+                60vw
+              "
+              alt="{{ block.settings.title | escape }}"
+              loading="lazy"
+              width="100%"
+              height="100%"
+              class="gift-box-item-pc"
+            >
+            <img
+              src="{{ block.settings.image-phone | img_url: '800x' }}"
+              srcset="
+                {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                {{ block.settings.image-phone | img_url: '600x' }} 500w,
+                {{ block.settings.image-phone | img_url: '700x' }} 700w,
+                {{ block.settings.image-phone | img_url: '800x' }} 800w,
+                {{ block.settings.image-phone | img_url: '1200x' }} 1200w
+              "
+              sizes="
+                (max-width: 500px) 60vw,
+                (max-width: 800px) 60vw,
+                (max-width: 1200px) 60vw,
+                (max-width: 1600px) 60vw,
+                60vw
+              "
+              alt="{{ block.settings.title | escape }}"
+              loading="lazy"
+              width="100%"
+              height="100%"
+              class="gift-box-item-phone"
+            >
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+{% schema %}
+  {
+ "name": "custom-paking-box",
+  "class": "section",
+    "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+
+       {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "alt keyword",
+           "info": "关键词",
+           "default": "AtomFresh"
+        },
+      
+      
+    ],
+      "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+       {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "移动端图片"
+        },
+      ]
+    },
+  ],
+      "presets": [
+    {
+      "name": "custom-paking-box"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+    
+  }
+{% endschema %}

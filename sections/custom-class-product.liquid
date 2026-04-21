@@ -1,0 +1,642 @@
+{% comment %}  自定义产品列表展示 - 收藏列表   带广告图版本 {% endcomment %}
+
+{% liquid
+  assign remove_title_padding = false
+  assign remove_description_padding = false
+
+  if section.settings.layout_style == 'slider' and settings.hover_navigation_desktop == 'above'
+    if section.settings.title != blank and section.settings.richtext == blank
+      assign remove_title_padding = true
+    endif
+
+    if section.settings.richtext != blank
+      assign remove_description_padding = true
+    endif
+  endif
+%}
+
+{% liquid
+  assign collection = collections[section.settings.collection]
+  assign tablet_item_width = 'medium--one-third'
+
+  case section.settings['grid-desktop']
+    when 2
+      assign desktop_item_width = 'large--one-half'
+      assign tablet_item_width = 'medium--one-half'
+    when 3
+      assign desktop_item_width = 'large--one-third'
+    when 4
+      assign desktop_item_width = 'large--one-quarter'
+    when 5
+      assign desktop_item_width = 'large--one-fifth'
+    when 6
+      assign desktop_item_width = 'large--one-sixth'
+  endcase
+
+  case section.settings['grid-mobile']
+    when '1'
+      assign mobile_item_width = 'small--one-whole'
+    when '2'
+      assign mobile_item_width = 'small--one-half'
+  endcase
+
+  assign grid_item_width = desktop_item_width | append: ' ' | append: tablet_item_width | append: ' ' | append: mobile_item_width
+  assign product_limit = section.settings.products_to_show
+%}
+
+{% liquid
+  assign image_stretch = false
+
+  assign crop_setting = settings['product-grid']
+  if crop_setting == 'square'
+    assign image_crop = 'aspect-ratio--square'
+    assign image_stretch = true
+  elsif crop_setting == 'tall'
+    assign image_crop = 'aspect-ratio--tall'
+    assign image_stretch = true
+  elsif crop_setting == 'wide'
+    assign image_crop = 'aspect-ratio--wide'
+    assign image_stretch = true
+  else
+    assign image_crop = false
+    assign image_stretch = false
+  endif
+
+  assign alignment_class = 'text-align--' | append: settings.product_card_text_alignment
+
+  assign quick_shop_desktop_enabled = settings.enable_quick_shop_desktop
+  assign quick_shop_mobile_enabled = settings.enable_quick_shop_mobile
+
+  if quick_shop_desktop_enabled == false and quick_shop_mobile_enabled
+    assign quick_shop_mobile_only = true
+  endif
+
+  if quick_shop_desktop_enabled and quick_shop_mobile_enabled == false
+    assign quick_shop_desktop_only = true
+  endif
+
+  if settings.show_product_card_vendor
+    assign vendor_font = 'product-grid--vendor-font-' | append: settings.type_card_vendor_font
+  endif
+
+  if settings.show_product_card_title
+    assign title_font = 'product-grid--title-font-' | append: settings.type_card_title_font
+  endif
+
+  if settings.show_product_card_price
+    assign price_font = 'product-grid--price-font-' | append: settings.type_card_price_font
+  endif
+
+  if settings.show_card_color_swatches
+    assign show_color_label = settings.show_card_color_swatch_label
+  endif
+
+  if settings.product_card_max_lines > 0
+    if settings.product_card_max_lines == 1
+      assign truncate_value = 20
+    elsif settings.product_card_max_lines == 2
+      assign truncate_value = 40
+    elsif settings.product_card_max_lines == 3
+      assign truncate_value = 60
+    elsif settings.product_card_max_lines == 4
+      assign truncate_value = 80
+    endif
+  endif
+%}
+
+<style>
+  .sealsubs-target-element.sealsubs-full[data-seal-ac], .sealsubs-target-element.sealsubs-full[data-seal-in] {
+    display: none !important;
+  }
+
+  .item .product-image .img-pc{
+            display:block ;
+  }
+  .item .product-image .img-phone{
+            display: none;
+  }
+
+  .custom-class-product-wrap{
+     padding:50px 5% 25px;
+  }
+  .custom-class-product-wrap .top{
+     margin:0 auto 80px;
+   }
+  .custom-class-product-wrap .top h2{
+    font-size:28px;
+    color:#000;
+    margin:0 auto 20px;
+    text-align: center;
+  }
+  .custom-class-product-wrap .top .txt{
+    width:60%;
+    margin:0 auto;
+    text-align: center;
+    font-size:12px;
+    color:#000;
+  }
+  .custom-class-product-wrap .sale-discount{
+    position: absolute;
+    top:20px;
+    left:20px;
+    background:#ae1e24;
+    border-radius: 2px;
+    color:#fff;
+    font-size:13px;
+    padding: 2px 12px;
+    font-family: "Poppins Medium", serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .product-image{
+      /* height:430px; */
+      /* overflow: hidden; */
+      /* background: #f9f9f9; */
+    }
+  .product-image .one-img {
+      background: #f9f9f9;
+  }
+  .product-actions{
+    font-size: 12px;
+    padding: 6px 20px;
+    line-height: normal;
+    border-radius: 50px;
+    text-transform: capitalize;
+    background: #000;
+    color: #fff;
+    border: none;
+
+  }
+    .product-actions a{
+       color: #fff !important;
+    }
+     .item .box{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: center;
+    justify-content: space-between;
+    margin:17px 0 0 0;
+  }
+    .item .box .box-left{
+     {% comment %} width:57%; {% endcomment %}
+      width: 70%;
+     display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      align-content: center;
+   }
+    .product-title{
+      width:99%;
+      font-size:16px;
+      color:#000;
+      margin:0;
+       position: relative;
+      box-sizing: border-box;
+      text-align: left;
+      /* overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      display: -moz-box;
+      -moz-line-clamp: 1;
+      -moz-box-orient: vertical;
+      word-wrap: break-word;
+      word-break: break-all;
+      white-space: normal; */
+    }
+    .product-price{
+      font-size:14px;
+       margin:5px 0;
+      text-align: left;
+    }
+  .original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right:2px;
+  }
+
+  .sale-price {
+  color: #000; /* Red or any color that indicates sale */
+  /* font-weight: bold; */
+  }
+
+    .custom-class-product-item{
+    box-sizing: border-box;
+    margin: 0 auto 20px;
+    }
+
+    .custom-class-product-item .list{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+      flex-wrap:wrap;
+      text-align: center;
+      /* gap:40px; */
+    }
+    .custom-class-product-item .list .item{
+      position: relative;
+      width:25%;
+      height: auto;
+      margin:0 0 40px 0;
+      box-sizing: border-box;
+      overflow: hidden;
+      padding:10px;
+    }
+
+    .custom-class-product-item .list .item .img{
+      width:100%;
+      height:auto;
+      overflow: hidden;
+      text-align: center;
+    }
+    .custom-class-product-item .list .item .img img{
+      width:100%;
+      height:auto;
+      text-align: center;
+    }
+   .item .box .box-left a{
+     color: var(--text-color) !important;
+  }
+  @media only screen and (max-width: 1680px) {
+    .custom-class-product-item .list{
+      /* gap:25px; */
+    }
+  }
+  @media only screen and (max-width: 1550px) {
+    .item .box .box-left {
+      width:100%;
+    }
+  }
+  @media only screen and (max-width: 1199px) {
+    .custom-class-product-item .list{
+      /* gap:15px; */
+    }
+  }
+
+  @media only screen and (max-width: 1000px) {
+
+  .custom-class-product-item{
+  padding:0px;
+  }
+  .custom-class-product-item .list{
+  flex-wrap: wrap;
+  justify-content: space-between;
+    /* gap:5px;  */
+  }
+  .custom-class-product-item .list .item{
+  width:49%;7
+  margin:0 0 42px 0;
+  min-height:auto;
+  padding:6px;
+  }
+  .custom-class-product-item .list .item h3{
+  font-size:15px;
+  letter-spacing:0px;
+  height:auto;
+  }
+  .custom-class-product-item .list .item .img{
+  width:100%;
+  height:auto;
+  }
+  .custom-class-product-item .list .item .xtt{
+  /* font-size:36px; */
+  font-size:16px;
+  }
+  .custom-class-product-item .list .item .index-btn{
+  /* font-size:26px; */
+  font-size:16px;
+  }
+  }
+
+  @media only screen and (max-width: 750px) {
+    .item .box{
+      justify-content: center;
+    }
+    .custom-class-product-wrap .sale-discount{
+      position: absolute;
+      top:16px;
+      left:16px;
+      background:#ae1e24;
+      border-radius: 2px;
+      color:#fff;
+      font-size:8px;
+      padding: 1px 4px;
+      font-family: "Poppins Medium", serif;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+   .product-price{
+     font-size:12px;
+     margin:10px auto;
+   }
+   .sale-price{
+     font-size:14px;
+   }
+   .original-price{
+    font-size:14px;
+  }
+
+  .custom-class-product-wrap{
+  padding: 15px 10px 25px;
+  }
+  .custom-class-product-item .list{
+        gap:0;
+  }
+   .custom-class-product-wrap .top{
+     margin:0 auto 30px;
+   }
+
+  .custom-class-product-wrap  .top h2{
+  font-size:22px;
+  margin:0 auto 20px;
+  }
+  .product-image{
+  height:auto;
+  }
+  .custom-class-product-wrap  .top .txt{
+  width:90%;
+  font-size:12px;
+  }
+  .btn, .shopify-payment-button__button.shopify-payment-button__button--unbranded {
+  font-size:12px !important;
+  letter-spacing: initial;
+     padding:8px 16px;
+  }
+
+
+  .item .box .box-left{
+    width:100%;
+  }
+  .custom-class-product-item .list .item h3{
+    height: 33px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .product-actions{
+  font-size: 14px;
+  padding: 8px 29px;
+  line-height: normal;
+  border-radius: 50px;
+  text-transform: capitalize;
+  margin:0 auto;
+  }
+
+  .item .product-image .img-pc{
+            display: none;
+  }
+  .item .product-image .img-phone{
+            display: block;
+  }
+
+  .custom-class-product-item .list .item:nth-child(1){
+    width:100%;
+  }
+
+  }
+</style>
+
+<div class="custom-class-product-wrap">
+  <!--
+    <div class="top">
+      <h2>{{ section.settings.title }}</h2>
+      <div class="txt">{{ section.settings.richtext }}</div>
+    </div>
+  -->
+  {% comment %} Leon 2026-3-10 {% endcomment %}
+  {% if section.settings.title != blank %}
+    <h1 class="hidden">{{ section.settings.title }}</h1>
+  {% else %}
+    <h1 class="hidden">{{ page_title }}</h1>
+  {% endif %}
+  {% comment %} Leon 2026-3-10 {% endcomment %}
+
+
+  <div class="custom-class-product-item">
+    <div class="list">
+      {% comment %} 首张图片{% endcomment %}
+      <div class="item ">
+        <div class="product-image">
+          <a
+            href="{{ section.settings.link | default: 'javascript:void(0);' }}"
+            {% if section.settings.link == blank %}
+              class="disabled"
+            {% endif %}
+          >
+            <img
+              src="{{  section.settings.image-pc | img_url: 'master' }}"
+              srcset="
+                {{ section.settings.image-pc | img_url: '400x' }} 400w,
+                {{ section.settings.image-pc | img_url: '500x' }} 500w,
+                {{ section.settings.image-pc | img_url: '600x' }} 600w,
+                {{ section.settings.image-pc | img_url: '700x' }} 700w,
+                {{ section.settings.image-pc | img_url: '800x' }} 800w
+              "
+              sizes="
+                (max-width: 400px) 10vw,
+                (max-width: 760px) 10vw,
+                20vw
+              "
+              width="100%"
+              height="100%"
+              style="width:100%;max-height:830px;"
+              class="img-pc"
+              alt="{{ section.settings.image-phone.alt }}"
+            >
+
+            <!-- phone -->
+            <img
+              src="{{ section.settings.image-phone | img_url: 'master' }}"
+              srcset="
+                {{ section.settings.image-phone | img_url: '400x' }} 400w,
+                {{ section.settings.image-phone | img_url: '760x' }} 760w,
+              "
+              sizes="
+                (max-width: 400px) 100vw,
+                (max-width: 760px) 100vw,
+                100vw
+              "
+              width="100%"
+              height="100%"
+              class="img-phone"
+              alt="{{ section.settings.image-phone.alt }}"
+            >
+          </a>
+        </div>
+      </div>
+
+      {% for product in collection.products %}
+        <div class="item">
+          {% if product.compare_at_price > product.price %}
+            {% comment %} <div class="sale-discount">
+              {% assign discount = product.compare_at_price
+                | minus: product.price
+                | times: 100.0
+                | divided_by: product.compare_at_price
+                | round
+              %}
+              {% if discount==24 or discount==26 %}
+                25% OFF
+              {% else %}
+                {{ discount }}% OFF
+              {% endif %}
+            </div> {% endcomment %}
+            <div class="sale-discount">
+              {% if product.title=='Mini Deodorant Deluxe Set' or product.title=='Body Care Duo' %}
+                {% assign discount = product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round %}
+                {% if discount==24 or discount==26 %}
+                  25% OFF
+                {% else %}
+                  {{ discount }}% OFF
+                {% endif %}
+              {% else %}
+                {% assign save_price = product.compare_at_price | minus: product.price | divided_by: 100 %}
+                SAVE ${{ save_price }}
+              {% endif %}
+            </div>
+          {% endif %}
+          <div class="product-image">
+            <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">
+              <img
+                class="one-img"
+                src="{{ product.featured_image | img_url: 'master' }}"
+                srcset="
+                  {{ product.featured_image | img_url: '400x' }} 400w,
+                  {{ product.featured_image | img_url: '500x' }} 500w,
+                  {{ product.featured_image | img_url: '600x' }} 600w,
+                  {{ product.featured_image | img_url: '700x' }} 700w,
+                  {{ product.featured_image | img_url: '800x' }} 800w
+                "
+                sizes="
+                  (max-width: 400px) 10vw,
+                  (max-width: 760px) 10vw,
+                  20vw
+                "
+                width="100%"
+                height="100%"
+                alt="AtomFresh {{ product.title }}"
+              >
+            </a>
+          </div>
+
+          <div class="box">
+            <div class="box-left">
+              <h3 class="product-title">
+                <a href="{{ product.url }}">{{ product.title }}</a>
+                <!--
+                  <div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div>
+                -->
+              </h3>
+
+              <div class="product-price">
+                {% if product.available %}
+                  {% if product.compare_at_price > product.price %}
+                    <span class="price original-price">{{ product.compare_at_price | money }}</span>
+                    <span class="price sale-price">{{ product.price | money }}</span>
+                  {% else %}
+                    <span class="price sale-price">{{ product.price | money }}</span>
+                  {% endif %}
+                {% else %}
+                  <span class="sold-out">Sold Out</span>
+                {% endif %}
+              </div>
+            </div>
+            <!-- box-left end -->
+
+            <!--
+              <div class="product-actions">
+                   <a  href="{{ product.url }}"  class=" add-to-cart"> Add To Cart </a>
+
+              </div>
+            -->
+
+            {% form 'product', product, id: 'CollectionAddToCartForm' %}
+              <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+              {% if quick_shop_desktop_enabled %}
+                <button
+                  class="product-actions custom-btn quick-add-button quick-add-button-desktop"
+                  type="submit"
+                  tabindex="0"
+                >
+                  {{ 'products.product.add_to_cart' | t }}
+                </button>
+              {% endif %}
+            {% endform %}
+
+            <!--
+              <div class="product-grid--rating">
+               <div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div>
+              </div>
+            -->
+          </div>
+          <!-- box end -->
+        </div>
+        <!-- item end -->
+      {% endfor %}
+    </div>
+    <!-- list end -->
+  </div>
+  <!-- custom--page-product-item end -->
+</div>
+<!-- wrap end -->
+
+{% schema %}
+{
+  "name": "custom-class-product",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:all.Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "t:all.Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-phone",
+      "label": "Image",
+      "info": "手机端图片"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "t:all.Collection"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "custom-class-product",
+      "category": {
+        "en": "Collection",
+        "de": "Kollektion",
+        "es": "Colección",
+        "fr": "Collection",
+        "pt-PT": "Coleção"
+      }
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

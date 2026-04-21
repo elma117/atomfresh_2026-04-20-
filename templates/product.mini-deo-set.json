@@ -1,0 +1,586 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Refined freshness, wherever you are.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 8
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_9dBx7n": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Clinically proven for 72-hour freshness. Free from aluminum, baking soda and parabens, offering gentle, luxurious care. A distinguished fragrance that effortlessly carries you through the day.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Deodorant —</strong> Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Tapioca Starch, Triethyl Citrate, Hydrogenated Palm Kernel Oil, Helianthus Annuus (Sunflower) Seed Wax, Trihydroxystearin, Cetearyl Alcohol, Hydrogenated Castor Oil, Fragrance, Polyglyceryl-10 Decaisostearate, Polycitronellol, Hydroxystearic Acid, Pentylene Glycol, Ethylhexylglycerin, Silica, Undecylenoyl Glycine, Jojoba Esters, Zinc Oxide, Bisabolol, Brassica Campestris (Rapeseed) Sterols, Ceramide Ns/Ceramide Ng, Tocopherol, Avena Sativa (Oat) Bran Extract, 4-T-Butylcyclohexanol, Glyceryl Caprylate, Isononyl Isononanoate, Stearic Acid, Capryloyl Glycine, Stearyl Glycyrrhetinate, Olea Europaea (Olive) Fruit Oil, Ricinus Communis (Castor) Seed Oil, Dimethylmethoxy Chromanol, Zingiber Officinale (Ginger) Root Extract<br/><br/></p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p>Plant & Mineral Infused – Natural ingredients absorb moisture and neutralize odor, ensuring long-lasting freshness.</p><p>Bacterial Activity Inhibitor – Deactivating bacterial lipase enzymes and reducing components from the decomposition of sweat that cause body odor.</p><p>Antioxidants – A strong shield against free radicals, keeping skin  soothed and radiant.</p><p>Anti-Inflammation – Natural Bisabolol and Stearyl Glycyrrhetinate calm and protect your delicate skin from breakouts and irritation.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>For underarms, apply 3-4 swipes each side. For the external body, apply a desired amount where you wish to control external odor.</p><p>WARNINGS: For external use only. Do not use on broken skin.Stop using if rash or irritation occurs. Keep out of reach of children.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_LKEpxN": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save With Set",
+            "cross_sell_product_1": "mini-deodorant-deluxe-set",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_xctWUk": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon2_3N9Q3V": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_wxx4Tp": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_ULT9HE": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "price",
+        "options",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_9dBx7n",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "cross_sells_LKEpxN",
+        "text_with_icon_xctWUk",
+        "text_with_icon2_3N9Q3V",
+        "text_with_icon2_wxx4Tp",
+        "text_with_icon2_ULT9HE",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0,
+        "icon_image_1": "shopify://shop_images/Tested_Gentleness.jpg",
+        "desc_1": "Tested Gentleness",
+        "icon_image_2": "shopify://shop_images/72h_Odor_Control.jpg",
+        "desc_2": "72h Odor Control",
+        "icon_image_3": "shopify://shop_images/Sweat-Resistant.jpg",
+        "desc_3": "Sweat-Resistant",
+        "icon_image_4": "shopify://shop_images/No_Paraben___Aluminum.jpg",
+        "desc_4": "No Paraben & Aluminum"
+      }
+    },
+    "video_video_product_cerDGw": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 除臭膏 ACO压缩版.mp4",
+        "video": "shopify://files/videos/AF III SHORT 除臭膏3 ACO 压缩版_02294c10-f665-4bd6-ad2b-3256a72a47e5.mp4",
+        "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "image_slideshow_kRtNcw": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_W3E4NY": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/ATOM_About_us_-20_50b352be-4df3-4a17-aee5-aaf34211908d.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/ATOM_About_us_-23_1c9fbb15-8a99-42c6-8962-b681ab1e5877.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_W3E4NY"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_product_img_Xw9yER": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025.4.27_pc-blam.jpg",
+        "image-phone": "shopify://shop_images/2025.4.27mobile-blam.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_Dm6Gnt": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/deo-balm-pc-20251106.webp",
+        "image-phone": "shopify://shop_images/deo-balm-mb-20251106.webp",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "30px 0px 110px 0px",
+        "margin-m": "25px 0px 25px 0px"
+      }
+    },
+    "custom_button_module_eFV3LL": {
+      "type": "custom-button-module",
+      "blocks": {
+        "image_picker_m76erQ": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Jojoba Ester",
+            "title2": "Rich Natural Moisture",
+            "txt": "<p>Deeply nourishes and protects. Loaded with fatty acids, it provides long-lasting moisture while reducing chafing and dryness.</p>",
+            "link": "",
+            "image": "shopify://shop_images/JOJOBA_ESTER.webp"
+          }
+        },
+        "image_picker_3XADUt": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Natural Bisabolol",
+            "title2": "From Matricaria Chamomilla",
+            "txt": "<p>A calming extract derived from chamomile, known to soothe irritation, reduce redness, and support skin recovery—perfect for sensitive or freshly shaved skin.</p>",
+            "link": "",
+            "image": "shopify://shop_images/Natural_Bisabolol.webp"
+          }
+        },
+        "image_picker_zQhEAh": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Stearyl Glycyrrhetinate",
+            "title2": "Licorice Root Derivative",
+            "txt": "<p>Comforts irritated skin and reduces sensitivity. A derivative of licorice root that soothes reactivity, eases itching, and supports daily barrier defense.</p>",
+            "link": "",
+            "image": "shopify://shop_images/Stearyl_Glycyrrhetinate.webp"
+          }
+        },
+        "image_picker_gheRbh": {
+          "type": "image_picker",
+          "settings": {
+            "title": "NATURAL CERAMIDE",
+            "title2": "From Olives",
+            "txt": "<p>A lipid naturally found in the skin, it helps reinforce the skin’s protective barrier, lock in moisture, and prevent dryness. Ideal for maintaining smooth, resilient, and healthy skin.</p>",
+            "link": "",
+            "image": "shopify://shop_images/20251127-183501.webp"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_m76erQ",
+        "image_picker_3XADUt",
+        "image_picker_zQhEAh",
+        "image_picker_gheRbh"
+      ],
+      "settings": {
+        "title": "Actually clean, actually works.",
+        "link": "",
+        "alt": ""
+      }
+    },
+    "custom_product_img_9ENX8L": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/mini_4_lp_pc.jpg",
+        "image-phone": "shopify://shop_images/mini_4_lp_mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "25px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_mRQkbc": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241126-105130.jpg",
+        "image-phone": "shopify://shop_images/20241126-104614.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_aLJMkr": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241126-164740_5e6e4c21-f80d-47b2-9e97-ad3f9602e778.jpg",
+        "image-phone": "shopify://shop_images/20241126-164746.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your new products safe? Do they contain phthalates or parabens?",
+            "text": "<p>A: Most of our products are derived from natural products, such as coconut, bamboo, etc., and their safety is trust worthy. And our products are formulated without Aluminum, Baking Soda, Phthalates, and Parabens to make them gentle and suitable for all skin types. It can also be used with confidence on allergic skin.</p>"
+          }
+        },
+        "tab_content_z8nHFF": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Do I need to reapply during the day?",
+            "text": "<p>A: In most cases, no. One morning application is enough. Reapply only if you’ve done intense activity or showered.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Atomfresh claims to control odor for 72 hours. Is this clinically proven and dermatologically tested?",
+            "text": "<p>A: Yes! Rather than neutralizing or covering up odor after it forms, Atomfresh Deodorant blocks odor. Atom Fresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle.</p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on my whole body? Underarm, under breasts and private areas?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are gentle to apply anywhere externally. Think pits, underboobs, belly buttons, tummy folds, butt cracks, thigh creases, vulvas, balls, and feet!</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your products safe to use during pregnancy?",
+            "text": "<p>A: Our products are non-toxic, aluminum-free, and safe to use while pregnant or breast feeding. Of course, we always recommend consulting your doctor before use.</p>"
+          }
+        },
+        "tab_content_6ezeKF": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does it leave residue or marks?",
+            "text": "<p>A: Never. The balm and cream both absorb quickly, leaving skin dry to the touch — no white streaks, no oily patches.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: What do Atomfresh deodorant scents smell like?",
+            "text": "<p>A: Every Atomfresh scent is crafted like a personal mood — blending nature-inspired notes with a touch of everyday elegance.</p><p><strong>Rose Freesia Oud</strong> – Elegant and refined. Juicy blackberry and fresh freesia meet romantic rose, wrapped in rich oud, warm amber, and soft woods. Feels like walking into a boutique flower shop on a crisp autumn day.</p><p><strong>Ocean Breeze</strong> – Crisp and refreshing. Sea salt and sparkling citrus open into white florals and a whisper of driftwood. Like breathing in the ocean air on a sunny morning by the shore.</p><p><strong>Comfy Woody</strong> – Warm and grounding. Smooth sandalwood and cedar are softened by creamy vanilla and musk. The scent of a freshly brewed coffee in a cozy cabin wrapped in a blanket.</p><p><strong>Sweet Jam Jasmine</strong> – Lush and playful. Ripe berries and candied fruits blend with delicate jasmine petals. Imagine opening a jar of berry preserves on a warm summer afternoon.</p>"
+          }
+        },
+        "tab_content_CUP3cF": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Other natural deodorants didn't work for me, how is atomfresh different?",
+            "text": "<p>A: I couldn't agree more! That’s why I created Atomfresh. After trying countless natural deodorants that couldn’t handle my workouts, I decided to make one that could. Atomfresh is made for everyone—athletes, professionals, urban commuters, or anyone with a busy lifestyle. Whether you’re working out, commuting, or heading to a meeting, it keeps you fresh ALL DAY with no need to reapply. Perfect for intense workouts, long office hours, or social events.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_QNizin",
+        "tab_content_z8nHFF",
+        "tab_content_TLz6zb",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH",
+        "tab_content_6ezeKF",
+        "tab_content_9WExQE",
+        "tab_content_CUP3cF"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_EYJCam": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_JC7FDA": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "https://www.atomfresh.com/collections/sets",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_JC7FDA"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "1747734540bb65ec7e": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "video_video_product_cerDGw",
+    "image_slideshow_kRtNcw",
+    "custom_product_img_Xw9yER",
+    "custom_product_img_Dm6Gnt",
+    "custom_button_module_eFV3LL",
+    "custom_product_img_9ENX8L",
+    "custom_product_img_mRQkbc",
+    "custom_product_img_aLJMkr",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_EYJCam",
+    "1747734540bb65ec7e"
+  ]
+}

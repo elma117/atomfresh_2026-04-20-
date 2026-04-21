@@ -1,0 +1,778 @@
+<style>
+  .custom-detail-module_3{
+    width:90%;
+    margin:0 auto;
+    overflow: hidden;
+    margin-top: 60px;
+    padding: 80px 120px 60px;
+    border-radius: 16px;
+    background: #f6f6f6;
+  }
+  .custom-detail-module_3 h2{
+    text-align: center;
+    color: #505050;
+    font-size: 50px;
+    font-weight: 600;
+    font-style: oblique;
+    margin-bottom: 50px;
+    font-family: "Times New Roman", Times, serif;
+  }
+
+  .custom-detail-module_3 .list {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+  }
+
+  .custom-detail-module_3  .list .item {
+    /* width: 22%; */
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    {% comment %} background: #ccc; {% endcomment %}
+  }
+
+  .custom-detail-module_3  .img img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .custom-detail-module_3 .list .item-box,
+  .custom-detail-module_3 .list .item-bg {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: all 0.3s ease;
+  }
+
+  .custom-detail-module_3 .list  .item-box {
+    background: transparent;
+    z-index: 2;
+
+  }
+
+  .custom-detail-module_3 .list .item-box .tt{
+    font-size: 20px;
+    font-weight: 600;
+    color: #505050;
+    text-align: center;
+    margin-top: 10px;
+    line-height: 50px;
+    font-style: oblique;
+    font-family: "Times New Roman", Times, serif;
+  }
+  .custom-detail-module_3 .list .item-box .more {
+    color: #000000;
+    position: absolute;
+    bottom:8%;
+    font-size:18px;
+    border-bottom: 1px solid #fff;
+
+  }
+  .custom-detail-module_3 .list .item-bg {
+    color: #505050;
+    margin-top: 12px;
+    z-index: 1;
+    {% comment %} display: none; {% endcomment %}
+    text-align: center;
+    padding: 0 28px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+
+
+  .custom-detail-module_3 .list .item .item-bg h4{
+    margin:0 0 25px 0;
+    padding:0;
+    font-size:16px;
+     color:#fff;
+  }
+  .custom-detail-module_3 .list .item .item-bg  .txt {
+      font-size: 16px;
+      width: 100%;
+      overflow: hidden;
+        letter-spacing:0px;
+      }
+  .custom-detail-module_3 .list .item .item-bg .txt p{
+    margin:0;
+    padding:0;
+      }
+
+   .swiper-container-{{ section.id }}{
+         position: relative;
+   }
+
+    .custom-detail-module_3  .swiper-pagination-bullet {
+    background: #000;
+  }
+
+   /* 设置滚动条的样式 */
+  .custom-detail-module_3  .swiper-scrollbar{
+    width:100px;
+    margin:0 auto;
+    position: relative;
+      bottom: -14px;
+    left: 0;
+    right: 0;
+    height:1px;  /* 滚动条高度 */
+    background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+  }
+
+  /* 自定义滚动条的样式 */
+  .custom-detail-module_3  .swiper-scrollbar-drag {
+    background-color: #000;  /* 滚动条的拖动部分的颜色 */
+    border-radius: 4px;  /* 滚动条的圆角 */
+    width:30% !important;
+     opacity: 1;
+  }
+
+  .custom-detail-module_3 .more-perfume {
+    margin-top: 80px;
+    text-align: center;
+  }
+
+  .custom-detail-module_3 .more-perfume span {
+    cursor: pointer;
+    color: #505050;
+    padding: 8px 20px;
+    border: 1px solid;
+    border-radius: 40px;
+  }
+
+  .custom-detail-module_3 .mobile-list {
+    display: none;
+  }
+
+  #perfumePopupId .popup-wrap {
+    display: none;
+  }
+
+  #perfumePopupId .open {
+    display: block;
+  }
+
+  #perfumePopupId .popup-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000 !important;
+    background: rgba(0,0,0,0.6);
+  }
+
+  #perfumePopupId .closeBtn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+  }
+
+  #perfumePopupId .popup-content {
+    background-color: white;
+    padding: 40px 20px;
+    font-size: 12px;
+    color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    z-index: 999;
+    width: 550px;
+    overflow-x: auto;
+    max-height: 70%;
+  }
+
+  @media only screen and (max-width: 2380px) {
+    .custom-detail-module_3 .list .item-box .tt{
+      font-size: 20px;
+      line-height: 40px;
+    }
+  }
+
+  @media only screen and (max-width: 2000px) {
+    .custom-detail-module_3 h2 {
+      font-size: 50px;
+    }
+  }
+
+  @media only screen and (max-width: 1750px) {
+    .custom-detail-module_3 h2 {
+      font-size: 40px;
+    }
+
+    .custom-detail-module_3 .list .item-box .tt{
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: 1800px) {
+    .custom-detail-module_3 {
+      padding: 60px 100px 50px;
+    }
+
+    .custom-detail-module_3 .list .item .item-bg .txt {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 1650px) {
+    .custom-detail-module_3 h2 {
+      font-size: 32px;
+    }
+
+    .custom-detail-module_3 {
+      padding: 50px 80px 40px;
+    }
+    
+    .custom-detail-module_3 .list .item .item-bg .txt {
+      font-size: 12px;
+    }
+
+    .custom-detail-module_3 .swiper-slide {
+      margin-right: 20px !important;
+    }
+  }
+
+  @media (max-width: 1400px) {
+    .custom-detail-module_3 {
+      padding: 50px 60px 30px;
+    }
+    
+    .custom-detail-module_3 .list .item .item-bg .txt {
+      font-size: 10px;
+    }
+
+    .custom-detail-module_3 .swiper-slide {
+      margin-right: 10px !important;
+    }
+  }
+
+  @media only screen and (max-width: 1350px) {
+    .custom-detail-module_3 .list .item-box .tt{
+      font-size: 14px;
+    }
+  }
+
+  @media only screen and (max-width: 1201px) {
+    .custom-detail-module_3{
+        padding:30px 20px;
+        width:92%;
+    }
+      .custom-detail-module_3 .list{
+        display: none;
+      width:100%;
+    }
+      .custom-detail-module_3 h2{
+        text-align: left;
+        font-size: 22px;
+        margin: 0 0 30px 0;
+      }
+      .accordion-wrap .img{
+        width:100%;
+      }
+      .accordion-wrap .accordion-list{
+        width:100%;
+      }
+    .custom-detail-module_3 .list .item-box .tt{
+      font-size:14px;
+        padding: 0 10px;
+        line-height: 22px;
+    }
+    .custom-detail-module_3 .list .item .item-bg h4{
+      font-size:14px;
+    }
+      .custom-detail-module_3 .list .item .item-bg .txt{
+        font-size:12px;
+      letter-spacing: 0px;
+      }
+    .custom-detail-module_3 .list .item-box .more{
+      font-size:12px;
+    }
+
+      .custom-detail-module_3 .mobile-list {
+        display: block;
+      }
+      .custom-detail-module_3 .mobile-item {
+        display: flex;
+        margin-bottom: 30px;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) {
+        flex-direction: row-reverse;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) .leftView {
+        padding-left: 4%;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) .leftView .longline {
+        text-align: start;
+        justify-content: start;
+        flex-direction: row-reverse;
+      }
+
+    .custom-detail-module_3 .leftView {
+      width: 82%;
+    }
+
+    .custom-detail-module_3 .leftView .mobile-item-title {
+      font-size: 16px;
+      font-weight: bold;
+      font-style: oblique;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_3 .longline {
+      display: flex;
+      align-items: center;
+      margin: 8px 0;
+    }
+
+    .custom-detail-module_3 .line {
+      width: 90%;
+      height: .5px;
+      background: #000;
+    }
+
+    .custom-detail-module_3 .circle {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #000;
+    }
+
+    .custom-detail-module_3 .mobile-item-desc {
+      width: 100%;
+      font-size: 12px;
+    }
+
+    .custom-detail-module_3 .rightView {
+      width: 18%;
+    }
+
+    .custom-detail-module_3 .rightView img {
+      width: 100%;
+      {% comment %} height: 100%; {% endcomment %}
+    }
+
+    .custom-detail-module_3 .more-perfume {
+      margin-top: 40px;
+    }
+
+    .custom-detail-module_3 .more-perfume span {
+      padding: 4px 12px;
+      font-size: 10px;
+    }
+  }
+
+  @media only screen and (max-width: 750px) {
+    .custom-detail-module_3{
+        padding:30px 20px;
+        width:92%;
+        margin-top: 20px;
+    }
+      .custom-detail-module_3 .list{
+        display: none;
+      width:100%;
+    }
+      .custom-detail-module_3 h2{
+        text-align: left;
+        font-size: 20px;
+        margin: 0 0 30px 0;
+      }
+      .accordion-wrap .img{
+        width:100%;
+      }
+      .accordion-wrap .accordion-list{
+        width:100%;
+      }
+    .custom-detail-module_3 .list .item-box .tt{
+      font-size:14px;
+        padding: 0 10px;
+        line-height: 22px;
+    }
+    .custom-detail-module_3 .list .item .item-bg h4{
+      font-size:14px;
+    }
+      .custom-detail-module_3 .list .item .item-bg .txt{
+        font-size:12px;
+      letter-spacing: 0px;
+      }
+    .custom-detail-module_3 .list .item-box .more{
+      font-size:12px;
+    }
+
+      .custom-detail-module_3 .mobile-list {
+        display: block;
+      }
+      .custom-detail-module_3 .mobile-item {
+        display: flex;
+        margin-bottom: 30px;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) {
+        flex-direction: row-reverse;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) .leftView {
+        padding-left: 4%;
+      }
+
+      .custom-detail-module_3 .mobile-item:nth-of-type(2n) .leftView .longline {
+        text-align: start;
+        justify-content: start;
+        flex-direction: row-reverse;
+      }
+
+    .custom-detail-module_3 .leftView {
+      width: 82%;
+    }
+
+    .custom-detail-module_3 .leftView .mobile-item-title {
+      font-size: 15px;
+      font-weight: bold;
+      font-style: oblique;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_3 .longline {
+      display: flex;
+      align-items: center;
+      margin: 8px 0;
+    }
+
+    .custom-detail-module_3 .line {
+      width: 90%;
+      height: .5px;
+      background: #000;
+    }
+
+    .custom-detail-module_3 .circle {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #000;
+    }
+
+    .custom-detail-module_3 .mobile-item-desc {
+      width: 100%;
+      font-size: 11px;
+    }
+
+    .custom-detail-module_3 .rightView {
+      width: 18%;
+    }
+
+    .custom-detail-module_3 .rightView img {
+      width: 100%;
+      {% comment %} height: 100%; {% endcomment %}
+    }
+
+    .custom-detail-module_3 .more-perfume {
+      margin-top: 40px;
+    }
+
+    .custom-detail-module_3 .more-perfume span {
+      padding: 4px 12px;
+      font-size: 10px;
+    }
+
+    #perfumePopupId .popup-content {
+      width: 95%;
+    }
+  }
+</style>
+
+<div class="custom-detail-module_3">
+  <h2>{{ section.settings.title }}</h2>
+  {% comment %}
+    <div class="pc-img">
+
+      <a {% if section.settings.link %} href="{{ section.settings.link }}" {% endif %}>
+      <!-- pc -->
+      <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}">
+     </a>
+
+    {% for block in section.blocks %}
+    <div class="item">
+    <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">
+
+    </div>
+    {% endfor %}
+    </div>
+  {% endcomment %}
+
+  <div class="list">
+    <div class="swiper-container-{{ section.id }}">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide">
+            <div class="item">
+              <div class="img" style="width: 100%;">
+                {% comment %} <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}"> {% endcomment %}
+                <img
+                  src="{{ block.settings.image | img_url: '500x' }}"
+                  srcset="
+                    {{ block.settings.image | img_url: '400x' }} 400w,
+                    {{ block.settings.image | img_url: '600x' }} 600w,
+                    {{ block.settings.image | img_url: '800x' }} 800w,
+                    {{ block.settings.image | img_url: '1200x' }} 1200w,
+                    {{ block.settings.image | img_url: '1600x' }} 1600w,
+                    {{ block.settings.image | img_url: '2100x' }} 2100w,
+                    {{ block.settings.image | img_url: '2500x' }} 2500w
+                  "
+                  sizes="
+                    (max-width: 479px) 10vw,
+                    (max-width: 767px) 10vw,
+                    (max-width: 1199px) 10vw,
+                    (max-width: 1500px) 10vw,
+                    (max-width: 2100px) 10vw,
+                    10vw
+                  "
+                  loading="lazy"
+                  alt="{{ block.settings.title }}"
+                  width="100%"
+                  height="100%"
+                >
+              </div>
+              <div class="item-box">
+                <div class="tt">{{ block.settings.title }}</div>
+                <div class="item-bg">
+                  <div class="txt">{{ block.settings.txt_pc }}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <!-- Scrollbar -->
+      <div class="swiper-scrollbar"></div>
+    </div>
+  </div>
+
+  <div class="mobile-list">
+    {% for block in section.blocks %}
+    <div class="mobile-item">
+      <div class="leftView">
+          <div class="mobile-item-title">{{ block.settings.title }}</div>
+          <div class="longline">
+              <div class="line"></div>
+              <div class="circle"></div>
+          </div>
+          <div class="mobile-item-desc">{{ block.settings.txt_phone }}</div>
+      </div>
+      <div class="rightView">
+        <img
+          src="{{ block.settings.image | img_url: '500x' }}"
+          srcset="
+            {{ block.settings.image | img_url: '400x' }} 400w,
+            {{ block.settings.image | img_url: '600x' }} 600w,
+            {{ block.settings.image | img_url: '800x' }} 800w,
+            {{ block.settings.image | img_url: '1200x' }} 1200w,
+            {{ block.settings.image | img_url: '1600x' }} 1600w,
+            {{ block.settings.image | img_url: '2100x' }} 2100w,
+            {{ block.settings.image | img_url: '2500x' }} 2500w
+          "
+          sizes="
+            (max-width: 479px) 10vw,
+            (max-width: 767px) 10vw,
+            (max-width: 1199px) 10vw,
+            (max-width: 1500px) 10vw,
+            (max-width: 2100px) 10vw,
+            10vw
+          "
+          loading="lazy"
+          alt="{{ block.settings.title }}"
+          width="100%"
+          height="100%"
+        >
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="more-perfume">
+    <span id="perfumeId">FULL INGREDUENTS LIST</span>
+  </div>
+
+  <div id="perfumePopupId">
+    <div class="popup-wrap">
+      <div class="popup-content">
+        <div id="closeBtnId" class="closeBtn">
+          <svg t="1774951266090" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="3755" width="20" height="20"><path d="M149.661538 918.898215a31.507692 31.507692 0 0 1-22.669784-53.389784l724.676923-750.773169a31.507692 31.507692 0 0 1 45.339569 43.764184l-724.676923 750.773169A31.452554 31.452554 0 0 1 149.661538 918.898215z" fill="" p-id="3756"></path><path d="M874.338462 918.898215a31.421046 31.421046 0 0 1-22.669785-9.6256l-724.676923-750.773169a31.507692 31.507692 0 0 1 45.339569-43.764184l724.676923 750.773169a31.507692 31.507692 0 0 1-22.669784 53.389784z" fill="" p-id="3757"></path></svg>
+        </div>
+        {{ section.settings.popupContent }}
+      </div>
+    </div>
+  </div>
+</div>
+<!-- btn mod end -->
+
+{% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js" defer></script> {% endcomment %}
+<script async src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+<script>
+  {% comment %} const items = document.querySelectorAll('.item');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      const box = item.querySelector('.item-box');
+      const bg = item.querySelector('.item-bg');
+
+      const isBoxVisible = window.getComputedStyle(box).display !== 'none';
+
+      if (isBoxVisible) {
+        box.style.display = 'none';
+        bg.style.display = 'flex';
+      } else {
+        box.style.display = 'flex';
+        bg.style.display = 'none';
+      }
+    });
+  }); {% endcomment %}
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    console.log('pro-btn-mod Swiper ready');
+    // 初始化 Swiper
+    var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1.5, // 每次显示1.5个商品
+      spaceBetween: 30, // 每个商品之间的间距（可根据需要调整）
+      loop: false, // 循环滑动
+      scrollbar: {
+        el: '.swiper-scrollbar', // 指定滚动条容器
+        hide: false, // 禁止隐藏滚动条
+        draggable: true, // 启用拖动滚动条
+        dragSize: 'auto', // 自动计算拖动块的大小
+        dragRatio: 0.5, // 设置拖动块的比例，防止超出
+      },
+      breakpoints: {
+        // 适配不同屏幕尺寸
+        1024: {
+          slidesPerView: 4, // 在较大屏幕上显示3个商品
+        },
+        // 768: {
+        //   slidesPerView: 2,  // 在中等屏幕上显示2个商品
+        // },
+        480: {
+          slidesPerView: 1.5, // 在小屏幕上显示1个商品
+        },
+      },
+    });
+
+    const perfumeId = document.getElementById('perfumeId');
+    const perfumePopupId = document.querySelector('#perfumePopupId .popup-wrap');
+    perfumeId.addEventListener('click', (e) => {
+      perfumePopupId.classList.add('open');
+    });
+
+    const closeBtnId = document.getElementById('closeBtnId');
+    closeBtnId.addEventListener('click', (e) => {
+      perfumePopupId.classList.remove('open');
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    const isOpen1 = e.target.closest('#perfumeId');
+    const isOpen2 = e.target.closest('.popup-content');
+    if (!isOpen1 && !isOpen2) {
+      const perfumePopupId = document.querySelector('#perfumePopupId .popup-wrap');
+      perfumePopupId.classList.remove('open');
+    };
+  }, true);
+</script>
+
+{% schema %}
+{
+  "name": "custom-detail-module_3",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt keyword",
+      "info": "关键词"
+    },
+    {
+      "type": "richtext",
+      "id": "popupContent",
+      "label": "FULL INGREDUENTS LIST 弹框内容",
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text details",
+          "info": "主标题"
+        },
+        {
+          "type": "textarea",
+          "id": "txt_pc",
+          "label": "电脑端txt",
+        },
+        {
+          "type": "textarea",
+          "id": "txt_phone",
+          "label": "移动端txt"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-detail-module_3"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,587 @@
+
+    <style>
+        .custom-banner-swpier-{{ section.id }} .container {
+            {% comment %} max-width: 1000px; {% endcomment %}
+            position: relative;
+            width: 100%;
+            margin: 0 auto;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #FFFFFF;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .subtitle {
+            font-size: 1.2rem;
+            color: #FFFFFF;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-container {
+            position: relative;
+            width: 100%;
+            height: 80vh;
+            {% comment %} border-radius: 16px; {% endcomment %}
+            overflow: hidden;
+            {% comment %} box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); {% endcomment %}
+            {% comment %} margin-bottom: 2rem; {% endcomment %}
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-item {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.1s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-item.active {
+            opacity: 1;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            {% comment %} z-index: -1; {% endcomment %}
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-content {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 80%;
+            backdrop-filter: blur(5px);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-title {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .carousel-description {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .carousel-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .control-button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.1s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .control-button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .control-button:active {
+            transform: translateY(0);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .control-button.pause {
+            background: #e74c3c;
+            box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .control-button.pause:hover {
+            background: #c0392b;
+            box-shadow: 0 6px 15px rgba(231, 76, 60, 0.4);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .indicators {
+            display: flex;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-bottom: 2rem;
+            display: none;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .indicator {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #bdc3c7;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .indicator.active {
+            background: #3498db;
+            transform: scale(1.2);
+        }
+        
+        .custom-banner-swpier-{{ section.id }} .progress {
+            height: 100%;
+            background: #3498db;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+        
+        @media (min-width: 2300px) {
+            .custom-banner-swpier-{{ section.id }} .carousel-container {
+                height: 1000px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .custom-banner-swpier-{{ section.id }} .carousel-container {
+                height: 800px;
+            }
+            
+            .custom-banner-swpier-{{ section.id }} .carousel-title {
+                font-size: 1.8rem;
+            }
+            
+            .custom-banner-swpier-{{ section.id }} .carousel-description {
+                font-size: 1rem;
+            }
+            
+            .custom-banner-swpier-{{ section.id }} h1 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .custom-banner-swpier-{{ section.id }} .carousel-container {
+                height: 600px;
+            }
+        }
+
+        {% comment %} 文本样式 {% endcomment %}
+        .custom-banner-swpier-{{ section.id }} .desc-wrap {
+            position: absolute;
+            left: 60px;
+            bottom: 70px;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .desc-content {
+            color: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .custom-banner-swpier-{{ section.id }} h1 {
+            margin: 0;
+            font-size: 46px;
+            font-weight: 400;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .custom-banner-swpier-{{ section.id }} p {
+            font-size: 26px;
+            font-weight: 400;
+            font-family: "Poppins";
+            margin: 8px 0 0 0;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .custom-animation-button {
+            z-index: 1;
+            display: inline-block;
+            color: #FFFFFF;
+            font-size: 14px;
+            overflow: hidden;
+            position: relative;
+            border-radius: 0;
+            margin-top: 30px;
+            padding: 15px 50px;
+            border: 1px solid #FFFFFF;
+            background-color: transparent;
+            text-decoration: none;
+            will-change: border-color;
+            transition: border-color 0.3s ease;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .custom-animation-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000;
+            transition: transform .45s cubic-bezier(.785, .135, .15, .86);
+            transform-origin: right center;
+            transform: scaleX(0);
+            z-index: -1;
+            will-change: transform;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .custom-animation-button:hover {
+            border-color: #000000;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .custom-animation-button:hover::before {
+            transform: scaleX(1);
+            transform-origin: left center;
+        }
+
+        .custom-banner-swpier-{{ section.id }} .custom-animation-button:focus::before {
+            transform: scaleX(1);
+        }
+
+        @media only screen and (max-width: 760px) {
+            .custom-banner-swpier-{{ section.id }} .desc-wrap {
+                left: 0;
+                bottom: 0;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .custom-banner-swpier-{{ section.id }} .desc-content {
+                width: 450px;
+                max-width: 90%;
+                margin-top: 10px;
+                align-items: center;
+            }
+            
+            .custom-banner-swpier-{{ section.id }} .desc-content p {
+                text-align: center;
+            }
+
+            .custom-banner-swpier-{{ section.id }} h1 {
+                font-size: 36px;
+            }
+
+            .custom-banner-swpier-{{ section.id }} p {
+                width: 300px;
+                font-size: 17px;
+            }
+
+            .custom-banner-swpier-{{ section.id }} .custom-animation-button {
+                font-size: 18px;
+                padding: 8px 30px;
+                margin-top: 10px;
+            }
+
+            .custom-banner-swpier-{{ section.id }} .custom-animation-button::before {
+                display: none;
+            }
+
+            .custom-banner-swpier-{{ section.id }} .custom-animation-button:hover {
+                background-color: #000000;
+            }
+        }
+    </style>
+    <div class="custom-banner-swpier-{{ section.id }}">
+        <div class="container">
+            {% comment %} {%- liquid
+                assign pc_width = 1920
+                assign phone_width = 828
+                
+                if section.blocks[0].settings.image-pc
+                    assign pc_height = pc_width | divided_by: section.blocks[0].settings.image-pc.aspect_ratio | round
+                else
+                    assign pc_height = 600
+                endif
+                
+                if section.blocks[0].settings.image-phone
+                    assign phone_height = phone_width | divided_by: section.blocks[0].settings.image-phone.aspect_ratio | round
+                else
+                    assign phone_height = 1100
+                endif
+            -%} {% endcomment %}
+            <div class="carousel-container" >
+                <div class="carousel">
+                    {% for block in section.blocks %}
+                        <div class="carousel-item {% if forloop.first %} active{% endif %}">
+                            {%- liquid
+                                assign pc_width = 1920
+                                assign phone_width = 828
+                                
+                                if block.settings.image-pc
+                                    assign pc_height = pc_width | divided_by: block.settings.image-pc.aspect_ratio | round
+                                else
+                                    assign pc_height = 600
+                                endif
+                                
+                                if block.settings.image-phone
+                                    assign phone_height = phone_width | divided_by: block.settings.image-phone.aspect_ratio | round
+                                else
+                                    assign phone_height = 1100
+                                endif
+                            -%}
+
+                            {% comment %} leon 2025-11-12 {% endcomment %}
+                            <picture>
+                                {%- comment -%} 移动端图片 (≤760px) {%- endcomment -%}
+                                <source media="(max-width: 760px)" 
+                                        srcset="{{ block.settings.image-phone | image_url: width: 828, format: 'webp', quality: 85 }} 828w,
+                                                {{ block.settings.image-phone | image_url: width: 640, format: 'webp', quality: 85 }} 640w"
+                                        width="{{ phone_width }}"
+                                        height="{{ phone_height }}">
+                                
+                                {%- comment -%} 桌面端图片 (>760px) {%- endcomment -%}
+                                <source media="(min-width: 761px)" 
+                                        srcset="{{ block.settings.image-pc | image_url: width: 1920, format: 'webp', quality: 85 }} 1920w,
+                                                {{ block.settings.image-pc | image_url: width: 1440, format: 'webp', quality: 85 }} 1440w,
+                                                {{ block.settings.image-pc | image_url: width: 1200, format: 'webp', quality: 85 }} 1200w"
+                                        width="{{ pc_width }}"
+                                        height="{{ pc_height }}">
+                                
+                                {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+                                <img src="{{ block.settings.image-pc | image_url: width: 1920, format: 'webp', quality: 85 }}" 
+                                    alt="{{ block.settings.alt | default: 'AtomFresh Natural Deodorant Banner' | escape }}" 
+                                    width="{{ pc_width }}"
+                                    height="{{ pc_height }}"
+                                    {% if forloop.first %}
+                                        fetchpriority="high"
+                                        loading="eager"
+                                    {% else %}
+                                        loading="lazy"
+                                    {% endif %}
+                                    decoding="async"
+                                    class="custom-banner-swpier-img">
+                            </picture>
+                            {% comment %} leon 2025-11-12 {% endcomment %}
+                            {% comment %} <img src="{{ block.settings.image-pc | img_url: '800x' }}"
+                                alt="{{ block.settings.title | escape }}"
+                                loading="lazy"
+                                width="100%"
+                                height="100%"> {% endcomment %}
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            
+            <div class="indicators">
+                <div class="indicator active" data-index="0"></div>
+                <div class="indicator" data-index="1"></div>
+                <div class="indicator" data-index="2"></div>
+                <div class="indicator" data-index="3"></div>
+            </div>
+
+            <div class="desc-wrap">
+                <div class="desc-content">
+                    <h1>{{ section.settings.title | default: 'BACK TO CLARITY' }}</h1>
+                    <p>{{ section.settings.subTitle | default: 'Essential & intentional. Reset this Black Friday.' }}</p>
+                    {%- if section.settings.link != blank -%}
+                        <a href="{{ section.settings.link }}" class="custom-animation-button">SHOP UP TO 40% OFF</a>
+                    {%- endif -%}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 获取DOM元素
+            const carouselItems = document.querySelectorAll('.carousel-item');
+            const indicators = document.querySelectorAll('.indicator');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const pauseBtn = document.getElementById('pause-btn');
+            const progressBar = document.querySelector('.progress');
+            const currentIndexElement = document.getElementById('current-index');
+            const currentTitleElement = document.getElementById('current-title');
+            
+            // 初始状态
+            let currentIndex = 0;
+            let interval;
+            let isPaused = false;
+            const intervalTime = 3000; // 3秒切换
+            
+            // 初始化轮播
+            function initCarousel() {
+                // 开始自动轮播
+                startAutoPlay();
+                
+                // 为指示器添加点击事件
+                indicators.forEach(indicator => {
+                    indicator.addEventListener('click', function() {
+                        const index = parseInt(this.getAttribute('data-index'));
+                        showSlide(index);
+                    });
+                });
+            }
+            
+            // 显示特定幻灯片
+            function showSlide(index) {
+                // 隐藏当前幻灯片
+                carouselItems[currentIndex].classList.remove('active');
+                indicators[currentIndex].classList.remove('active');
+                
+                // 更新当前索引
+                currentIndex = index;
+                
+                // 显示新幻灯片
+                carouselItems[currentIndex].classList.add('active');
+                indicators[currentIndex].classList.add('active');
+            }
+            
+            // 显示下一张幻灯片
+            function showNextSlide() {
+                const nextIndex = (currentIndex + 1) % carouselItems.length;
+                showSlide(nextIndex);
+            }
+            
+            // 显示上一张幻灯片
+            function showPrevSlide() {
+                const prevIndex = (currentIndex - 1 + carouselItems.length) % carouselItems.length;
+                showSlide(prevIndex);
+            }
+            
+            // 开始自动播放
+            function startAutoPlay() {
+                interval = setInterval(showNextSlide, intervalTime);
+                isPaused = false;
+            }
+            
+            // 初始化轮播
+            initCarousel();
+        });
+    </script>
+
+{% schema %}
+{
+  "name": "custom-banner-swpier",
+  "class": "section",
+  "settings": [
+    {
+        "type": "image_picker",
+        "id": "image-pc",
+        "label": "Image",
+        "info": "电脑端图片"
+    },
+    {
+        "type": "image_picker",
+        "id": "image-phone",
+        "label": "Image",
+        "info": "手机端图片"
+    },
+    {
+        "type": "url",
+        "id": "link",
+        "label": "Link",
+        "info": "Optional"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "title",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle",
+      "label": "subTitle",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    }
+  ],
+  "blocks": [
+
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh Deodorant"
+        },
+       {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "手机端图片"
+        },
+      ]
+    },
+
+  ],
+  "presets": [
+    {
+      "name":"custom-banner-swpier"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

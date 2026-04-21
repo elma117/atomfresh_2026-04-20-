@@ -1,0 +1,396 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_product_img_qpFy3P": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/New_scents_banner_pc.jpg",
+        "image-phone": "shopify://shop_images/New_scents_banner_mobile.jpg",
+        "link": "https://www.atomfresh.com/collections/all",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_EbeWB6": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/II_text-banner-pc.jpg",
+        "image-phone": "shopify://shop_images/II_text-banner-mobile.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_K9aKUB": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/PC-spring-text-new.jpg",
+        "image-phone": "shopify://shop_images/mobile-spring-text-new.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "image_slideshow_fgtHQG": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_Ub6bQN": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/20250424-190919.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_Ub6bQN"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "text_rich_text_xpfLMV": {
+      "type": "text--rich-text",
+      "blocks": {
+        "richtext_GticpQ": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "text": "",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "richtext_GticpQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "custom_product_img_6ewfM8": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/pc_5.13-mother_day_2.jpg",
+        "image-phone": "shopify://shop_images/m_5.13-mother_day.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "text_text_adverts_tQYm4Q": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_9m6djK": {
+          "type": "text",
+          "settings": {
+            "heading": "Clinically proven, 72hr odor control",
+            "subheading": "",
+            "link": ""
+          }
+        },
+        "text_cHEfGP": {
+          "type": "text",
+          "settings": {
+            "heading": "Natural formula, pH 6 balance",
+            "subheading": "",
+            "link": ""
+          }
+        },
+        "text_x6AqyF": {
+          "type": "text",
+          "settings": {
+            "heading": "Developed & dermatologist-tested",
+            "subheading": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_9m6djK",
+        "text_cHEfGP",
+        "text_x6AqyF"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "countdown_timer_WMHzrE": {
+      "type": "countdown-timer",
+      "blocks": {
+        "timer_complete_message_nrXhCT": {
+          "type": "timer_complete_message",
+          "settings": {
+            "text": "Mother's Day Sale"
+          }
+        },
+        "heading_3mX44h": {
+          "type": "heading",
+          "settings": {
+            "heading": "4.23-5.15"
+          }
+        },
+        "countdown_timer_xkfCih": {
+          "type": "countdown_timer",
+          "settings": {
+            "end_date": "02-17-2025",
+            "end_time": "10:39:59",
+            "hide_when_complete": true,
+            "time_labels": true
+          }
+        },
+        "subheading_CMK7Xg": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Build Your Routine, Boost Your Savings:Buy 2,Get 20% Off | Buy 3+, Get 30% OffNo Code Needed - Auto-Save at Checkout!"
+          }
+        }
+      },
+      "block_order": [
+        "timer_complete_message_nrXhCT",
+        "heading_3mX44h",
+        "countdown_timer_xkfCih",
+        "subheading_CMK7Xg"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_alignment": "center",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "button_text_color": "#ffffff",
+        "button_background_color": "#242424",
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 0
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": false,
+        "page_width": "full-width"
+      }
+    },
+    "text_rich_text_WitYxm": {
+      "type": "text--rich-text",
+      "blocks": {
+        "richtext_zQFjpF": {
+          "type": "richtext",
+          "settings": {
+            "text": "<h4><strong>FRESH UPGRADE. SAME LOVE</strong></h4><p><br/>You’re looking for our classic favorite? It’s gone—but the new version is here. Better formula, fresher scent, same loyal protection. <br/><br/>Try the upgraded scent today — Up to 30% off for our OG fans. </p><p>(No Code Needed, Auto-applied at checkout.)</p>",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "richtext_zQFjpF"
+      ],
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "left",
+        "text_alignment_mobile": "left",
+        "colors": "white"
+      }
+    },
+    "custom_variant_page2_HBpL3X": {
+      "type": "custom-variant-page2",
+      "disabled": true,
+      "settings": {
+        "link": "shopify://products/body-wash-deodorant-set",
+        "img-right": true,
+        "image-pc": "shopify://shop_images/spring-II-pc-banner.jpg",
+        "image-phone": "shopify://shop_images/spring-II-pc-banner.jpg",
+        "alt": "",
+        "title": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "gift-vip",
+        "background": "#9bb795"
+      }
+    },
+    "custom_variant_page2_TzdxVP": {
+      "type": "custom-variant-page2",
+      "disabled": true,
+      "settings": {
+        "link": "shopify://products/body-wash-deodorant-set",
+        "img-right": true,
+        "image-pc": "shopify://shop_images/20250424-183218.png",
+        "image-phone": "shopify://shop_images/20250424-183136.png",
+        "alt": "",
+        "title": "",
+        "richtext": "",
+        "collection": "gift2",
+        "background": "#c1aa9a"
+      }
+    },
+    "custom_product_item_PhKUtx": {
+      "type": "custom-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "URBAN",
+        "richtext": "",
+        "collection": "body-care"
+      }
+    },
+    "custom_page_product_item_34itGQ": {
+      "type": "custom-page-product-item",
+      "settings": {
+        "title": "New Arrivals",
+        "richtext": "",
+        "link": "",
+        "collection": "new"
+      }
+    },
+    "custom_page_product_item_dH7H4K": {
+      "type": "custom-page-product-item",
+      "settings": {
+        "title": "Save with Sets",
+        "richtext": "",
+        "link": "",
+        "collection": "multi-flavor-set"
+      }
+    },
+    "image_image_with_text_overlay_WrxeaM": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/123.jpg",
+        "image_height": "50vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": true,
+        "title": "",
+        "text": "",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom_page_product_item_WtWzgG": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "richtext": "<p>SAVE WITH SETS</p>",
+        "link": "",
+        "collection": "multi-flavor-set"
+      }
+    },
+    "custom_page_product_item_cE3e8K": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "Find Your Scents",
+        "richtext": "",
+        "link": "",
+        "collection": "active-style"
+      }
+    },
+    "collection_featured_collection_MBPzaq": {
+      "type": "collection--featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Active",
+        "richtext": "",
+        "collection": "active-style",
+        "show_view_all": false,
+        "layout_style": "grid",
+        "products_to_show": 16,
+        "grid-desktop": 4,
+        "grid-mobile": "2",
+        "colors": "white"
+      }
+    },
+    "advanced_layout_custom_liquid_gKWAA7": {
+      "type": "advanced-layout--custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <style>\n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n\n        body {\n            font-family: Arial, sans-serif;\n      \n        }\n\n        .coupon-container {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            justify-content: center;\n            background-color: #f0f0f0;\n            border-radius: 10px;\n            padding: 20px;\n            margin: 20px auto;\n            max-width: 500px;\n            width: 90%;\n            text-align: center;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n\n        .coupon-container h2 {\n            margin-bottom: 10px;\n            font-size: 1.5rem;\n        }\n\n        .coupon-code {\n            font-weight: bold;\n            font-size: 1.2rem;\n            color: #d83e47;\n        }\n\n        .copy-button {\n            border: none;\n            border-radius: 6px;\n            font-size: 1rem;\n            padding: 10px 20px;\n            background-color: #c02f37;\n            color: #fff;\n            cursor: pointer;\n            margin-top: 15px;\n            transition: background-color 0.3s ease;\n        }\n\n        .copy-button:hover {\n            background-color: #c02f37;\n        }\n\n        .coupon-disclaimer {\n            color: #d83e47;\n            font-size: 0.9rem;\n            margin-top: 10px;\n        }\n\n        /* Responsive adjustments */\n        @media (min-width: 768px) {\n            .coupon-container {\n                max-width: 700px;\n            }\n\n            .coupon-container h2 {\n                font-size: 2rem;\n            }\n\n            .copy-button {\n                font-size: 1.2rem;\n                padding: 12px 24px;\n            }\n        }\n    </style>\n    <script src=\"https://unpkg.com/sweetalert/dist/sweetalert.min.js\" defer></script>\n</head>\n<body>\n    <div class=\"coupon-container\">\n        <h2>BODY CARE SET 25%OFF</h2>\n        <div>\n            <span>Use Code: &nbsp</span>\n            <span class=\"coupon-code copyVal\">MC25</span>\n            <button class=\"copy-button\" type=\"button\" onclick=\"copyText('.copyVal')\" id=\"Coupon1\">Copy</button>\n        </div>\n        <div class=\"coupon-disclaimer\">\n            <!-- Add any disclaimer or additional information here -->\n        </div>\n    </div>\n\n    <script>\n        function copyText(selector) {\n            const element = document.querySelector(selector);\n            const range = document.createRange();\n            range.selectNode(element);\n            window.getSelection().removeAllRanges();\n            window.getSelection().addRange(range);\n            try {\n                document.execCommand('copy');\n                swal(\"Copied!\", \"The coupon code has been copied to your clipboard.\", \"success\");\n            } catch (err) {\n                console.error('Failed to copy text: ', err);\n            }\n            window.getSelection().removeAllRanges();\n        }\n    </script>\n</body>\n</html>"
+      }
+    },
+    "custom_product_img_zwkbLn": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/caring_service2.jpg",
+        "image-phone": "shopify://shop_images/caring_service1.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "custom_product_img_qpFy3P",
+    "custom_product_img_EbeWB6",
+    "custom_product_img_K9aKUB",
+    "image_slideshow_fgtHQG",
+    "text_rich_text_xpfLMV",
+    "custom_product_img_6ewfM8",
+    "text_text_adverts_tQYm4Q",
+    "countdown_timer_WMHzrE",
+    "main",
+    "text_rich_text_WitYxm",
+    "custom_variant_page2_HBpL3X",
+    "custom_variant_page2_TzdxVP",
+    "custom_product_item_PhKUtx",
+    "custom_page_product_item_34itGQ",
+    "custom_page_product_item_dH7H4K",
+    "image_image_with_text_overlay_WrxeaM",
+    "custom_page_product_item_WtWzgG",
+    "custom_page_product_item_cE3e8K",
+    "collection_featured_collection_MBPzaq",
+    "advanced_layout_custom_liquid_gKWAA7",
+    "custom_product_img_zwkbLn"
+  ]
+}

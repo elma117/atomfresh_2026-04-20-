@@ -1,0 +1,383 @@
+<style>
+  .{{ section.id }}{
+       position: relative;
+      width: 100%;
+      height: auto;
+    }
+  .custom-index-section2-bg{
+     width:100%;
+    height:10%;
+   position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+  }
+  .custom-index-section2{
+  width:100%;
+  padding: 45px 0 0px;
+  overflow: hidden;
+  {% comment %} margin:0 auto; {% endcomment %}
+
+  }
+  .custom-index-section2 h2{
+  font-size: 38px;
+  color: #000;
+  margin: 0 auto 50px;
+  text-align: center;
+  /* text-transform: capitalize; */
+  /* font-family:"Playfair Display", serif; */
+  /* font-family:"Poppins Medium", serif;  */
+     font-family:"Times New Roman", Times, serif;
+    /* font-weight: bolder; */
+     text-transform: uppercase;
+     -webkit-text-stroke: 0.3px;
+  }
+  .custom-index-section2 .list{
+  width:100%;
+  height:auto;
+  margin:0 auto;
+  }
+  .swiper-container-section2-{{ section.id }} .swiper-scrollbar{
+  display:none;
+  }
+  .swiper-wrapper .swiper-slide .item .img{
+    width:100%;
+  }
+
+  .{{ section.id }} .swiper-wrapper .swiper-slide .item {
+    position: relative;
+    overflow: hidden;
+  }
+
+  picture.responsive {
+    overflow: hidden;
+  }
+
+  .{{ section.id }} h2 {
+    color: #FFFFFF;
+    font-size: 35px;
+    position: absolute;
+    top: 37px;
+    left: calc(8%);
+    font-family: "Poppins";
+    margin-bottom: 0;
+  }
+
+  @media only screen and (min-width: 751px) {
+    .{{ section.id }} .swiper-wrapper .swiper-slide .item {
+      aspect-ratio: 1 / 1;
+    }
+  }
+
+  @media only screen and (min-width: 1025px) {
+    .swiper-wrapper .swiper-slide .item .img picture {
+      overflow: hidden;
+    }
+
+    .swiper-wrapper .swiper-slide .item .img picture img {
+      transition: all .45s;
+    }
+
+    .swiper-wrapper .swiper-slide .item .img picture img:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  @media only screen and (max-width: 1800px) {
+    .{{ section.id }} h2 {
+      left: calc(10%);
+    }
+  }
+
+
+  @media only screen and (max-width: 1400px) {
+    .{{ section.id }} h2 {
+      left: calc(8%);
+    }
+  }
+
+
+  @media only screen and (max-width: 1300px) {
+    .{{ section.id }} h2 {
+      left: calc(5%);
+    }
+  }
+
+
+  @media only screen and (max-width: 750px) {
+
+    .custom-index-section2-bg{
+     {% comment %} height: 18.8%; {% endcomment %}
+   }
+  .custom-index-section2{
+  {% comment %} width:92%; {% endcomment %}
+  padding: 10px 0 50px 0;
+  {% comment %} margin:0 auto; {% endcomment %}
+  }
+  .custom-index-section2 h2{
+    top: 20px;
+    left: 30px;
+    font-size: 22px;
+  }
+
+  .swiper-container-section2-{{ section.id }} .swiper-scrollbar-{{ section.id }}{
+  display:block;
+  width:100px;
+  margin:0 auto;
+  position: relative;
+  bottom: -14px;
+  left: 0;
+  right: 0;
+  height:1px;  /* 滚动条高度 */
+  background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+  }
+
+  /* 自定义滚动条的样式 */
+  .swiper-container-section2-{{ section.id }} .swiper-scrollbar-drag {
+  background-color: #000;  /* 滚动条的拖动部分的颜色 */
+  border-radius: 4px;  /* 滚动条的圆角 */
+  width:30% !important;
+  opacity: 1;
+  }
+
+
+  }
+</style>
+<div class="{{ section.id }}">
+  {% comment %} <div class="custom-index-section2-bg"></div>  {% endcomment %}
+
+  <div class="custom-index-section2">
+    {% comment %} <h2> {{ section.settings.title }} </h2> {% endcomment %}
+    {% comment %}
+      <div class="pc-img">
+
+        <a {% if section.settings.link %} href="{{ section.settings.link }}" {% endif %}>
+        <!-- pc -->
+        <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}">
+       </a>
+
+      {% for block in section.blocks %}
+      <div class="item">
+      <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">
+
+      </div>
+      {% endfor %}
+      </div>
+    {% endcomment %}
+
+    <div class="list">
+      <div class="swiper-container-section2-{{ section.id }}">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            <div class="swiper-slide">
+              <div class="item">
+                <div class="img">
+                  <a href="{{ block.settings.link }}">
+                    {% comment %} <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">  {% endcomment %}
+                    {% comment %}
+                      <img
+                        src="{{ block.settings.image | img_url: '800x' }}"
+                        srcset="
+                          {{ block.settings.image | img_url: '500x' }} 500w,
+                          {{ block.settings.image | img_url: '600x' }} 500w,
+                          {{ block.settings.image | img_url: '700x' }} 700w,
+                          {{ block.settings.image | img_url: '800x' }} 800w,
+                          {{ block.settings.image | img_url: '1200x' }} 1200w
+                        "
+                        sizes="
+                          (max-width: 500px) 15vw,
+                          (max-width: 800px) 40vw,
+                          (max-width: 1200px) 15vw,
+                          (max-width: 1600px) 15vw,
+                          20vw
+                        "
+                        alt="{{ block.settings.title | escape }}"
+                        loading="lazy"
+                        width="100%"
+                        height="100%"
+                      >
+                    {% endcomment %}
+                    {%- liquid
+                      assign pc_width = 1920
+                      assign phone_width = 828
+
+                      if block.settings['image-pc']
+                        assign pc_height = pc_width | divided_by: block.settings['image-pc'].aspect_ratio | round
+                      else
+                        assign pc_height = 600
+                      endif
+
+                      if block.settings['image-phone']
+                        assign phone_height = phone_width | divided_by: block.settings['image-phone'].aspect_ratio | round
+                      else
+                        assign phone_height = 1100
+                      endif
+                    -%}
+
+                    <picture>
+                      {%- comment -%} 移动端图片 {%- endcomment -%}
+                      <source
+                        media="(max-width: 760px)"
+                        srcset="
+                          {{ block.settings.image-phone | image_url: width: 640, format: 'webp', quality: 75 }} 640w,
+                          {{ block.settings.image-phone | image_url: width: 500, format: 'webp', quality: 75 }} 500w,
+                          {{ block.settings.image-phone | image_url: width: 400, format: 'webp', quality: 75 }} 400w
+                        "
+                        sizes="(max-width: 760px) 100vw, 750px"
+                        width="{{ phone_width }}"
+                        height="{{ phone_height }}"
+                      >
+
+                      {%- comment -%} 桌面端图片 {%- endcomment -%}
+                      <source
+                        media="(min-width: 761px)"
+                        srcset="
+                          {{ block.settings.image-pc | image_url: width: 1200, format: 'webp', quality: 75 }} 1200w,
+                          {{ block.settings.image-pc | image_url: width: 800, format: 'webp', quality: 75 }} 800w,
+                          {{ block.settings.image-pc | image_url: width: 500, format: 'webp', quality: 75 }} 500w
+                        "
+                        sizes="(min-width: 1400px) 434px, (min-width: 761px) 30vw, 434px"
+                        width="{{ pc_width }}"
+                        height="{{ pc_height }}"
+                      >
+
+                      {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+                      <img
+                        src="{{ block.settings.image-pc | image_url: width: 600, format: 'webp', quality: 75 }}"
+                        alt="{{ block.settings.title | default: 'SHOP DEODORANT' | escape }}"
+                        aria-hidden="true"
+                        width="600"
+                        height="{{ pc_height }}"
+                        decoding="async"
+                        loading="lazy"
+                        style="max-width:100%;height:auto;"
+                      >
+                    </picture>
+                    <h2>{{ block.settings.title }}</h2>
+                  </a>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        <div class="swiper-scrollbar-{{ section.id }}"></div>
+      </div>
+    </div>
+
+    {% comment %}
+      <a href="" class="ct-in-st-show-all">SHOP ALL</a>
+    {% endcomment %}
+  </div>
+  <!-- custom-index-section2 end -->
+</div>
+<script async src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+<script>
+  var swiper = new Swiper('.swiper-container-section2-{{ section.id }}', {
+    slidesPerView: 1,  // 每次显示1.5个商品
+    spaceBetween: 20,  // 每个商品之间的间距（可根据需要调整）
+    loop: false,  // 循环滑动
+     scrollbar: {
+    el: '.swiper-scrollbar-{{ section.id }}',  // 指定滚动条容器
+    hide: false,              // 禁止隐藏滚动条
+    draggable: true,          // 启用拖动滚动条
+    dragSize: 'auto',         // 自动计算拖动块的大小
+    dragRatio: 0.5,           // 设置拖动块的比例，防止超出
+  },
+
+    breakpoints: {
+      // 适配不同屏幕尺寸
+      1024: {
+        slidesPerView: 3,  // 在较大屏幕上显示3个商品
+      },
+      768: {
+        slidesPerView: 2,  // 在中等屏幕上显示2个商品
+      },
+      480: {
+        slidesPerView: 1.25,  // 在小屏幕上显示1个商品
+        spaceBetween: 20,
+      },
+      300: {
+        slidesPerView: 1.25,  // 在小屏幕上显示1个商品
+        spaceBetween: 20,
+      }
+    }
+  });
+</script>
+
+{% schema %}
+{
+  "name": "custom-index-section2",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "AtomFresh Deodorant"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt keyword",
+      "info": "关键词",
+      "default": "AtomFresh Deodorant"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh Deodorant"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-index-section2"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

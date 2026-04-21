@@ -1,0 +1,341 @@
+<style>
+
+.{{ section.id }} .custom-img-and-swiper{
+margin:{{ section.settings.margin }};
+width:100%;
+
+overflow: hidden;
+flex-wrap: nowrap;
+align-items:stretch;
+display: flex;
+align-content:center;
+justify-content:space-between;
+}
+
+
+
+.custom-img-and-swiper .custom-swiper-wrap{
+  width:58%;
+  overflow: hidden;
+}
+.custom-img-and-swiper .school-img-fr{
+  width:40%;
+    overflow: hidden;
+}  
+.custom-img-and-swiper .school-img-fr img{
+  width:100%;
+  height:100%;
+    object-fit: cover;
+  vertical-align: middle;
+}
+.custom-img-and-swiper .custom-swipoer-phone{
+  display:block;
+}
+
+  
+/* 自定义分页器样式 */
+.custom-img-and-swiper .swiper-pagination-{{ section.id }} {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.swiper-container-{{ section.id }}{
+  position: relative;
+}
+.swiper-container-{{ section.id }} .swiper-scrollbar{
+display:block;
+width:100px;
+margin:0 auto;
+position: relative;
+bottom:30px;
+left: 0;
+right: 0;
+height:1px;  /* 滚动条高度 */
+background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+z-index:10;
+}
+
+/* 自定义滚动条的样式 */
+.swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+background-color: #000;  /* 滚动条的拖动部分的颜色 */
+border-radius: 4px;  /* 滚动条的圆角 */
+width:50% !important;
+opacity: 1;
+}
+.swiper-wrapper .swiper-slide .item .img{
+    overflow: hidden;
+}
+
+.swiper-wrapper .swiper-slide .item .img img{
+width:100%;
+height:auto;
+vertical-align: middle; 
+object-fit: cover;        
+object-position: center; 
+      overflow: hidden;
+}
+
+  /* 轮播箭头按钮 */
+   .swiper-container-{{ section.id }}  .swiper-button-next{
+    right:15px;
+    width:30px;
+    height:30px;
+    background: #ccc;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+     
+  }
+ .swiper-container-{{ section.id }}  .swiper-button-prev{
+   left:20px;
+    width:30px;
+    height:30px;
+    background: #ccc;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+ } 
+.swiper-container-{{ section.id }}  .swiper-button-next,.swiper-container-{{ section.id }}  .swiper-button-prev{
+  color:#fff;
+}
+.swiper-container-{{ section.id }} .swiper-button-next:after,.swiper-container-{{ section.id }} .swiper-button-prev:after{
+  font-size:12px;
+}   
+@media only screen and (max-width: 1199px) {
+
+.{{ section.id }} .custom-img-and-swiper{
+margin:{{ section.settings.margin-m }}; 
+width:100%;
+flex-wrap: wrap;
+}
+
+
+.custom-img-and-swiper .custom-swiper-wrap{
+width:100%;
+
+}
+.custom-img-and-swiper .school-img-fr{
+width:100%;
+/* padding:40px 0 40px 0;
+  border-bottom:1px solid #81807E; */
+} 
+  
+}
+
+ .custom-product-pc{
+  display:block;
+  }
+ .custom-product-phone{
+  display:none;;
+  }
+  @media only screen and (max-width: 760px) {
+ .custom-product-pc{
+  display:none;
+  }
+ .custom-product-phone{
+  display:block;
+  }
+  
+  @media only screen and (max-width: 760px) {
+
+   
+  }
+  
+</style>
+<div class="{{ section.id }}">
+<div class="custom-img-and-swiper">
+
+<div class="custom-swiper-wrap">
+
+  <div class="swiper-container-{{ section.id }}">
+    <div class="swiper-wrapper">
+      {% for block in section.blocks %}
+      <div class="swiper-slide">
+        <div class="item">
+          <div class="img">
+            {% if block.settings.link != blank %}  <a href="{{ block.settings.link }}" title=" {{ block.settings.title }}"> {% endif %}
+            <img src="{{ block.settings.image-pc | img_url: 'master' }}" class="custom-product-pc"   alt=" {{ block.settings.title }}" >
+             <img src="{{ block.settings.image-phone | img_url: 'master' }}" class="custom-product-phone"   alt=" {{ block.settings.title }}" >
+               {% if block.settings.link != blank %}   </a> {% endif %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <!-- Scrollbar -->
+   <!-- <div class="swiper-scrollbar"></div> -->
+
+         <!-- Add Arrows -->
+        <div class="swiper-button-next swiper-button-white"></div>
+        <div class="swiper-button-prev swiper-button-white"></div>
+  </div>
+</div>  <!-- custom-swiper-wrap -->
+
+
+ <div class="school-img-fr">
+ {% if section.settings.link %}  <a href="{{ section.settings.link }}" >  {% endif %}
+  <!-- pc -->
+  <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}">
+
+  <!-- phone -->
+  <img src="{{ section.settings.image-phone | img_url: 'master' }}" class="custom-product-phone" alt="{{ section.settings.alt }}">
+  {% if section.settings.link %}  </a>    {% endif %}
+</div>
+  
+</div> <!-- custom-img-and-swiper end  -->  
+
+<!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> -->
+ {% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>  {% endcomment %}
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+  
+
+
+  
+</div> <!--  section.id  end --> 
+
+<script>
+
+  // 初始化 Swiper
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+    slidesPerView: 1,  // 每次显示1个商品
+    spaceBetween:20,  // 每个商品之间的间距（可根据需要调整）
+    loop: false,  // 循环滑动
+       speed: 2000, 
+     autoplay: {
+      delay: 3000,     // 每 3000ms（3秒）自动切换
+      disableOnInteraction: false, // 用户滑动后仍然继续自动播放
+    },
+         scrollbar: {
+    el: '.swiper-scrollbar',  // 指定滚动条容器
+    hide: false,              // 禁止隐藏滚动条
+    draggable: true,          // 启用拖动滚动条
+    dragSize: 'auto',         // 自动计算拖动块的大小
+    dragRatio: 0.5,           // 设置拖动块的比例，防止超出
+  },
+      navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+    breakpoints: {
+      // 适配不同屏幕尺寸
+      1024: {
+        slidesPerView: 2,  // 在较大屏幕上显示3个商品
+      },
+      768: {
+        slidesPerView: 2,  // 在中等屏幕上显示2个商品
+      },
+      480: {
+        slidesPerView: 1,  // 在小屏幕上显示1个商品
+         spaceBetween: 0,
+      }
+    }
+  });
+</script>
+
+{% schema %}
+  {
+  "name": "school-img-and-swiper",
+
+    "settings": [
+       {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "手机端图片"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "跳转链接"
+        },
+        {
+          "type": "text",
+          "id": "margin",
+          "label": "margin",
+          "default": "0px 0px 0px 0px",
+         "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+        },
+               {
+          "type": "text",
+          "id": "margin-m",
+          "label": "margin",
+          "default": "0px 0px 0px 0px",
+         "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+        },
+
+    ],
+      "blocks": [
+
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+         {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "手机端图片"
+        },
+
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "链接"
+        },
+        
+
+      ]
+    },
+
+  ],
+      "presets": [
+    {
+      "name":"school-img-and-swiper"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+  }
+{% endschema %}

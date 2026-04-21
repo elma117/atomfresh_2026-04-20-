@@ -1,0 +1,1093 @@
+{% comment %}
+Custom Detail Block 5 - Multi Layout Section
+布局1: box_slide - 背景图片+文字覆盖（PC和移动端可分别设置背景图）
+布局2: product_slide - 单品介绍（图片+文字）
+{% endcomment %}
+
+<div class="cdb5-section section-{{ section.id }}" data-section-id="{{ section.id }}">
+    <div class="cdb5-page-width">
+        <div class="swiper cdb5-swiper cdb5-swiper-{{ section.id }}">
+            <div class="swiper-wrapper">
+                {% for block in section.blocks %}
+                    <div class="swiper-slide" {{ block.shopify_attributes }} style="{% if block.type == 'gift_box_slide' %}background-color: #ffffff;{% endif %}">
+
+                        {% if block.type == 'gift_box_slide' %}
+                            {%- comment -%} 礼盒套装布局 - 背景图片+文字 {%- endcomment -%}
+                            <div class="cdb5-box-slide">
+                                <div class="cdb5-box-content">
+                                    <!-- PC端背景图片 -->
+                                    {% if block.settings.image_desktop != blank %}
+                                        <div class="cdb5-box-bg cdb5-box-bg-desktop">
+                                            <img
+                                                srcset="{{ block.settings.image_desktop | img_url: '600x' }} 600w,
+                                                    {{ block.settings.image_desktop | img_url: '1000x' }} 1000w,
+                                                    {{ block.settings.image_desktop | img_url: '1500x' }} 1500w,
+                                                    {{ block.settings.image_desktop | img_url: '2000x' }} 2000w"
+                                                sizes="100vw"
+                                                src="{{ block.settings.image_desktop | img_url: '1500x' }}"
+                                                alt="{{ block.settings.image_desktop.alt | default: block.settings.top_layer_title | escape }}"
+                                                loading="lazy"
+                                                class="cdb5-box-bg-img"
+                                            >
+                                        </div>
+                                    {% endif %}
+
+                                    <!-- 移动端背景图片 -->
+                                    {% if block.settings.image_mobile != blank %}
+                                        <div class="cdb5-box-bg cdb5-box-bg-mobile">
+                                            <img
+                                                srcset="{{ block.settings.image_mobile | img_url: '400x' }} 400w,
+                                                    {{ block.settings.image_mobile | img_url: '600x' }} 600w,
+                                                    {{ block.settings.image_mobile | img_url: '800x' }} 800w,
+                                                    {{ block.settings.image_mobile | img_url: '1000x' }} 1000w"
+                                                sizes="100vw"
+                                                src="{{ block.settings.image_mobile | img_url: '800x' }}"
+                                                alt="{{ block.settings.image_mobile.alt | default: block.settings.top_layer_title | escape }}"
+                                                loading="lazy"
+                                                class="cdb5-box-bg-img"
+                                            >
+                                        </div>
+                                    {% endif %}
+
+                                    <!-- 文字内容覆盖层 -->
+                                    <div class="cdb5-box-overlay">
+                                        {% if block.settings.top_layer_title != blank %}
+                                            <div class="cdb5-box-layer cdb5-box-layer-top">
+                                                <h2 class="cdb5-box-heading">{{ block.settings.top_layer_title }}</h2>
+                                                <div class="cdb5-box-layer-content">
+                                                    <ul class="cdb5-product-list">
+                                                        {% assign items = block.settings.top_layer_items | split: '</p>' %}
+                                                        {% for item in items %}
+                                                            {% if item contains '<p>' %}
+                                                                {% assign clean_item = item | replace: '<p>', '' | strip %}
+                                                                {% if clean_item != '' %}
+                                                                    {% assign parts = clean_item | split: '×' %}
+                                                                    {% if parts.size == 2 %}
+                                                                        <li class="cdb5-product-item">
+                                                                            <div class="cdb5-item-number">{{ parts[0] | strip }}</div>
+                                                                            <div class="cdb5-item-multiply">×</div>
+                                                                            <div class="cdb5-item-text">{{ parts[1] | strip }}</div>
+                                                                        </li>
+                                                                    {% endif %}
+                                                                {% endif %}
+                                                            {% endif %}
+                                                        {% endfor %}
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        {% endif %}
+
+                                        {% if block.settings.bottom_layer_title != blank %}
+                                            <div class="cdb5-box-layer cdb5-box-layer-bottom">
+                                                <h2 class="cdb5-box-heading">{{ block.settings.bottom_layer_title }}</h2>
+                                                <div class="cdb5-box-layer-content">
+                                                    <ul class="cdb5-product-list">
+                                                        {% assign items = block.settings.bottom_layer_items | split: '</p>' %}
+                                                        {% for item in items %}
+                                                            {% if item contains '<p>' %}
+                                                                {% assign clean_item = item | replace: '<p>', '' | strip %}
+                                                                {% if clean_item != '' %}
+                                                                    {% assign parts = clean_item | split: '×' %}
+                                                                    {% if parts.size == 2 %}
+                                                                        <li class="cdb5-product-item">
+                                                                            <div class="cdb5-item-number">{{ parts[0] | strip }}</div>
+                                                                            <div class="cdb5-item-multiply">×</div>
+                                                                            <div class="cdb5-item-text">{{ parts[1] | strip }}</div>
+                                                                        </li>
+                                                                    {% endif %}
+                                                                {% endif %}
+                                                            {% endif %}
+                                                        {% endfor %}
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+
+                        {% elsif block.type == 'product_slide' %}
+                            {%- comment -%} 单品介绍布局 {%- endcomment -%}
+                            <div class="cdb5-product-slide">
+                                <div class="cdb5-product-wrap">
+                                    <div class="cdb5-product-container">
+                                        <div class="cdb5-product-bg"></div>
+                                        
+                                        <div class="cdb5-product-img-wrap">
+                                            <img src="{{ block.settings.image_pc | image_url: width: 1000 }}"
+                                                 alt="{{ block.settings.title | escape }}"
+                                                 loading="lazy"
+                                                 width="{{ block.settings.image_pc.width }}"
+                                                 height="{{ block.settings.image_pc.height }}"
+                                                 class="cdb5-product-img cdb5-product-img-pc">
+                                            <img src="{{ block.settings.image_mobile | image_url: width: 1000 }}"
+                                                 alt="{{ block.settings.title | escape }}"
+                                                 loading="lazy"
+                                                 width="{{ block.settings.image_mobile.width }}"
+                                                 height="{{ block.settings.image_mobile.height }}"
+                                                 class="cdb5-product-img cdb5-product-img-mobile">
+                                        </div>
+
+                                        <div class="cdb5-product-content-wrap">
+                                            <div class="cdb5-product-content">
+                                                <div class="cdb5-product-content-margin">
+                                                    <h2 class="cdb5-product-title">
+                                                        {{ block.settings.title | escape }}
+                                                        <span class="cdb5-product-size">{{ block.settings.size | escape }}</span>
+                                                    </h2>
+                                                    <p class="cdb5-product-subtitle">{{ block.settings.subTitle | escape }}</p>
+                                                    <div class="cdb5-product-data-wrap">
+                                                        <div class="cdb5-product-desc">{{ block.settings.txt }}</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endif %}
+
+                    </div>
+                {% endfor %}
+            </div>
+
+            <!-- 导航按钮 -->
+            {% if section.settings.show_navigation %}
+                <div class="swiper-button-prev cdb5-nav-prev"></div>
+                <div class="swiper-button-next cdb5-nav-next"></div>
+            {% endif %}
+
+            <!-- 滚动条分页器 -->
+            {% if section.settings.show_pagination %}
+                <div class="swiper-scrollbar cdb5-scrollbar cdb5-scrollbar-{{ section.id }}"></div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<style>
+    /* ==================== 基础样式 ==================== */
+    .cdb5-section {
+        width: 100%;
+        max-width: 100vw;
+        overflow: hidden;
+        padding: {{ section.settings.padding_top }}px 0 {{ section.settings.padding_bottom }}px;
+    }
+
+    .cdb5-page-width {
+        max-width: 100%;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .cdb5-swiper {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .cdb5-swiper .swiper-slide {
+        height: auto;
+        overflow: hidden;
+        width: 100% !important;
+    }
+
+    /* ==================== Box Slide 布局 ==================== */
+    .cdb5-box-slide {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .cdb5-box-content {
+        position: relative;
+        /*width: 100%;*/
+        display: flex;
+        {% comment %} align-items: center; {% endcomment %}
+        overflow: hidden;
+        padding: 80px 60px;
+        min-height: 885px;
+    }
+
+    /* 背景图片 */
+    .cdb5-box-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        overflow: hidden;
+    }
+
+    /*.cdb5-box-bg-img {*/
+    /*    width: 100%;*/
+    /*    height: 100%;*/
+    /*    object-fit: cover;*/
+    /*    object-position: center;*/
+    /*    display: block;*/
+    /*    will-change: transform;*/
+    /*    transform: translateZ(0);*/
+    /*}*/
+
+    .cdb5-box-bg-mobile {
+        display: none;
+    }
+
+    .cdb5-box-bg-desktop {
+        display: block;
+    }
+
+    /* 文字覆盖层 */
+    .cdb5-box-overlay {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 800px;
+        display: flex;
+        flex-direction: column;
+        gap: 130px;
+        left: 10%;
+    }
+
+    .cdb5-box-layer {
+        position: relative;
+        padding-left: 35px;
+    }
+
+    .cdb5-box-layer::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 8px;
+        bottom: 0;
+        width: 2px;
+        background-color: {{ section.settings.accent_color }};
+        border-radius: 1.5px;
+    }
+
+    .cdb5-box-heading {
+        margin: 0 0 45px 0;
+        color: {{ section.settings.text_color }};
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -0.01em;
+        font-size: clamp(16px, 1.04vw + 10px, 42px);
+    }
+
+    .cdb5-box-layer-content {
+        color: {{ section.settings.text_color }};
+        line-height: 1.8;
+        font-size: 16px;
+    }
+
+    .cdb5-box-layer-content p {
+        margin: 8px 0;
+    }
+
+    /* 产品列表样式 */
+    .cdb5-product-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .cdb5-product-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 5px;
+        line-height: 1.6;
+        width: 750px;
+    }
+
+    .cdb5-item-number {
+        flex-shrink: 0;
+        min-width: 15px;
+        color: {{ section.settings.text_color }};
+        font-weight: 400;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .cdb5-item-multiply {
+        flex-shrink: 0;
+        color: {{ section.settings.text_color }};
+        opacity: 0.7;
+        font-weight: 300;
+        font-size: 18px;
+        margin-top: -1px;
+    }
+
+    .cdb5-item-text {
+        flex: 1;
+        color: {{ section.settings.text_color }};
+        font-weight: 300;
+        font-size: 20px;
+        padding-left: 6px;
+        margin-top: -2px;
+        max-width: 580px;
+        word-wrap: break-word;
+    }
+
+    /* ==================== Product Slide 布局 ==================== */
+    .cdb5-product-slide {
+        margin: 0;
+    }
+
+    .cdb5-product-container {
+        color: #000000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        {% comment %} min-height: 810px; {% endcomment %}
+        position: relative;
+        padding: 120px;
+    }
+
+    .cdb5-product-bg {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background-color: #f0eeed;
+    }
+
+    .cdb5-product-img-wrap {
+        width: 59%;
+        z-index: 2;
+        text-align: end;
+    }
+
+    .cdb5-product-img-pc {
+        width: 100%;
+    }
+
+    .cdb5-product-img-mobile {
+        display: none;
+    }
+
+    .cdb5-product-content-wrap {
+        width: 30%;
+        margin-left: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cdb5-product-content {
+        width: 100%;
+        z-index: 2;
+        text-align: start;
+    }
+
+    .cdb5-product-title {
+        font-size: 51px;
+        font-weight: bold;
+        margin-bottom: 0;
+        text-transform: capitalize;
+    }
+
+    .cdb5-product-size {
+        font-size: 18px;
+        font-weight: 400;
+        margin-left: 5px;
+    }
+
+    .cdb5-product-subtitle {
+        font-size: 12px;
+        margin-bottom: 0;
+    }
+
+    .cdb5-product-data-wrap {
+        margin-top: 30px;
+    }
+
+    .cdb5-product-desc {
+        display: flex;
+        font-size: 19px;
+        align-items: center;
+    }
+
+    /* ==================== 导航按钮 ==================== */
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-prev,
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-next {
+        color: {{ section.settings.text_color }};
+        opacity: 0.8;
+    }
+
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-prev:hover,
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-next:hover {
+        opacity: 1;
+    }
+
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-next {
+        right: 20px;
+    }
+
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-prev {
+        left: 20px;
+    }
+
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-next:after,
+    .cdb5-swiper-{{ section.id }} .cdb5-nav-prev:after {
+        font-size: 24px;
+    }
+
+    /* ==================== 滚动条分页器样式 ==================== */
+    .cdb5-swiper-{{ section.id }} .cdb5-scrollbar {
+        display: block;
+        width: 100px;
+        margin: 0 auto;
+        position: relative;
+        bottom: 30px;
+        left: 0;
+        right: 0;
+        height: 1px;
+        {% comment %} background-color: rgba(255, 255, 255, 0.2); {% endcomment %}
+        z-index: 10;
+        border-radius: 2px;
+    }
+
+    .cdb5-swiper-{{ section.id }} .swiper-scrollbar-drag {
+        background-color: {{ section.settings.accent_color }};
+        border-radius: 2px;
+        width: 50% !important;
+        opacity: 1;
+        cursor: grab;
+    }
+
+    .cdb5-swiper-{{ section.id }} .swiper-scrollbar-drag:active {
+        cursor: grabbing;
+    }
+
+    @media screen and (max-width: 2520px) {
+        .cdb5-product-title {
+            font-size: 38px;
+        }
+    }
+
+    @media screen and (max-width: 2000px) {
+        .cdb5-box-content {
+            min-height: 700px;
+        }
+    }
+
+    @media screen and (max-width: 1600px) {
+        .cdb5-box-content {
+            min-height: 260px;
+        }
+
+        .cdb5-box-overlay {
+            gap: 40px;
+        }
+    }
+
+    @media screen and (max-width: 1400px) {
+        .cdb5-box-content {
+            min-height: 260px;
+        }
+
+        .cdb5-box-overlay {
+            gap: 40px;
+        }
+
+        .cdb5-box-heading {
+            margin-bottom: 20px;
+        }
+    }
+
+    /* ==================== 平板设备 (769px - 1024px) ==================== */
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+        .cdb5-box-content {
+            padding: 60px 40px;
+        }
+
+        .cdb5-box-overlay {
+            max-width: 550px;
+        }
+    }
+
+    /* ==================== 桌面小屏 (1200px - 1390px) ==================== */
+    @media screen and (max-width: 1390px) {
+        .cdb5-product-content-wrap {
+            margin-left: 3%;
+        }
+
+        .cdb5-product-desc {
+            font-size: 12px;
+        }
+    }
+
+    /* ==================== 桌面小屏 (1200px) ==================== */
+    @media screen and (max-width: 1200px) {
+        .cdb5-product-content-wrap {
+            margin-left: 2%;
+        }
+
+        .cdb5-product-desc {
+            font-size: 7px;
+        }
+    }
+
+    /* ==================== 桌面中屏 (1750px) ==================== */
+    @media screen and (max-width: 1920px) {
+        .cdb5-product-desc {
+            font-size: 18px;
+        }
+    }
+
+    @media screen and (max-width: 1750px) {
+        .cdb5-product-title {
+            font-size: 20px;
+        }
+
+        .cdb5-product-size {
+            font-size: 12px;
+        }
+
+        .cdb5-product-subtitle {
+            font-size: 6px;
+        }
+
+        .cdb5-product-data-wrap {
+            margin-top: 30px;
+        }
+
+        .cdb5-product-desc {
+            font-size: 14px;
+        }
+    }
+
+    
+
+    {% comment %} 礼盒布局 {% endcomment %}
+    @media screen and (max-width: 1750px) {
+        .cdb5-box-overlay {
+            gap: 70px;
+        }
+
+        .cdb5-box-layer {
+            padding-left: 30px;
+        }
+
+        .cdb5-box-heading {
+            font-size: 26px;
+            margin-bottom: 30px;
+        }
+
+        .cdb5-item-text {
+            font-size: 18px;
+        }
+    }
+    
+    @media screen and (max-width: 1250px) {
+        .cdb5-box-overlay {
+            gap: 30px;
+        }
+        
+        .cdb5-box-layer {
+            padding-left: 20px;
+        }
+
+        .cdb5-box-content {
+            padding-top: 30px;
+        }
+
+        .cdb5-box-overlay {
+            left: 3%;
+        }
+
+        .cdb5-box-heading {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .cdb5-box-layer-content {
+            font-size: 16px;
+        }
+
+        .cdb5-item-number {
+            font-size: 14px;
+        }
+
+        .cdb5-product-list {
+            gap: 6px;
+        }
+
+        .cdb5-product-item {
+            line-height: 1.4;
+        }
+
+        .cdb5-item-text {
+            max-width: 400px;
+            font-size: 14px;
+        }
+    }
+
+    /* ==================== 移动端 (≤768px) ==================== */
+    @media screen and (max-width: 768px) {
+        /* 基础 */
+        .cdb5-section {
+            padding: {{ section.settings.padding_top | divided_by: 2 }}px 0 {{ section.settings.padding_bottom | divided_by: 2 }}px;
+        }
+
+        .cdb5-swiper .swiper-slide {
+            background-color: #f0eeed;
+            {% comment %} height: 572px; {% endcomment %}
+        }
+
+        /* Box Slide 移动端 */
+        .cdb5-box-content {
+            min-height: 550px;
+            padding: 40px 30px;
+            align-items: flex-start;
+        }
+
+        .cdb5-box-bg-desktop {
+            display: none;
+        }
+
+        .cdb5-box-bg-mobile {
+            display: block;
+        }
+
+        .cdb5-box-overlay {
+            gap: 25px;
+            max-width: 100%;
+            left: 0;
+        }
+
+        .cdb5-box-layer {
+            padding-left: 18px;
+        }
+
+        .cdb5-box-layer::before {
+            top: 4px;
+        }
+
+        .cdb5-box-heading {
+            margin-bottom: clamp(16px, 3vw, 45px);
+        }
+
+        .cdb5-box-layer-content {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .cdb5-product-list {
+            gap: 2px;
+        }
+
+        .cdb5-product-item {
+            gap: 3px;
+            width: auto;
+        }
+
+        .cdb5-item-number {
+            font-size: 8px;
+            min-width: 8px;
+        }
+
+        .cdb5-item-multiply {
+            font-size: 8px;
+            margin-top: 0;
+        }
+
+        .cdb5-item-text {
+            font-size: 10px;
+            margin-left: 4px;
+            margin-top: -2px;
+            padding-left: 0;
+        }
+
+        /* Product Slide 移动端 */
+        .cdb5-product-slide {
+            margin: 0;
+        }
+
+        .cdb5-product-container {
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 0;
+        }
+
+        .cdb5-product-img-wrap {
+            width: 100%;
+        }
+
+        .cdb5-product-img-pc {
+            display: none;
+        }
+
+        .cdb5-product-img-mobile {
+            display: block;
+            width: 100%;
+        }
+
+        .cdb5-product-content-wrap {
+            margin: 0;
+            width: 100%;
+        }
+
+        .cdb5-product-content {
+            padding: 20px 20px 40px;
+            {% comment %} width: auto; {% endcomment %}
+        }
+
+        .cdb5-product-content-margin {
+            margin: 0 20px;
+        }
+
+        .cdb5-product-title {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .cdb5-product-size {
+            font-size: 10px;
+        }
+
+        .cdb5-product-subtitle {
+            font-size: 8px;
+            margin-bottom: 20px;
+        }
+
+        .cdb5-product-data-wrap {
+            margin-top: 0;
+            line-height: 1.2;
+        }
+
+        .cdb5-product-desc {
+            font-size: 12px;
+        }
+
+        /* 导航按钮隐藏 */
+        .cdb5-swiper-{{ section.id }} .cdb5-nav-prev,
+        .cdb5-swiper-{{ section.id }} .cdb5-nav-next {
+            display: none;
+        }
+
+        /* 滚动条 */
+        .cdb5-swiper-{{ section.id }} .cdb5-scrollbar {
+            width: 80px;
+            bottom: 0;
+            height: 1px;
+            margin-top: 20px;
+        }
+    }
+
+    /* ==================== 移动端极小屏 ==================== */
+    @media screen and (max-width: 500px) {
+        .cdb5-product-desc {
+            font-size: 12px;
+        }
+    }
+
+    @media screen and (max-width: 425px) {
+        .cdb5-product-desc {
+            font-size: 10px;
+        }
+    }
+
+    @media screen and (max-width: 357px) {
+        .cdb5-product-desc {
+            font-size: 8px;
+        }
+    }
+</style>
+
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+<script>
+    (function() {
+        function initSwiper() {
+            if (typeof Swiper === 'undefined') {
+                setTimeout(initSwiper, 100);
+                return;
+            }
+
+            const swiperEl = document.querySelector('.cdb5-swiper-{{ section.id }}');
+            if (!swiperEl) return;
+
+            if (swiperEl.swiper) {
+                swiperEl.swiper.destroy(true, true);
+            }
+
+            const swiper = new Swiper(swiperEl, {
+                slidesPerView: 1,
+                spaceBetween: 0,
+                loop: {{ section.settings.enable_loop | json }}, 
+                speed: 800,
+                allowTouchMove: true,
+                {% if section.settings.enable_autoplay %}
+                autoplay: {
+                    delay: {{ section.settings.autoplay_delay | times: 1000 }},
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                },
+                {% else %}
+                autoplay: false,
+                {% endif %}
+                navigation: {
+                    nextEl: '.cdb5-swiper-{{ section.id }} .cdb5-nav-next',
+                    prevEl: '.cdb5-swiper-{{ section.id }} .cdb5-nav-next',
+                },
+                scrollbar: {
+                    el: '.cdb5-scrollbar-{{ section.id }}',
+                    draggable: true,
+                    dragSize: 'auto',
+                },
+                keyboard: {
+                    enabled: true,
+                },
+                a11y: {
+                    enabled: true,
+                }
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initSwiper);
+        } else {
+            initSwiper();
+        }
+    })();
+</script>
+
+{% schema %}
+{
+  "name": "custom-detail-block-5",
+  "class": "section-cdb5",
+  "settings": [
+    {
+      "type": "header",
+      "content": "颜色设置"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "背景颜色",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "文字颜色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "强调色（边框/滚动条）",
+      "default": "#656565"
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "label": "顶部间距",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "label": "底部间距",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "轮播设置"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_autoplay",
+      "label": "启用自动播放",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_delay",
+      "min": 3,
+      "max": 10,
+      "step": 1,
+      "unit": "秒",
+      "label": "自动播放间隔",
+      "default": 5
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_loop",
+      "label": "启用循环播放",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_navigation",
+      "label": "显示左右箭头",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_pagination",
+      "label": "显示滚动条",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "gift_box_slide",
+      "name": "礼盒布局 (Box Slide)",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "背景图片+文字布局（PC和移动端可分别设置背景图）"
+        },
+        {
+          "type": "header",
+          "content": "PC端背景图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_desktop",
+          "label": "PC端背景图",
+          "info": "推荐尺寸: 1920x800px 或更大"
+        },
+        {
+          "type": "header",
+          "content": "移动端背景图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "移动端背景图",
+          "info": "推荐尺寸: 750x1000px 或更大"
+        },
+        {
+          "type": "header",
+          "content": "顶层内容"
+        },
+        {
+          "type": "text",
+          "id": "top_layer_title",
+          "label": "顶层标题",
+          "default": "Top Layer — Deodorant Set"
+        },
+        {
+          "type": "richtext",
+          "id": "top_layer_items",
+          "label": "顶层内容",
+          "info": "每行格式: 数量 × 产品名称",
+          "default": "<p>1 × Deodorant Cream</p><p>4 × Mini Deodorant Balms — Rose Freesia Oud, Ocean Breeze, Comfy Woody & Sweet Jam Jasmine</p>"
+        },
+        {
+          "type": "header",
+          "content": "底层内容"
+        },
+        {
+          "type": "text",
+          "id": "bottom_layer_title",
+          "label": "底层标题",
+          "default": "Bottom Layer — Bath & Body Set"
+        },
+        {
+          "type": "richtext",
+          "id": "bottom_layer_items",
+          "label": "底层内容",
+          "info": "每行格式: 数量 × 产品名称",
+          "default": "<p>1 × Body Wash · Refined Edition</p><p>1 × Hand Lotion</p><p>1 × Cloud-Soft Bath Sponge</p>"
+        }
+      ]
+    },
+    {
+      "type": "product_slide",
+      "name": "产品介绍 (Product Slide)",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "图片+文字分栏布局"
+        },
+        {
+          "type": "header",
+          "content": "PC端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_pc",
+          "label": "电脑端图片"
+        },
+        {
+          "type": "header",
+          "content": "移动端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "手机端图片"
+        },
+        {
+          "type": "header",
+          "content": "产品信息"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "标题",
+          "default": "Mini Deodorant Balm*4"
+        },
+        {
+          "type": "text",
+          "id": "size",
+          "label": "规格",
+          "default": "(50ml)"
+        },
+        {
+          "type": "text",
+          "id": "subTitle",
+          "label": "副标题",
+          "default": "Rose Freesia Oud, Ocean Breeze, Comfy Woody & Sweet Jam Jasmine"
+        },
+        {
+          "type": "text",
+          "id": "txt",
+          "label": "描述文本",
+          "default": "72-hour freshness. No aluminum, baking soda, or parabens."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-detail-block-5",
+      "blocks": [
+        {
+          "type": "gift_box_slide"
+        },
+        {
+          "type": "product_slide"
+        },
+        {
+          "type": "product_slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

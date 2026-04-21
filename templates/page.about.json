@@ -1,0 +1,115 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "template--page",
+      "blocks": {
+        "image_picker_agaATe": {
+          "type": "image_picker",
+          "settings": {
+            "sidebar_image": "shopify://shop_images/20240201-180633_copy.jpg",
+            "image_title": "",
+            "image_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_agaATe"
+      ],
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "full-width"
+      }
+    },
+    "collage_builder_F634Uz": {
+      "type": "collage-builder",
+      "blocks": {
+        "image_mHfBxY": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/20240131-153842.jpg",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-top md-min-justify-left",
+            "mobile_position": "md-max-align-top md-max-justify-left",
+            "text_color": "#262428",
+            "button_color": "#E6E5E7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        },
+        "image_GLCfgn": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/pexels-ron-lach-10188005_copy.jpg",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-bottom md-min-justify-right",
+            "mobile_position": "md-max-align-bottom md-max-justify-right",
+            "text_color": "#262428",
+            "button_color": "#E6E5E7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        },
+        "image_PgcwPC": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/20240201-181159_copy.jpg",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-bottom md-min-justify-right",
+            "mobile_position": "md-max-align-bottom md-max-justify-right",
+            "text_color": "#262428",
+            "button_color": "#E6E5E7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "image_mHfBxY",
+        "image_GLCfgn",
+        "image_PgcwPC"
+      ],
+      "settings": {
+        "color_scheme": "white",
+        "title": "",
+        "description": "",
+        "remove_spacing": false,
+        "section_width": "content",
+        "width_1": "3",
+        "height_1": "3",
+        "width_2": "3",
+        "height_2": "3",
+        "width_3": "3",
+        "height_3": "3",
+        "width_4": "2",
+        "height_4": "2",
+        "width_5": "2",
+        "height_5": "2",
+        "width_6": "1",
+        "height_6": "6",
+        "block_alignment": "center"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collage_builder_F634Uz"
+  ]
+}

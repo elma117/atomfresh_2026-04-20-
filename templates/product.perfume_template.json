@@ -1,0 +1,615 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h1",
+            "margin_bottom": 10
+          }
+        },
+        "product_sub_title_YkwUJR": {
+          "type": "product_subTitle",
+          "settings": {
+            "label": "Jasmine, Dark Plum, Vanilla Flower"
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Pure & effective freshness for all skin types",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "seal_subscriptions_subscription_widget_8VHdwd": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "product_label_value_3R4WDJ": {
+          "type": "product_label_value",
+          "settings": {
+            "perfume_name": "Zesty Citrus Sage",
+            "top_notes": "Blackberry, Fruity",
+            "middle_notes": "Freesia, Rose",
+            "base_notes": "Musk, Wood, Amber"
+          }
+        },
+        "product_label_value_3TpxDR": {
+          "type": "product_label_value",
+          "settings": {
+            "perfume_name": "Rose Freesia Oud",
+            "top_notes": "Blackberry, Fruity",
+            "middle_notes": "Freesia, Rose",
+            "base_notes": "Musk, Wood, Amber"
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Turn your routine into a head-to-toe ritual.<br/>Start with the Natural Body Wash to cleanse, nourish, and leave skin soft and refreshed. Glide on the Natural Deodorant Balm for up to 72 hours of confident freshness. Finish with the Ultimate Age-Defying Hand Lotion for hydrated, smooth, and firm hands.<br/>Every use is a sensory ritual, keeping you fresh, cared-for, and confident from head to toe.</p><p><br/>WARNING: </p><p>For external use only. Avoid broken skin. Patch test recommended. Discontinue if irritation occurs.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Body Wash</strong><br/>Rose Fressia Oud - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Helianthus Annuus (Sunflower) Seed Oil, Lithospermum Erythrorhizon Extract, Lactobacillus Ferment Lysate, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Red No. 33</p><p>Ocean Breeze - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Guaiazulene</p><p>Comfy Woody - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Sweet Jam Jasmine - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel<br/></p><p><strong>Hand Lotion</strong><br/>Water, Propanediol, Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Glyceryl Stearate Citrate, Butyrospermum Parkii (Shea) Butter, Niacinamide, Hydrogenated Palm Kernel Oil, Hydrogenated Rapeseed Alcohol, Lauroyl Lysine, Saccharide Isomerate, Dipalmitoyl Hydroxyproline, Ceramide Np, Ceramide Ns/Ceramide Ng, Ceramide Ap, Phytosphin Gosine, Jojoba Esters, Alpha-Glucan Oligosaccharide, Beta-Glucan, Vitamin E Cholesterol, Hydroxyacetophenone, Butylene Glycol, Pentylene Glycol, Inulin, Sucrose, Xanthan Gum, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hectorite, Microcrystalline Cellulose, Fragrance, Isononyl Isononanoate, Lactose, Sodium Lauroyl Lactylate, Hydroxyphenyl Propamidobenzoic Acid, Caprylhydroxamic Acid, Glyceryl Caprylate, Caprylyl Glucoside, Hydroxypropyl Methylcellulose, Dimethylmethoxy Chromanol, Iron Oxide<br/><br/><strong>Deodorant Balm</strong><br/>Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Tapioca Starch, Triethyl Citrate, Hydrogenated Palm Kernel Oil, Helianthus Annuus (Sunflower) Seed Wax, Trihydroxystearin, Cetearyl Alcohol, Hydrogenated Castor Oil, Fragrance, Polyglyceryl-10 Decaisostearate, Polycitronellol, Hydroxystearic Acid, Pentylene Glycol, Ethylhexylglycerin, Silica, Undecylenoyl Glycine, Jojoba Esters, Zinc Oxide, Bisabolol, Brassica Campestris (Rapeseed) Sterols, Ceramide Ns/Ceramide Ng, Tocopherol, Avena Sativa (Oat) Bran Extract, 4-T-Butylcyclohexanol, Glyceryl Caprylate, Isononyl Isononanoate, Stearic Acid, Capryloyl Glycine, Stearyl Glycyrrhetinate, Olea Europaea (Olive) Fruit Oil, Ricinus Communis (Castor) Seed Oil, Dimethylmethoxy Chromanol, Zingiber Officinale (Ginger) Root ExtractCoco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Tapioca Starch, Triethyl Citrate, Hydrogenated Palm Kernel Oil, Helianthus Annuus (Sunflower) Seed Wax, Trihydroxystearin, Cetearyl Alcohol, Hydrogenated Castor Oil, Fragrance, Polyglyceryl-10 Decaisostearate, Polycitronellol, Hydroxystearic Acid, Pentylene Glycol, Ethylhexylglycerin, Silica, Undecylenoyl Glycine, Jojoba Esters, Zinc Oxide, Bisabolol, Brassica Campestris (Rapeseed) Sterols, Ceramide Ns/Ceramide Ng, Tocopherol, Avena Sativa (Oat) Bran Extract, 4-T-Butylcyclohexanol, Glyceryl Caprylate, Isononyl Isononanoate, Stearic Acid, Capryloyl Glycine, Stearyl Glycyrrhetinate, Olea Europaea (Olive) Fruit Oil, Ricinus Communis (Castor) Seed Oil, Dimethylmethoxy Chromanol, Zingiber Officinale (Ginger) Root Extract</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Body Wash：</strong><br/><strong>Soapberry Extract</strong> — Gently cleanses without stripping skin of moisture.<br/><strong>Argan Oil</strong> — Nourishes and softens to support smooth, supple skin.<br/><strong>Oat Extract </strong>— Helps soothe and comfort sensitive or stressed skin.<br/><strong>Vitamin E </strong>— Antioxidant that supports the skin barrier.<br/><br/><strong>Hand Lotion:</strong><br/><strong>Niacinamide (Vitamin B3) </strong>— smooths fine lines and evens tone.<br/><strong>Firming Peptides</strong> — lift and firm delicate skin.<br/><strong>Triple Ceramides</strong> — hydrate and reinforce the barrier.<br/><strong>Botanical Antioxidants </strong>— shield and calm skin.<br/><br/><strong>Deodorant Balm:</strong><br/><strong>Jojoba Esters</strong> — nourish and soften skin.<br/><strong>Licorice Extract </strong>— keeps underarms calm and comfortable.<br/><strong>Antioxidants</strong> — defend against environmental stress.<br/></p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_ArFmMk": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Complete Your Ritual",
+            "cross_sell_product_1": "ultimate-body-care-bundle",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon2_PAkLEg": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_cbL8KE": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_jx449g": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_cQVQjx": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "product_sub_title_YkwUJR",
+        "text_with_icon_CFhbJn",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_8VHdwd",
+        "quantity",
+        "text_with_icon_B7Ckxx",
+        "buy_buttons",
+        "product_label_value_3R4WDJ",
+        "product_label_value_3TpxDR",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "collapsible_tab_cUgrQB",
+        "cross_sells_ArFmMk",
+        "text_with_icon_4GYaMW",
+        "text_with_icon2_PAkLEg",
+        "text_with_icon2_cbL8KE",
+        "text_with_icon2_jx449g",
+        "text_with_icon2_cQVQjx",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "below",
+        "enable_video_loop": false,
+        "star_and_title": true,
+        "main_image_radius": true,
+        "show_row": false,
+        "app_margin_bottom": 0,
+        "desc_1": ">95% Natural Origin",
+        "desc_2": "Sulphate & CAPB Free",
+        "desc_3": "Luxurious Scent",
+        "desc_4": "Barrier Care Formula"
+      }
+    },
+    "custom_perfume_swiper_TqJapg": {
+      "type": "custom-perfume-swiper",
+      "blocks": {
+        "text_UQbMYD": {
+          "type": "text",
+          "settings": {
+            "perfume_name": "Zesty Citrus Sage",
+            "image": "shopify://shop_images/20260331-190836.jpg",
+            "image_content_pc": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "image_content_phone": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "top_notes": "Blackberry<br>Fruity",
+            "middle_notes": "Blackberry<br>Fruity",
+            "base_notes": "Blackberry<br>Fruity"
+          }
+        },
+        "text_XBnAbE": {
+          "type": "text",
+          "settings": {
+            "perfume_name": "Rose Freesia Oud",
+            "image": "shopify://shop_images/2026-03-31-perfume-bg_1.jpg",
+            "image_content_pc": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "image_content_phone": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "top_notes": "Blackberry<br>Fruity",
+            "middle_notes": "Blackberry<br>Fruity",
+            "base_notes": "Blackberry<br>Fruity"
+          }
+        },
+        "text_Awrc3C": {
+          "type": "text",
+          "settings": {
+            "perfume_name": "Ocean Breeze",
+            "image": "shopify://shop_images/2026-03-31-perfume-bg_4.jpg",
+            "image_content_pc": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "image_content_phone": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "top_notes": "Blackberry<br>Fruity",
+            "middle_notes": "Blackberry<br>Fruity",
+            "base_notes": "Blackberry<br>Fruity"
+          }
+        },
+        "text_gyXA69": {
+          "type": "text",
+          "settings": {
+            "perfume_name": "Comfy Woody",
+            "image": "shopify://shop_images/20260415-140246.jpg",
+            "image_content_pc": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "image_content_phone": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "top_notes": "Blackberry<br>Fruity",
+            "middle_notes": "Blackberry<br>Fruity",
+            "base_notes": "Blackberry<br>Fruity"
+          }
+        },
+        "text_bkMMUQ": {
+          "type": "text",
+          "settings": {
+            "perfume_name": "Sweet Jam Jasmine",
+            "image": "shopify://shop_images/20260415-140251.jpg",
+            "image_content_pc": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "image_content_phone": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity.",
+            "top_notes": "Blackberry<br>Fruity",
+            "middle_notes": "Blackberry<br>Fruity",
+            "base_notes": "Blackberry<br>Fruity"
+          }
+        }
+      },
+      "block_order": [
+        "text_UQbMYD",
+        "text_XBnAbE",
+        "text_Awrc3C",
+        "text_gyXA69",
+        "text_bkMMUQ"
+      ],
+      "name": "custom-perfume-swiper",
+      "settings": {}
+    },
+    "custom_detail_module_1_FTegLr": {
+      "type": "custom-detail-module_1",
+      "blocks": {
+        "list_item_y4HVRW": {
+          "type": "list_item",
+          "settings": {
+            "tag_name": "Zesty Citrus Sage",
+            "image_content": "Zesty Citrus Sage",
+            "image_content_desc": "Paired with Rose Freesia Oud Deo Balm ——\n deeper floral warmth.",
+            "image_pc": "shopify://shop_images/perfume-bg-20260331_5.jpg",
+            "image_desktop": "shopify://shop_images/perfume-bg-20260331_5.jpg",
+            "product": "natural-deodorant-balm"
+          }
+        },
+        "list_item_3YrnBx": {
+          "type": "list_item",
+          "settings": {
+            "tag_name": "Rose Freesia Oud",
+            "image_content": "Rose Freesia Oud",
+            "image_content_desc": "Paired with Rose Freesia Oud Deo Balm ——\n deeper floral warmth.",
+            "image_pc": "shopify://shop_images/perfume-bg-20260331_1.jpg",
+            "image_desktop": "shopify://shop_images/perfume-bg-20260331_1.jpg",
+            "product": "natural-deodorant-balm"
+          }
+        },
+        "list_item_TrJQqW": {
+          "type": "list_item",
+          "settings": {
+            "tag_name": "Ocean Breeze",
+            "image_content": "Ocean Breeze",
+            "image_content_desc": "Paired with Rose Freesia Oud Deo Balm ——\n deeper floral warmth.",
+            "image_pc": "shopify://shop_images/perfume-bg-20260331_2.jpg",
+            "image_desktop": "shopify://shop_images/perfume-bg-20260331_2.jpg",
+            "product": "natural-deodorant-balm"
+          }
+        },
+        "list_item_U6Ub3Q": {
+          "type": "list_item",
+          "settings": {
+            "tag_name": "Comfy Woody",
+            "image_content": "Comfy Woody",
+            "image_content_desc": "Paired with Rose Freesia Oud Deo Balm ——\n deeper floral warmth.",
+            "image_pc": "shopify://shop_images/20260415-143833.jpg",
+            "image_desktop": "shopify://shop_images/20260415-143833.jpg",
+            "product": "natural-deodorant-balm"
+          }
+        },
+        "list_item_wNjzTQ": {
+          "type": "list_item",
+          "settings": {
+            "tag_name": "Sweet Jam Jasmine",
+            "image_content": "Sweet Jam Jasmine",
+            "image_content_desc": "Paired with Rose Freesia Oud Deo Balm ——\n deeper floral warmth.",
+            "image_pc": "shopify://shop_images/perfume-bg-20260331_4.jpg",
+            "image_desktop": "shopify://shop_images/perfume-bg-20260331_4.jpg",
+            "product": "natural-deodorant-balm"
+          }
+        }
+      },
+      "block_order": [
+        "list_item_y4HVRW",
+        "list_item_3YrnBx",
+        "list_item_TrJQqW",
+        "list_item_U6Ub3Q",
+        "list_item_wNjzTQ"
+      ],
+      "name": "custom-detail-module_1",
+      "settings": {
+        "title": "Scent Paring",
+        "subTitle": "Pair your Eau de Parfum with an Atom Fresh deodorant to create a scent that lasts from morning to night."
+      }
+    },
+    "custom_detail_module_7_hhAhjr": {
+      "type": "custom-detail-module_7",
+      "blocks": {
+        "image_picker_cfAa9c": {
+          "type": "image_picker",
+          "settings": {
+            "item_title": "Complimentary Samples",
+            "item_txt": "All purchases $50 and over receive free samples of our signature scents at checkout.",
+            "item_txt_strong": "Shop Now",
+            "image": "shopify://shop_images/20260326-145035.png"
+          }
+        },
+        "image_picker_Wcxgim": {
+          "type": "image_picker",
+          "settings": {
+            "item_title": "Give $20,Get $2",
+            "item_txt": "Earn200points for each successful friend referral when you share your VIP link as a loyalty member.",
+            "item_txt_strong": "Join Now",
+            "image": "shopify://shop_images/20260326-145041.png"
+          }
+        },
+        "image_picker_3wqVpn": {
+          "type": "image_picker",
+          "settings": {
+            "item_title": "Take Our Quiz",
+            "item_txt": "Find the fragrance best suited for you, or to gift to a friend. Take the quiz.",
+            "item_txt_strong": "",
+            "image": "shopify://shop_images/20260326-145044.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_cfAa9c",
+        "image_picker_Wcxgim",
+        "image_picker_3wqVpn"
+      ],
+      "name": "custom-detail-module_7",
+      "settings": {
+        "title": "Complimentary"
+      }
+    },
+    "custom_recommend_D3tPHJ": {
+      "type": "custom-recommend",
+      "name": "custom-recommend",
+      "settings": {
+        "title": "You May Also Like",
+        "richtext": "",
+        "collection": "bestsellers"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Why AtomFresh is perfect for active women?",
+            "text": "<p>A: Best choice for women's outdoor sports with protection against odor, heat, sweat and chafing. It is so skin friendly that can be used on women's private parts.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the deodorant stain clothes? How should it be cleaned?",
+            "text": "<p>A: If you use an excessive amount, it may stain the clothes under the armpits. Rub gently with water and soap, and it will be washed off very easily. To achieve an even and uniform application of the product, you may also massage gently with your fingertips to create a smoother coating after applying the deodorant.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is AtomFresh deodorant clinically-proven and dermatologically-tested?",
+            "text": "<p>A: Yes! AtomFresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle. <a href=\"https://cdn.shopify.com/s/files/1/0752/5036/8823/files/Skin_Test_Report.pdf\" title=\"Determination of Cutaneous Tolerance and Sensitization on Healthy Participants by Human Repeat Insult Patch Test (HRIPT)\"><strong>View the verification report.</strong></a></p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your products suitable for sensitive skin?",
+            "text": "<p>A: Our aluminum-free, baking-soda free, paraben-free deodorants are gentle and suitable for all skin types. For hypersensitive skin, please check out our no fragrance option or consult a specialist. Please feel free to contact our team if you have any doubt.</p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on my whole body? Underarm, under breasts and private areas?",
+            "text": "<p>A: Think pits, underboobs, belly buttons, tummy folds, butt cracks, thigh creases, vulvas, balls, and feet!</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can AtomFresh combat odor and chafing?",
+            "text": "<p>A: Yes! AtomFresh deodorants are designed to get rid of odor and reduce chafing. Atom Fresh deodorant boasts a uniquely moisturizing texture that forms a delicate protective layer on the surface of your skin. This barrier significantly reduces the friction typically experienced during direct skin contact, especially during exercise or activities that may cause rubbing of body parts. Upon applying Atom Fresh deodorant, the initially tacky and moist feel gives way after a few minutes to a protective film that synergizes well with perspiration. This reduction in direct skin-on-skin friction not only minimizes the discomfort or risk of friction-related issues (such as abrasion or swelling) but also effectively neutralizes body odor for enduring freshness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "205864159402012316": {
+      "type": "apps",
+      "blocks": {
+        "0925b439-75de-45ba-80d6-05c879f263a7": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0925b439-75de-45ba-80d6-05c879f263a7"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17579291059b575910": {
+      "type": "apps",
+      "blocks": {
+        "seal_subscriptions_subscription_widget_G9mURN": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "seal_subscriptions_subscription_widget_G9mURN"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "custom_perfume_swiper_TqJapg",
+    "custom_detail_module_1_FTegLr",
+    "custom_detail_module_7_hhAhjr",
+    "custom_recommend_D3tPHJ",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "205864159402012316",
+    "17579291059b575910"
+  ]
+}

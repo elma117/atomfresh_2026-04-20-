@@ -1,0 +1,475 @@
+<style>
+    .perfume-swiper-wrap {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        {% if section.settings.image %}
+        background-image: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 0%),url({{ section.settings.image | img_url: 'master'}});
+        {% endif %}
+        background-color: transparent;
+        background-position: 50%;
+        background-size: cover;
+        margin: 120px auto 60px;
+        font-style: oblique;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+  .perfume-swiper-wrap .swiper-wrapper {
+      width: 100%;
+      height: 68vh;
+  }
+    .perfume-swiper-wrap .swiper {
+        /* 阻止滚动传播到父元素 */
+        overscroll-behavior-y: contain; 
+        /* 确保触摸操作不会引起不必要的系统行为 */
+        touch-action: pan-y; 
+        {% comment %} overscroll-behavior: auto; /* 允许滚动链传播给父元素 */ {% endcomment %}
+    }
+
+  .perfume-swiper-wrap .swiper-slide {
+      height: 100%;
+      display: flex;
+      color: #FFFFFF;
+  }
+
+  .perfume-swiper-wrap .label,.value {
+      width: 50%;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+  }
+
+  .perfume-swiper-wrap .label {
+      font-size: 30px;
+  }
+
+  .perfume-swiper-wrap .value {
+      font-size: 28px;
+  }
+
+  .perfume-swiper-wrap p {
+      margin: 4px 0;
+  }
+
+  .perfume-swiper-wrap .swiper-scrollbar{
+      display: block;
+      width: 2px;
+      margin: 0 auto;
+      position: absolute;
+      top: 45%;
+      right: 10px;
+      height: 100px;
+      z-index: 10;
+      background-color: rgba(255, 255, 255, 0.3);
+  }
+
+  /* 自定义滚动条的样式 */
+  .perfume-swiper-wrap .swiper-scrollbar-drag {
+      background-color: #FFFFFF;  /* 滚动条的拖动部分的颜色 */
+      border-radius: 4px;  /* 滚动条的圆角 */
+      width:100% !important;
+      opacity: 1;
+  }
+
+  .perfume-swiper-wrap .perfume-desc {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    color: #FFFFFF;
+    font-size: 26px;
+    padding: 60px 60px 100px;
+    background: rgba(0, 0, 0, 0.3);
+  }
+
+    .perfume-desc-content_pc {
+        display: block;
+    }
+
+    .perfume-desc-content_phone {
+        display: none;
+    }
+    
+  @media only screen and (max-width: 1600px) {
+      .perfume-swiper-wrap .label {
+          font-size: 24px;
+      }
+
+      .perfume-swiper-wrap .value {
+          font-size: 22px;
+      }
+
+      .perfume-swiper-wrap .perfume-desc {
+          font-size: 20px;
+          padding: 40px 40px 80px;
+      }
+  }
+
+  @media only screen and (max-width: 760px) {
+    
+      .perfume-swiper-wrap {
+          height: 70vh;
+      }
+
+      .perfume-swiper-wrap .swiper-wrapper {
+        height: 45vh;
+      }
+    
+      .perfume-swiper-wrap .label {
+          font-size: 16px;
+      }
+
+      .perfume-swiper-wrap .value {
+          font-size: 13px;
+      }
+
+      .perfume-swiper-wrap .perfume-desc {
+          font-size: 13px;
+          padding: 20px 20px 40px;
+      }
+
+        .perfume-swiper-wrap .swiper-slide {
+            padding: 20px 30px;
+        }
+        
+        .perfume-swiper-wrap .label,.value {
+            padding: 0px;
+        }
+
+        .perfume-desc-content_pc {
+            display: none;
+        }
+
+        .perfume-desc-content_phone {
+            display: block;
+        }
+    }
+
+    @media only screen and (max-width: 440px) {
+        .perfume-swiper-wrap .swiper-slide {
+            padding: 16px 20px;
+        }
+
+        .perfume-swiper-wrap .perfume-desc {
+            font-size: 10px;
+        }
+    }
+</style>
+
+<div>
+  {% for block in section.blocks %}
+  <div class="perfume-swiper-wrap" data-name="{{ block.settings.perfume_name }}" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 0%),url({{ block.settings.image | img_url: 'master'}});">
+    <div class="swiper swiper-container-{{ forloop.index0 }}-{{ section.id }}">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <div class="label">Top Notes</div>
+            <div class="value">
+              {{ block.settings.top_notes }}
+            </div>
+        </div>
+        <div class="swiper-slide">
+            <div class="label">Middle Notes</div>
+            <div class="value">
+              {{ block.settings.middle_notes }}
+            </div>
+        </div>
+        <div class="swiper-slide">
+            <div class="label">Base Notes</div>
+            <div class="value">
+              {{ block.settings.base_notes }}
+            </div>
+        </div>
+      </div>
+    </div>
+    <div class="swiper-scrollbar swiper-scrollbar-{{ forloop.index0 }}"></div>
+    <div class="perfume-desc">
+      <div class="perfume-desc-content">
+          <div class="perfume-desc-content_pc">{{ block.settings.image_content_pc }}</div>
+          <div class="perfume-desc-content_phone">{{ block.settings.image_content_phone }}</div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+<script>
+  const list = Array.from(document.querySelectorAll('.perfume-swiper-wrap'));
+  console.log('list',list)
+  if(list.length) {
+    for(let i=0;i<list.length;i++) {
+      console.log('----',i);
+      // 初始化 Swiper
+      var swiper = new Swiper('.swiper-container-'+i+'-{{ section.id }}', {
+        direction: 'vertical',
+        slidesPerView: 1,
+        spaceBetween: 0,
+        loop: false,
+        speed: 600,
+        scrollbar: {
+          el: '.swiper-scrollbar-'+i,
+          hide: false,
+          draggable: true,
+          dragSize: 'auto',
+          dragRatio: 0.5,
+        },
+        // 鼠标滚轮配置
+        mousewheel: {
+          enabled: true,
+          releaseOnEdges: true, // 核心配置：到达边缘后释放页面滚动
+          sensitivity: 1,      // 降低灵敏度，防止轻微滚动就触发页面滚动
+        },
+        // 2. 触摸滑动配置（移动端核心）
+        touchReleaseOnEdges: true, // 核心：触摸到边缘时释放滑动给页面
+        iOSEdgeSwipeThreshold: 50, // 可选：增加 iOS 边缘滑动的灵敏度
+
+        resistanceRatio: 0,
+        longSwipes: false,   // 快速滑动即可切换，不等待长距离滑动
+
+        // 增加阻尼感或防止误触
+        edgeSwipeDetection: true,
+        edgeSwipeThreshold: 20,
+
+        // 关键逻辑：监听滑动边缘，手动处理
+        on: {
+            reachBeginning: function() {
+                // 到达第一张时，可以在这里做一些处理，或者稍微延迟释放
+                console.log('Reach top');
+            },
+            reachEnd: function() {
+                // 到达最后一张
+                console.log('Reach bottom');
+            }
+        },
+
+        // 3. 增强移动端体验（可选）
+        threshold: 10, // 只有滑动超过 15px 才会触发切换，防止误触导致页面无法滚动
+        breakpoints: {
+          1024: {
+            slidesPerView: 1,
+          },
+          768: {
+            slidesPerView: 1,
+          },
+          480: {
+            slidesPerView: 1,
+          },
+        },
+      }); 
+    }
+  }
+</script>
+
+<script>
+  class ActiveSwatchObserver {
+  constructor() {
+    this.observer = null;
+    this.activeLabel = null;
+    this.list = null; // 存储列表
+    this.init();
+  }
+
+  init() {
+    // 初始获取图片列表
+    this.updateItemList();
+    
+    // 初始获取当前label
+    this.updateActiveLabel();
+
+    // 初始执行图片切换逻辑
+    if (this.activeLabel) {
+      this.handleLabelChange(this.activeLabel);
+    }
+
+    // 设置监听器
+    this.setupObserver();
+  }
+
+  updateItemList() {
+    this.list = Array.from(document.querySelectorAll('.perfume-swiper-wrap'));
+  }
+
+  updateActiveLabel() {
+    const activeElement = document.querySelector('.swatch-element.active');
+    if (activeElement) {
+      const label = activeElement.querySelector('label');
+      this.activeLabel = label ? label.textContent.trim() : null;
+    } else {
+      this.activeLabel = null;
+    }
+  }
+
+  setupObserver() {
+    // 监听整个文档中class的变化
+    this.observer = new MutationObserver((mutations) => {
+      let shouldUpdate = false;
+
+      mutations.forEach((mutation) => {
+        if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+          // 检查是否是swatch元素的class变化
+          if (mutation.target.classList.contains('swatch-element')) {
+            const wasActive = mutation.oldValue && mutation.oldValue.includes('active');
+            const isNowActive = mutation.target.classList.contains('active');
+
+            if (wasActive !== isNowActive) {
+              shouldUpdate = true;
+            }
+          }
+        }
+
+        // 如果是子节点变化（label内容变化）
+        if (mutation.type === 'childList' || mutation.type === 'characterData') {
+          // 检查变化是否发生在active swatch内
+          const activeSwatch = document.querySelector('.swatch-element.active');
+          if (activeSwatch && activeSwatch.contains(mutation.target)) {
+            shouldUpdate = true;
+          }
+        }
+      });
+
+      if (shouldUpdate) {
+        const oldLabel = this.activeLabel;
+        this.updateActiveLabel();
+
+        if (oldLabel !== this.activeLabel) {
+          this.onLabelChange(oldLabel, this.activeLabel);
+        }
+      }
+    });
+
+    // 开始观察
+    this.observer.observe(document.body, {
+      attributes: true,
+      attributeOldValue: true,
+      attributeFilter: ['class'],
+      childList: true,
+      subtree: true,
+      characterData: true,
+    });
+  }
+
+  onLabelChange(oldLabel, newLabel) {
+    // 触发自定义事件
+    this.dispatchChangeEvent({
+      oldLabel,
+      newLabel,
+      timestamp: Date.now(),
+      element: document.querySelector('.swatch-element.active'),
+    });
+
+    // 执行你的业务逻辑
+    this.handleLabelChange(newLabel);
+  }
+
+  handleLabelChange(labelText) {
+    // 确保图片列表是最新的
+    if (!this.list || this.list.length === 0) {
+      this.updateImageList();
+    }
+
+    {% comment %} 隐藏列表 {% endcomment %}
+    this.list.forEach(item => {
+      if(item.dataset.name === labelText) {
+        item.style.display = 'block';
+      }else {
+        item.style.display = 'none';
+      }
+    });
+    
+  }
+
+  dispatchChangeEvent(detail) {
+    const event = new CustomEvent('activeswatch:label:changed', {
+      bubbles: true,
+      detail: detail,
+    });
+    document.dispatchEvent(event);
+  }
+
+  destroy() {
+    if (this.observer) {
+      this.observer.disconnect();
+      {% comment %} console.log('监听器已停止'); {% endcomment %}
+    }
+  }
+}
+
+// 使用示例
+const swatchObserver = new ActiveSwatchObserver();
+
+// 如果需要，你仍然可以监听自定义事件
+{% comment %} document.addEventListener('activeswatch:label:changed', (e) => {
+  console.log('收到active swatch变化事件:', e.detail);
+}); {% endcomment %}
+</script>
+
+{% schema %}
+{
+  "name": "custom-perfume-swiper",
+  "settings": [
+    
+  ],
+  "blocks": [
+    {
+    "type": "text",
+    "name": "text",
+    "settings": [
+      {
+        "type": "text",
+        "id": "perfume_name",
+        "label": "香味名称"
+      },
+      {
+        "type": "header",
+        "content": "图片设置"
+      },
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "图片"
+      },
+      {
+        "type": "textarea",
+        "id": "image_content_pc",
+        "label": "电脑端图片文案",
+        "default": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart,<br>while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity."
+      },
+      {
+        "type": "textarea",
+        "id": "image_content_phone",
+        "label": "移动端图片文案",
+        "default": "Inspired by Japan's ancient Hiba trees and lush temple moss gardens,<br>Hwyl evokes a sense of refuge in nature through potent botanical extracts.<br>The inclusion of Cypress leads to a warm anawoody heart, while notes of Vetiver extract, Frankincense and moss effect an earthy sensuality and longevity."
+      },
+      {
+          "type": "textarea",
+          "id": "top_notes",
+          "label": "前调",
+          "default": "Blackberry<br>Fruity"
+      },
+      {
+          "type": "textarea",
+          "id": "middle_notes",
+          "label": "中调",
+          "default": "Blackberry<br>Fruity"
+      },
+      {
+          "type": "textarea",
+          "id": "base_notes",
+          "label": "后调",
+          "default": "Blackberry<br>Fruity"
+      },
+    ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-perfume-swiper"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,53 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": "div.collection-wrapper.wrapper",
+  "sections": {
+    "collection-header": {
+      "type": "template--collection--header",
+      "blocks": {
+        "collection-image": {
+          "type": "collection_image",
+          "settings": {
+            "collection-image-size": "20vh"
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "collection-image",
+        "title"
+      ],
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "template--collection",
+      "settings": {
+        "products-per-page": 4,
+        "desktop-products-per-row": 3,
+        "mobile-products-per-row": "2",
+        "pagination_options": "pagination_infinite_scrolling",
+        "desktop_position": "sidebar",
+        "enable_collection_title": false,
+        "enable_collection_description": true,
+        "enable_filtering": false,
+        "enable_sorting": false
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "product-grid"
+  ]
+}

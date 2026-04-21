@@ -1,0 +1,91 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_574516646647956592": {
+      "settings": {
+        "checksum": "cae2e5edc680406e81b26b343247e45eec758859852ca14695ffca60f4296add_1_1_1_0__1",
+        "ggJq2H5lyZc_text": "FAQ",
+        "section_preload": "true"
+      },
+      "type": "gp-section-574516646647956592"
+    },
+    "gp_section_574516646648022128": {
+      "settings": {
+        "checksum": "d46f3d68b35268952a77965b1a99f6bc97ed0afe764ed6e76e7d8e1e0de53f67_1_1_1_0__1",
+        "gg015j5BVQt_text": "<p>A: They’re designed for different needs: the Balm is quick and lightweight for on-the-go use; &nbsp;the Cream is richer and extra caring for sensitive underarms. &nbsp;Both offer long-lasting odor protection.</p>",
+        "gg1weCvnsXE_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Does the deodorant balm actually last in heat or workouts?</strong></span></p>",
+        "gg5Dr-Kiv4w_text": "<p><span style=\"color:#000000;\">PRODUCTS&nbsp;</span></p>",
+        "gg60MUa740V_text": "<p>Q: Can Atom Fresh combat odor and chafing?</p>",
+        "gg8C8jTkjfe_text": "<p>A: Yes! Atom Fresh deodorants are designed to get rid of odor and reduce chafing.&nbsp;Atom Fresh deodorant boasts a uniquely moisturizing texture that forms a delicate protective layer on the surface of your skin. This barrier significantly reduces the friction typically experienced during direct skin contact, especially during exercise or activities that may cause rubbing of body parts. Upon applying Atom Fresh deodorant, the initially tacky and moist feel gives way after a few minutes to a protective film that synergizes well with perspiration. This reduction in direct skin-on-skin friction not only minimizes the discomfort or risk of friction-related issues (such as abrasion or swelling) but also effectively neutralizes body odor for enduring freshness.</p>",
+        "ggEHdIhNJ9y_text": "Deodorant",
+        "ggEJi75MkRa_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>What’s the difference between the balm and a regular deodorant stick?</strong></span></p>",
+        "ggFDKJu1BAv_text": "<p>Q: Do I need both the deodorant balm and cream?</p>",
+        "ggFnlCX5TNU_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:13px;\"><strong>Atomfresh claims to control odor for 72 hours. Is this clinically proven and dermatologically tested?</strong></span></p>",
+        "ggGA7aKXbGN_text": "<p>A: Our aluminum-free, baking-soda free, paraben-free, vegan deodorants are gentle and suitable for all skin types.&nbsp;</p>",
+        "ggGqSvpePD2_text": "<p>Q: Does this&nbsp;melt at high temperature?</p>",
+        "ggHPjbAgA2E_childItem_0": "<p><span style=\"color:#000000;\">Deodorant</span></p>",
+        "ggHPjbAgA2E_childItem_1": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995050749\"><span style=\"color:#A8A8A8;\">Body Lotion</span></a></p>",
+        "ggHPjbAgA2E_childItem_2": "<p><a class=\"ck-link_selected\" href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\" draggable=\"false\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggHi91zOn5B_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>First time here — what should I try?</strong></span></p>",
+        "ggLWdTdYMmV_text": "<p>A: Our water-resistant deodorant can offer you all-day lasting odor control(up to 72 hours) and keep you odor-free even after you are soaked. However, everyone's needs are different, and you can use it in accordance to your own needs.</p>",
+        "ggMBDWQTKTz_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-shipping?_ab=0&amp;key=1752113746505\"><span style=\"color:#B2B2B2;\">SHIPPING</span></a></p>",
+        "ggNfrDd7wp-_text": "<p>Q: Are your products suitable for sensitive skin?</p>",
+        "ggNvvxyETGq_text": "<p>Q: Can men use our natural deodorant?</p>",
+        "ggOayqaIVV2_text": "<p>A: Yes! Atom Fresh deodorants are gentle to apply anywhere externally. <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Think pits, underboobs, belly buttons, tummy folds, butt cracks, thigh creases, vulvas, balls, and feet!</span></p>",
+        "ggRVok6CSXK_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Yes. Both balm sticks and cream jars are leak-proof and TSA-approved sizes.</span></p>",
+        "ggSAQtffDlU_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>What do Atomfresh deodorant scents smell like?</strong></span></p>",
+        "ggT-speNpAI_text": "<p>Q: Will the deodorant stain clothes? How should it be cleaned?</p>",
+        "ggToe1DeCWu_text": "<p>A:&nbsp;Atom Fresh is primarily a deodorant. It's designed to reduce skin friction and neutralize body odor, rather than stopping sweat. Its unique formula creates a protective layer on your skin, making it ideal for active individuals, ensuring comfort and freshness without blocking your sweat glands.</p>",
+        "ggTxXGcUISB_text": "<p>A:&nbsp;<span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Most of our products are derived from natural products, such as coconut, bamboo, etc., and their safety is trust worthy. And our products are formulated without Aluminum, Baking Soda, Phthalates, and Parabens to make them gentle and suitable for all skin types. It can also be used with confidence on allergic skin.</span></p>",
+        "ggUfp5NJcwz_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Are your new deodorants safe? Do they contain phthalates or parabens?</strong></span></p>",
+        "ggV6NlML9fT_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">That’s why I created Atomfresh. After trying countless natural deodorants that couldn’t handle my workouts, I decided to make one that could. Atomfresh is made for everyone—athletes, professionals, urban commuters, or anyone with a busy lifestyle. Whether you’re working out, commuting, or heading to a meeting, it keeps you fresh ALL DAY with no need to reapply. Perfect for intense workouts, long office hours, or social events.&nbsp;</span></p>",
+        "ggYjBSCtcsn_text": "<p>A: If you use an excessive amount, it may stain the clothes under the armpits. Rub gently with water and soap, and it will be washed off very easily. To achieve an even and uniform application of the product, you may also massage gently with your fingertips to create a smoother coating after applying the deodorant.&nbsp;</p>",
+        "ggZ5nCmputP_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Is it travel-friendly?</strong></span></p>",
+        "ggf4DbPOt6Y_text": "<p>Q: Can I use it on my whole body? Underarm, under breasts and private areas?</p>",
+        "gggqtHKxYju_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Our products are non-toxic, aluminum-free, and safe to use while pregnant or breast feeding. Of course, we always recommend consulting your doctor before use</span>.</p>",
+        "ggiLAEWtaZr_text": "<p>A: Our innovative SAC technology makes naturally-derived ingredients extremely effective against body odor. We never use irritants like aluminum, baking soda or parabens.</p>",
+        "gglDwNltVTs_text": "<p>A:&nbsp;Every Atomfresh scent is crafted like a personal mood — blending nature-inspired notes with a touch of everyday elegance.<br><strong>Rose Freesia Oud</strong> – Elegant and refined. Juicy blackberry and fresh freesia meet romantic rose, wrapped in rich oud, warm amber, and soft woods. Feels like walking into a boutique flower shop on a crisp autumn day.</p><p><strong>Ocean Breeze</strong> – Crisp and refreshing. Sea salt and sparkling citrus open into white florals and a whisper of driftwood. Like breathing in the ocean air on a sunny morning by the shore.</p><p><strong>Comfy Woody</strong> – Warm and grounding. Smooth sandalwood and cedar are softened by creamy vanilla and musk. The scent of a freshly brewed coffee in a cozy cabin wrapped in a blanket.</p><p><strong>Sweet Jam Jasmine</strong> – Lush and playful. Ripe berries and candied fruits blend with delicate jasmine petals. Imagine opening a jar of berry preserves on a warm summer afternoon.</p><p><strong>Zesty Citrus Sage </strong>– Fresh and quietly powerful. Bright lime and juicy citrus meet crisp basil and soft iris, grounded by moss and warm amber. Feels like stepping into a quiet garden after rainfall—clean, green, and effortlessly confident.</p>",
+        "gglHNDQhgI-_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Are the scents heavy or artificial?</strong></span></p>",
+        "gglh6Vry5hv_text": "<p>Q: Why Atom Fresh deodorant is gentle and effective at the same time?</p>",
+        "ggluNVuBFeh_text": "<p>A:&nbsp;We recommend storing the deodorant under 95&nbsp;degrees Fahrenheit. Our natural deodorants may soften or melt in case of higher temperature because they are made without synthesized stabilizers. Simply refrigerate to reharden, and allow it to return to room temperature before use.</p>",
+        "ggmDe7lGWko_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Our balm is a natural formula powered by probiotics, designed to neutralize odor without aluminum or baking soda. It feels lightweight, glides on easily, and won’t stain clothes.</span></p>",
+        "ggp3giU4Ysy_text": "<p>Q: Is Atom Fresh a deodorant or an antiperspirant?</p>",
+        "ggpnIC6Sn6Z_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Are your products safe to use during pregnancy?</strong></span></p>",
+        "ggpr1lWdBgg_text": "<p>Q: <span style=\"background-color:rgb(255,255,255);color:rgb(18,18,18);font-size:13px;\"><strong>Other natural deodorants didn't work for me, how is atomfresh different?</strong></span></p>",
+        "ggtQYDCpEwH_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Yes! Rather than neutralizing or covering up odor after it forms, Atomfresh Deodorant blocks odor. Atom Fresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle. </span><a href=\"https://cdn.shopify.com/s/files/1/0752/5036/8823/files/Skin_Test_Report.pdf\"><span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\"><u>View the verification report.</u></span></a></p>",
+        "ggtZcirYZCl_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-order?_ab=0&amp;key=1752113728681\">ORDERS</a></p>",
+        "ggvpbcrgsW0_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Not at all. &nbsp;Atomfresh scents are inspired by niche perfumery: layered, elegant, and never artificial. &nbsp;Think floral depth, oceanic freshness, woody comfort, or fruity warmth—subtle yet long-lasting.</span></p>",
+        "ggwRd7yjGQ-_text": "<p>Q: How long does the deodorant effect of this&nbsp;last?</p>",
+        "ggwUIlBIInM_text": "<p>A: Absolutely! Our deodorant is formulated to be effective for everyone, regardless of gender.</p>",
+        "ggx__UtEoYT_text": "<p>A:&nbsp;<span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Start with our </span><a href=\"https://www.atomfresh.com/products/mini-deodorant-starter-set\"><span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\"><u>Mini Deodorant Discovery Set</u></span></a><span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\"> — four travel-sized scents to help you find your perfect match.</span></p>",
+        "ggzuNPZI6R6_text": "<p>A: <span style=\"background-color:rgb(255,255,255);color:rgb(21,21,21);font-size:11px;\">Yes. It provides up to 72-hour odor protection—even in humid weather or during high-activity days—while respecting your skin’s microbiome.</span></p>"
+      },
+      "type": "gp-section-574516646648022128"
+    },
+    "gp_section_575506160338076191": {
+      "settings": {
+        "checksum": "d36a3bec8ef2b4bb19aedcb70b8d9001e0e369d46a7b018dc860f593eb38c9e2_1_1_1_0__1",
+        "ggAfkMBvnPl_childItem_0": "<p><span style=\"color:#000000;\">PRODUCTS</span></p>",
+        "ggAfkMBvnPl_childItem_1": "<p><span style=\"color:#B2B2B2;\">SHIPPING</span></p>",
+        "ggAfkMBvnPl_childItem_2": "<p><span style=\"color:#B2B2B2;\">ORDERS</span></p>",
+        "ggQ3YW-0sQ2_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggcVv7nf1uC_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-deodorant?_ab=0&amp;key=1752488542978\"><span style=\"color:#000000;\">Deodorant</span></a></p>",
+        "ggydYr70P63_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995050749\"><span style=\"color:#B3B3B3;\">Body Lotion</span></a></p>"
+      },
+      "type": "gp-section-575506160338076191"
+    }
+  },
+  "order": [
+    "gp_section_574516646647956592",
+    "gp_section_575506160338076191",
+    "gp_section_574516646648022128"
+  ]
+}

@@ -1,0 +1,500 @@
+{% liquid 
+    assign collection = collections[section.settings.collection]
+    assign quick_shop_desktop_enabled = settings.enable_quick_shop_desktop
+%}
+<style>
+    .gift-shop {
+        padding: 2rem 1rem;
+    }
+
+    .gift-shop .swiper-wrapper {
+        display: flex;
+    }
+
+    .gift-shop .gift-item-wrap {
+        padding: 0 2.8rem;
+        position: relative;
+    }
+
+    .gift-shop .gift-item {
+        display: flex;
+        align-items: center;
+    }
+
+    .gift-shop .bg {
+        background: #D0C1BC;
+        width: 100%;
+        position: absolute;
+        height: 75%;
+        top: 19%;
+        left: 0;
+    }
+    
+    .gift-shop .swiper {
+        width: 55%;
+        height: 100%;
+        padding: 30px 10px 60px;
+    }
+    
+    .gift-shop .swiper-slide {
+        text-align: center;
+        /* background: #fff; */
+        /* border-radius: 12px; */
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    /* .swiper-slide:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    } */
+
+    .gift-shop .swiper-slide a {
+        background: 0 0;
+        text-decoration: none;
+    }
+    
+    .gift-shop .product-image {
+        width: 100%;
+        height: auto;
+        background: #f9f9f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background: #f8f9fa; */
+        /* padding: 20px; */
+    }
+
+    .gift-shop .product-image img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .gift-shop .product-image i {
+        font-size: 4rem;
+        color: #3498db;
+    }
+    
+    .gift-shop .product-info {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+        align-items: center;
+        justify-content: center;
+        margin: 17px 0 0 0;
+    }
+
+    .gift-shop .product-content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        align-content: center;
+    }
+    
+    .gift-shop .product-name {
+        font-size: 1rem;
+        font-weight: 500;
+        color: #2c3e50;
+    }
+    
+    .gift-shop .product-pricing {
+        margin: 5px 0;
+        /* margin-top: auto; */
+    }
+    
+    .gift-shop .btn {
+        color: #fff;
+        font-size: 1rem;
+        padding: 6px 15px;
+        max-height: 2.2rem;
+        border-radius: 50px;
+        background: #000;
+        text-transform: capitalize;
+    }
+    
+    .gift-shop .original-price {
+        text-decoration: line-through;
+        color: #888;
+        font-size: 1.1rem;
+        margin-right: 10px;
+    }
+    
+    .gift-shop .sale-price {
+        font-size: 1.1rem;
+        color: #000;
+    }
+    
+    .gift-shop .swiper-button-next, .swiper-button-prev {
+        display: flex;
+        color: #999;
+        /* background: rgba(255, 255, 255, 0.9); */
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        /* box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15); */
+        transition: all 0.3s ease;
+    }
+    
+    .gift-shop .swiper-button-next:after, .swiper-button-prev:after {
+        font-size: 1rem;
+        font-weight: 800;
+    }
+    
+    /* .swiper-button-next:hover, .swiper-button-prev:hover {
+        background: #3498db;
+        color: white;
+    } */
+    
+    .gift-shop .swiper-pagination-bullet-active {
+        background: #3498db;
+    }
+    
+    .gift-shop .discount-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: #e74c3c;
+        color: white;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        z-index: 10;
+    }
+
+    .gift-item-wrap .banner {
+        width: 40%;
+        z-index: 1;
+    }
+
+    .gift-item-wrap .banner img {
+        width: 100%;
+        height: auto;
+        background: #f9f9f9;
+    }
+
+    .gift-shop .bannerTop {
+        display: none;
+    }
+
+    .gift-shop .bannerRight {
+        display: block;
+    }
+
+    .sealsubs-target-element.sealsubs-full[data-seal-ac], .sealsubs-target-element.sealsubs-full[data-seal-in] {
+        display: none;
+    }
+
+    @media (max-width: 1550px) {
+        .gift-shop .product-content {
+            width: 100%;
+        }
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 1020px) {
+        .gift-shop .header h2 {
+            font-size: 2rem;
+        }
+        
+        /* .product-image {
+            height: 160px;
+        } */
+        
+        .gift-shop .product-image i {
+            font-size: 3rem;
+        }
+        
+        .gift-shop .product-name {
+            font-size: 1.1rem;
+        }
+        
+        .gift-shop .original-price {
+            font-size: 1rem;
+        }
+        
+        .gift-shop .sale-price {
+            font-size: 1.2rem;
+        }
+
+        .gift-shop .swiper-button-next, .swiper-button-prev {
+            display: none;
+        }
+    }
+    
+    @media (max-width: 767px) {
+        .gift-shop .header h2 {
+            font-size: 1.8rem;
+        }
+
+        .gift-shop .swiper {
+            width: 100%;
+        }
+
+        .gift-shop .gift-item {
+            padding: 0;
+            margin: 0 auto;
+            flex-direction: column;
+        }
+
+        .gift-shop .gift-item-wrap {
+            padding: 0;
+            margin: 0 auto;
+        }
+
+        .gift-shop .bg {
+            display: none;
+        }
+
+        .gift-shop .bannerTop {
+            display: block;
+            width: 100%;
+        }
+
+        .gift-shop .bannerLeft, .gift-shop .bannerRight {
+            display: none;
+        }
+
+        .gift-shop .banner img {
+            width: 100%;
+        }
+        
+        /* .swiper {
+            padding: 20px 5px 50px;
+        } */
+    }
+    
+    .gift-shop .footer {
+        margin-top: 2rem;
+        text-align: center;
+        color: #7f8c8d;
+        font-size: 0.9rem;
+    }
+</style>
+<!-- URBAN STYLE -->
+<div class="gift-shop">
+    <div class="gift-item-wrap">
+        <div class="bg" style="background: {{ section.settings.gift_bg_color }}"></div>
+        <div class="gift-item">
+            <div class="banner bannerTop">
+                <img src="{{ section.settings.image-banner | img_url: 'master' }}" alt="AtomFresh {{ section.settings.title }}">
+            </div>
+
+            {% if section.settings.banner-placement == 'left' %}
+                <div class="banner bannerLeft">
+                    <img src="{{ section.settings.image-banner | img_url: 'master' }}" alt="AtomFresh {{ section.settings.title }}">
+                </div>
+            {% endif %}
+
+            <div class="swiper swiper-container-{{ section.id }}">
+                <div class="swiper-wrapper">
+                    {% for product in collection.products %}
+                        <div class="swiper-slide">
+                            <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">
+                                <div class="product-image">
+                                    <img src="{{ product.featured_image | img_url: 'master' }}" alt="AtomFresh {{ product.title }}">
+                                </div>
+                            </a>
+                            <div class="product-info">
+                                <div class="product-content">
+                                    <div class="product-name">{{ product.title }}</div>
+                                    <div class="product-pricing">
+                                        <span class="original-price">{{ product.compare_at_price | money }}</span>
+                                        <span class="sale-price">{{ product.price | money }}</span>
+                                    </div>
+                                </div>
+                                {% comment %} <div class="btn">Add to cart</div> {% endcomment %}
+                                
+                                <div class="product-actions">
+                                    {% form 'product', product, id: "CollectionAddToCartForm" %}
+                                        <input type="hidden" name="id" value="{{ product.variants.first.id }}" /> 
+                                        <button class="btn">Add to cart</button>
+                                        {% comment %} {% if quick_shop_desktop_enabled %}
+                                        <button class="btn add-to-cart custom-btn quick-add-button quick-add-button-desktop" type="submit" tabindex="0">{{ 'products.product.add_to_cart' | t }}</button>
+                                        {% endif %}                                    {% endcomment %}
+                                    {% endform %}
+                                </div>
+
+                                {% comment %} {% if quick_shop_desktop_enabled %}
+                                <div class="btn">Add to cart</div>
+                                {% endif %} {% endcomment %}
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            
+            {% comment %} {% if block.settings.link != blank %}
+            <div class="banner bannerRight">
+                <a href="{{ block.settings.link }}" title="AtomFresh {{ block.settings.title }}">
+                    <img src="{{ block.settings.image-banner | img_url: 'master' }}" class="custom-swiper-pc"   alt="AtomFresh {{ block.settings.title }}" >
+                </a>
+            </div>
+            {% endif %} {% endcomment %}
+            
+            {% if section.settings.banner-placement == 'right' %}
+                <div class="banner bannerRight">
+                    <img src="{{ section.settings.image-banner | img_url: 'master' }}" alt="AtomFresh {{ section.settings.title }}">
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+{% comment %} <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script> {% endcomment %}
+<script async src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+<script>
+    var swiper = new Swiper(".swiper-container-{{ section.id }}", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        breakpoints: {
+            0: {
+                slidesPerView: 1,
+                spaceBetween: 20,
+            },
+            767: {
+                slidesPerView: 2,
+                spaceBetween: 20,
+            },
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 25,
+            },
+        },
+    });
+</script>
+
+{% schema %}
+  {
+  "name": "gift-shop-demo",
+  "class": "section",
+    "settings": [
+       {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "text",
+          "id": "margin",
+          "label": "Heading",
+          "default": "0px 0px 0px 0px",
+         "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+        },
+               {
+          "type": "text",
+          "id": "margin-m",
+          "label": "margin",
+          "default": "0px 0px 0px 0px",
+         "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "Text",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        },
+        {
+            "id": "collection",
+            "type": "collection",
+            "label": "t:all.Collection"
+        },
+        {
+            "type": "image_picker",
+            "id": "image-banner",
+            "label": "Image",
+            "info": "图片"
+        },
+        {
+            "type": "url",
+            "id": "link",
+            "label": "Link",
+            "info": "Optional"
+        },
+        {
+            "type": "select",
+            "id": "banner-placement",
+            "label": "t:sections.header.settings.banner-placement.label",
+            "default": "left",
+            "options": [
+                {
+                    "value": "left",
+                    "label": "t:all.Left"
+                },
+                {
+                    "value": "right",
+                    "label": "t:all.Right"
+                }
+            ]
+        },
+        {
+            "type": "color",
+            "id": "gift_bg_color",
+            "label": "t:all.Background",
+            "default": "#D0C1BC"
+        },
+    ],
+    "blocks": [
+        {
+            "type": "image_picker",
+            "name": "image",
+            "settings": [
+                {
+                "type": "text",
+                "id": "title",
+                "label": "Heading",
+                "default": "AtomFresh"
+                },
+                {
+                "type": "image_picker",
+                "id": "image-banner",
+                "label": "Image",
+                "info": "图片"
+                },
+                {
+                "type": "url",
+                "id": "link",
+                "label": "Link",
+                "info": "Optional"
+                }
+            ]
+        },
+    ],
+    "presets": [
+    {
+      "name":" gift-shop-demo"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+  }
+{% endschema %}
+
+{% comment %} {% schema %}
+{
+  "name": "gift-shop-demo",
+  "settings": [],
+  "presets": [
+    {
+      "name":"gift-shop-demo"
+    }
+  ],
+}
+{% endschema %} {% endcomment %}

@@ -1,0 +1,2124 @@
+{% comment %}
+Testing Cypress integration
+{% endcomment %}
+<script>console.log({{template.name | json}});</script>
+
+<style>
+.site-nav--link-wrapper span:hover{
+  border-bottom:1px solid #000;
+}
+
+/* 全站通用的 Header 样式（默认有背景，适用于产品页、列表页等） */
+.site-header {
+  background-color: #ffffff !important; /* 这里填你想要的默认背景色 */
+  transition: background-color 0.4s ease;
+  position: sticky; /* 或者 fixed，取决于你的主题设计 */
+  top: 0;
+  z-index: 100;
+}
+
+/* 仅在首页初始化时设为透明 */
+.site-header.is-transparent {
+  background-color: transparent !important;
+}
+
+/* 当首页滚动触发后，变回白色 */
+.site-header.has-background {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* 激活后的样式 */
+.site-header.is-active {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* 可选：加一点阴影 */
+}
+
+.site-header.is-active .menu-search-wrap,.site-header.is-active .menu-cart-wrap {
+  color: #333333;
+}
+
+.site-header .account-button {
+  display: none;
+}
+  
+  /* 第二个图标 */
+.top-links--icon-links li:nth-of-type(2) a svg {
+     width: 32px;
+    height: 31px;
+    margin-top: -2px !important;
+}
+.top-links--icon-links li:nth-of-type(3) a svg {
+     width: 24px;
+    height: 24px;
+}  
+ .announcement_bar animated-background-text-colors.announcements_only .announcement_text{
+   font-size:12px;/* 顶部优惠券 */
+ } 
+  .site-header.logo_above{
+    border-bottom:none;
+  }
+  .custom-logo{
+    /* border-bottom:1px solid #ccc; */
+  }
+  .site-header .site-header__wrapper .logo_image{
+    /* padding:20px 0; */
+  }
+  .site-nav--link-text animated-underline{
+    font-size:13px;
+  }
+ .site-header__nav-standalone{
+    padding:2px 0;
+  }
+.no-js-mobile-menu{
+  display:none;
+}  
+
+.mobile-nav-bar-wrapper .mobile-grid--table{
+  height:100%;
+}
+.menu-btn{
+     display: flex !important;
+    flex-wrap: nowrap;
+    align-items: center;
+    align-content: center;
+  margin:0;
+  height:100%;
+}  
+.menu-toggle{
+  margin-right:20px;
+}  
+ .mobile-nav-bar-wrapper .site-nav__link{
+       padding: 13px 0px 11px 16px;
+ } 
+.has-search-icon .site-nav--mobile{
+      align-items: center;
+}  
+.right-side.has-search-icon .site-nav--mobile{
+  height:100%;
+  margin-top:8px;
+} 
+.site-nav--mobile a:first-of-type {
+  display: none;
+}
+.cart-item-count-bubble{
+    top: 10px;
+    right: 14px;
+    {% comment %} left: 7px; {% endcomment %}
+    font-size: 10px;
+    width: 15px;
+    height: 15px;
+    background-color: #000;
+}  
+
+.overlay-header .site-nav--mobile a svg {
+  color: #FFFFFF;
+}
+
+{% comment %} 最后一个菜单红色字体 {% endcomment %}
+{% comment %} .site-nav .first-level-dropdown:last-of-type a {
+  color: #f6310f !important;
+}
+
+.site-nav .first-level-dropdown:last-of-type a:hover {
+  color: #f6310f !important;
+}
+
+.site-nav .first-level-dropdown:last-of-type a:active {
+  color: #f6310f !important;
+}
+
+ul .first-level-dropdown:last-of-type.at .site-nav--link-wrapper span {
+  border-bottom: 1px solid #f6310f; 
+}
+
+.nav-link-animated .first-level-dropdown:last-of-type span:hover {
+  color: #f6310f !important;
+  border-bottom: 1px solid #f6310f;
+} {% endcomment %}
+@media only screen and (max-width: 767px) {
+.cart-item-count-bubble{
+  top: 13px;
+left:21px;
+}
+  
+}
+
+</style>
+
+{% comment %} Leon 2025-12-13 {% endcomment %}
+{% comment %} {% if template.name == 'page' %}
+<h1 class="hidden">{{ page_title }}</h1>
+{% endif %} {% endcomment %}
+{% comment %} Leon 2025-12-13 {% endcomment %}
+
+
+{% assign overlay_opacity = section.settings.overlay_opacity | divided_by: 100.0 %}
+{% assign overlay_bg_color = settings.header-transparent-background %}
+{% assign opaque_color = overlay_bg_color | color_modify: 'alpha', overlay_opacity %}
+{% assign overlay = false %}
+{% assign mega_menu_block = section.blocks | where: 'type', 'content' | first %}
+
+{% assign homepage-overlay = false %}
+{% if section.settings.overlay_header_homepage and template == 'index' %}
+  {% assign homepage-overlay = true %}
+{% endif %}
+
+{% assign collection-overlay = false %}
+{% if section.settings.overlay_header_collection and template.name == 'collection' %}
+  {% assign collection-overlay = true %}
+{% endif %}
+
+{% assign list-collection-overlay = false %}
+{% if section.settings.overlay_header_list_collection and template == 'list-collections' %}
+  {% assign list-collection-overlay = true %}
+{% endif %}
+
+{% assign contact-overlay = false %}
+{% if section.settings.overlay_header_contact and template == 'page.contact' %}
+  {% assign contact-overlay = true %}
+{% endif %}
+
+{% if homepage-overlay
+  or collection-overlay
+  or list-collection-overlay
+  or contact-overlay
+%}
+  {% assign overlay = true %}
+{% endif %}
+
+{% capture locale %}
+  {% render 'localization-form', show_locale_selector: section.settings.show_locale_selector, show_currency_selector: section.settings.show_currency_selector %}
+{% endcapture %}
+
+{% assign menu_size = linklists[section.settings.main_linklist] | size %}
+{% if menu_size == 0 %}
+  {% assign site_nav = blank %}
+{% else %}
+  {% capture site_nav %}
+    <div class="js site-header__nav top-links" id="top_links_wrapper">
+      <ul class="site-nav nav-link-animated {% if mega_menu_block %} mega-menu-wrapper{% endif %}" id="AccessibleNav">
+        {% render 'nav--main', mega_menu: mega_menu_block, logo_position: section.settings.logo-placement %}
+      </ul>
+    </div>
+    <noscript>
+      {% assign menu = linklists[section.settings.main_linklist] %}
+      {% render 'noscript-menu', menu: menu %}
+    </noscript>
+  {% endcapture %}
+{% endif %}
+
+{% capture top_links %}
+  <ul class="site-header__links top-links--icon-links">
+    {% if section.settings.enable_search %}
+      <li>
+        <a href="{{ routes.search_url }}" class="search-button standalone-icon--wrapper" aria-label="{{ 'layout.header.search' | t }}">
+          {% if section.settings.show_icons %}
+            {% render 'theme-icon' with icon: 'search', iconSize: 20 %}
+          {% else %}
+            <span class="header--supporting-text">{{ 'layout.header.search' | t }}</span>
+          {% endif %}
+        </a>
+      </li>
+    {% endif %}
+
+    {% if shop.customer_accounts_enabled %}
+      {% if customer %}
+        <li>
+          <a href="{{ routes.account_url }}" title="{{ 'layout.customer.account' | t }}" class="account-button standalone-icon--wrapper">
+            {% if section.settings.show_icons %}
+              {% render 'theme-icon' with icon: 'user', iconSize: 20 %}
+            {% else %}
+              <span class="header--supporting-text">{{ 'layout.header.account' | t }}</span>
+            {% endif %}
+          </a>
+        </li>
+      {% else %}
+        <li>
+          <a href="{{ routes.account_login_url }}" aria-label="{{ 'layout.customer.log_in' | t }}" class="log-in-button standalone-icon--wrapper">
+            {% if section.settings.show_icons %}
+              {% render 'theme-icon' with icon: 'user', iconSize: 30 %}
+            {% else %}
+              <span class="header--supporting-text">{{ 'layout.header.account' | t }}</span>
+            {% endif %}
+          </a>
+        </li>
+      {% endif %}
+    {% endif %}
+
+    <li>
+      <a href="{{ routes.cart_url }}" class="site-header__cart-toggle{% if settings.ajax_cart_method == "drawer" %} js-drawer-open-right-link{% endif %}{% if section.settings.cart_count %} cart-count-enabled {{ section.settings.cart-style }}{% endif %} standalone-icon--wrapper" aria-controls="CartDrawer" aria-expanded="false" aria-label="{{ 'layout.header.your_cart' | t }}">
+        <div class="menu-cart-wrap">
+          <span>CART</span>
+        </div>
+        {% if section.settings.show_icons %}
+          {% render 'theme-icon' with icon: section.settings.cart-style %}
+          {% if section.settings.cart_count %}                                                                                                                                          
+              <span class="cart-item-count-bubble cart-item-count-header cart-item-count-header--quantity{% if cart.item_count == 0 %} hide{% endif %}" data-cart-count>{{ cart.item_count }}</span>
+          {% endif %}
+        {% else %}
+          <span class="header--supporting-text">
+            {{ 'layout.header.your_cart' | t }}
+            {% if section.settings.cart_count %}
+                <span class="cart-item-count-header cart-item-count-header--has-label cart-item-count-header--quantity{% if cart.item_count == 0 %} hide{% endif %}" data-cart-count>{{ cart.item_count }}</span>
+            {% endif %}
+          </span>
+        {% endif %}
+      </a>
+    </li>
+  </ul>
+{% endcapture %}
+
+<noscript>
+  {% assign menu = linklists[section.settings.main_linklist] %}
+  {% render 'noscript-menu', menu: menu, class: 'no-js-mobile-menu' %}
+</noscript>
+
+{% style %}
+  .default-menu-drawer-text-color {
+    color: var(--menu-drawer-text-color);
+  }
+
+  {% if section.settings.show_locale_selector or section.settings.show_currency_selector %}
+    .locale--mobile {
+      padding: 15px;
+    }
+  {% endif %}
+
+  ..site-header {
+    /* background: none !important; */
+    border-bottom: none !important;
+  }
+
+  .site-header .menu-search-wrap {
+    display: flex;
+    color: #333333;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .site-header .menu-search-wrap img {
+    width: 24px;
+    height: 24px;
+    margin-right: 6px;
+  }
+
+  .site-header .menu-search-wrap .white_search {
+    display: none;
+  }
+
+  .site-header .menu-search-wrap .black_search {
+    display: block;
+  }
+
+  .site-header.is-transparent .menu-search-wrap .white_search {
+    display: block;
+  }
+
+  .site-header.is-transparent .menu-search-wrap .black_search {
+    display: none;
+  }
+
+  .site-header .menu-cart-wrap {
+    display: flex;
+    color: #333333;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 6px;
+  }
+
+  .site-header .menu-cart-wrap img {
+    width: 24px;
+    height: 24px;
+    margin-right: 6px;
+  }
+
+  .site-header.is-transparent .menu-search-wrap {
+    color: #FFFFFF;
+  }
+
+  .site-header.is-transparent .menu-cart-wrap {
+    color: #FFFFFF;
+  }
+{% endstyle %}
+
+<div
+  class="header-section--wrapper
+    {%- if collection-overlay or homepage-overlay or list-collection-overlay or contact-overlay %} overlay-header-wrapper{% endif -%}
+    {%- if collection.image %} collection-image-enabled{% endif -%}
+  "
+  data-wetheme-section-type="header"
+  data-wetheme-section-id="{{ section.id }}"
+  data-header-sticky="{{ section.settings.sticky_header }}"
+  data-header-overlay="{{ overlay }}"
+>
+  <div id="NavDrawerOverlay" class="drawer-overlay"></div>
+  <div id="NavDrawer" class="drawer drawer--left">
+
+    <div class="mobile-nav-grid-container">
+      <div class="mobile-nav__logo-title">
+        <div class="mobile-nav__logo-title--inner">
+          <a class="mobile-menu--close-btn standalone-icon--wrapper" aria-label="{{ 'layout.drawers.close_menu' | t }}" role="button">
+            {% render 'theme-icon' with icon: 'close', iconSize: 20 %}
+          </a>
+        </div>
+      </div>
+
+      {% render 'custom-m-menu' %}
+      <div class="mobile-nav--footer">
+        <div class="mobile-nav locale--mobile">
+          {{ locale }}
+        </div>
+
+        {% comment %}
+          If customer accounts are enabled, provide login and create account links
+        {% endcomment %}
+        {% liquid 
+          assign social_icons = false
+          if settings.sm_facebook_link != blank or settings.sm_x_link != blank or settings.sm_youtube_link != blank or settings.sm_flickr_link != blank or settings.sm_pinterest_link != blank or settings.sm_instagram_link != blank or settings.sm_tumblr_link != blank or settings.sm_pinterest_link != blank or settings.sm_youtube_link != blank or settings.sm_vimeo_link != blank or settings.sm_flickr_link != blank or settings.sm_snapchat_link != blank or settings.sm_houzz_link != blank or settings.sm_linkedin_link != blank or settings.sm_tiktok_link != blank
+            assign social_icons = true
+          endif
+        %}
+        {% style %}
+          .mobile-nav.nav--meta {
+            display: grid;
+            gap: 15px;
+          }
+
+          .mobile-nav.nav--meta .mobile-nav__item.customer--info,
+          .mobile-nav.nav--meta .mobile-nav__item.customer-logout-link,
+          .mobile-nav.nav--meta .mobile-nav__item.customer-login-link,
+          .mobile-nav.nav--meta .mobile-nav__item.sm-icons--wrapper {
+            display: flex;
+            flex-wrap: wrap;
+          }
+
+          .mobile-nav.nav--meta .mobile-nav__item.sm-icons--wrapper #sm-icons {
+            width: 100%;
+          }
+
+          {% if shop.customer_accounts_enabled and social_icons %}
+            .mobile-nav.nav--meta .mobile-nav__social-icons {
+              justify-content: end;
+            }
+
+            {% if customer %}
+              .mobile-nav.nav--meta {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: repeat(2, minmax(0, auto));
+                align-items: center;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer--info {
+                grid-column-start: 1;
+                grid-column-end: 3;
+                grid-row-start: 1;
+                grid-row-end: 2;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer-logout-link {
+                grid-column-start: 1;
+                grid-column-end: 2;
+                grid-row-start: 2;
+                grid-row-end: 3;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.sm-icons--wrapper {
+                grid-column-start: 2;
+                grid-column-end: 3;
+                grid-row-start: 2;
+                grid-row-end: 3;
+              }
+            {% else %}
+              .mobile-nav.nav--meta {
+                grid-template-columns: 1fr 1fr;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer-login-link {
+                grid-column-start: 1;
+                grid-column-end: 2;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.sm-icons--wrapper {
+                grid-column-start: 2;
+                grid-column-end: 3;
+              }
+            {% endif %}
+          {% elsif shop.customer_accounts_enabled and social_icons == false %}
+            {% if customer %}
+              .mobile-nav.nav--meta {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(2, minmax(0, auto));
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer--info {
+                grid-column-start: 1;
+                grid-column-end: 2;
+                grid-row-start: 1;
+                grid-row-end: 2;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer-logout-link {
+                grid-column-start: 1;
+                grid-column-end: 2;
+                grid-row-start: 2;
+                grid-row-end: 3;
+              }
+            {% else %}
+              .mobile-nav.nav--meta {
+                grid-template-columns: 1fr;
+              }
+
+              .mobile-nav.nav--meta .mobile-nav__item.customer-login-link {
+                grid-column-start: 1;
+                grid-column-end: 2;
+              }
+            {% endif %}
+          {% elsif shop.customer_accounts_enabled == false and social_icons %}
+            .mobile-nav.nav--meta {
+              grid-template-columns: 1fr;
+              justify-content: center;
+              width: fit-content;
+              margin: 0 auto;
+            }
+
+            .mobile-nav.nav--meta .mobile-nav__social-icons {
+              justify-content: center;
+            }
+          {% endif %}
+        {% endstyle %}
+        <ul class="mobile-nav nav--meta{% unless shop.customer_accounts_enabled or social_icons %} hidden{% endunless %}">
+          {% if shop.customer_accounts_enabled %}
+            {% if customer %}
+              <li class="mobile-nav__item customer--info">
+                {% if customer.first_name != blank %}
+                  {% capture first_name %}{{ customer.first_name }}{% endcapture %}
+                  <a href="{{ routes.account_url }}">{{ 'layout.customer.logged_in_as_html' | t: first_name: first_name }}</a>
+                {% else %}
+                  <a href="{{ routes.account_url }}">{{ 'layout.customer.account' | t }}</a>
+                {% endif %}
+              </li>
+              <li class="mobile-nav__item customer-logout-link">
+                {{ 'layout.customer.log_out' | t | customer_logout_link }}
+              </li>
+            {% else %}
+              <li class="mobile-nav__item customer-login-link">
+                {{ 'layout.customer.log_in' | t | customer_login_link }}
+              </li>
+            {% endif %}
+          {% endif %}
+
+          {%- liquid
+            assign enable_social_icons = false
+            if section.settings.mobile_social_icons and social_icons
+              assign enable_social_icons = true
+            endif
+          -%}
+          {% if enable_social_icons %}
+            <li class="mobile-nav__item sm-icons--wrapper">{% render 'social-icons' with wrapper_classes: 'mobile-nav__social-icons', icon_wrapper_classes: 'icon-no-padding', icon_classes: 'fa-2x' %}</li>
+          {% endif %}
+        </ul>
+      </div>
+      <!-- //mobile-nav -->
+    </div>
+  </div>
+
+  {% capture logo %}
+    {% if section.settings.logo %}
+      {% comment %} Yance 2025-11-28 href="{{ routes.root_url }}" {% endcomment %}
+      <a href="https://www.atomfresh.com/" itemprop="url" class="site-header__logo-image">
+        <style>
+          .logo_image {
+            max-height: unset!important;
+            width: {{ section.settings.logo_max_width }}px;
+          }
+          @media screen and (max-width: 989px) {
+            .logo_image {
+              width: {{ section.settings.logo_max_width_mobile }}px;
+            }
+          }
+        </style>
+        {% assign alt = section.settings.logo.alt | default: shop.name %}
+        {% render 'responsive-image' with section.settings.logo, alt: alt | escape, props: 'itemprop="logo"', allow_stretch: true, blur: false, class: 'logo_image', loading: 'eager' %}
+      </a>
+    {% else %}
+      {% comment %} Yance 2025-11-28 href="{{ routes.root_url }}" {% endcomment %}
+      <a class="site-header__logo-link" href="https://www.atomfresh.com/" itemprop="url">{{ shop.name }}</a>
+    {% endif %}
+  {% endcapture %}
+
+  {% capture overlay_logo %}
+    {% if overlay %}
+      {% if collection-overlay or homepage-overlay or list-collection-overlay or contact-overlay %}
+        {% if section.settings.overlay_logo %}
+          {% assign img = section.settings.overlay_logo %}
+        {% elsif section.settings.logo %}
+          {% assign img = section.settings.logo %}
+        {% else %}
+          {% assign img = none %}
+        {% endif %}
+
+        {% if img %}
+          <a href="{{ routes.root_url }}" itemprop="url" class="site-header__logo-overlay-image">
+            <style>
+              .logo_overlay, 
+              .logo_hover {
+                max-height: unset!important;
+                width: {{ section.settings.logo_max_width }}px;
+              }
+              @media screen and (max-width: 989px) {
+                .logo_overlay,
+                .logo_hover {
+                  width: {{ section.settings.logo_max_width_mobile }}px;
+                }
+              }
+            </style>
+
+            <span class="opacity-logo">
+              {% assign opacity_alt = img.alt | default: shop.name %}
+              {% render 'responsive-image' with img, alt: opacity_alt | escape, props: 'itemprop="logo"', blur: false, class: 'logo_overlay' %}
+            </span>
+            {% if section.settings.overlay_logo and section.settings.logo %}
+              <span class="hover-logo">
+                {% assign hover_alt = section.settings.logo.alt | default: shop.name %}
+                {% render 'responsive-image' with section.settings.logo, alt: hover_alt | escape, props: 'itemprop="logo"', blur: false, class: 'logo_hover' %}
+              </span>
+            {% endif %}
+          </a>
+        {% else %}
+          <a class="site-header__logo-overlay-link" href="{{ routes.root_url }}" itemprop="url">{{ shop.name }}</a>
+        {% endif %}
+      {% endif %}
+    {% endif %}
+  {% endcapture %}
+
+  {% capture header_logo_desktop %}
+    <div class="site-header__logowrapper">
+      {% comment %} Yanice 2025-11-29 {% endcomment %}
+      {% comment %} {% if template == 'index' %}
+        <h1 class="site-header__logo site-title" itemscope itemtype="http://schema.org/Organization">
+      {% else %} {% endcomment %}
+        <div class="site-header__logo site-title h1" itemscope itemtype="http://schema.org/Organization">
+      {% comment %} {% endif %} {% endcomment %}
+
+        {{ logo }}
+
+        {{ overlay_logo }}
+
+      {% comment %} {% if template == 'index' %}
+        </h1>
+      {% else %} {% endcomment %}
+        </div>
+      {% comment %} {% endif %} {% endcomment %}
+    </div>
+  {% endcapture %}
+
+  {% capture header_logo_mobile %}
+    <div class="site-header__logowrapper">
+      <div class="site-header__logo h1 site-title" itemscope itemtype="http://schema.org/Organization">
+
+        {{ logo }}
+
+        {{ overlay_logo }}
+
+      </div>
+    </div>
+  {% endcapture %}
+
+  <header class="site-header {% if template == 'index' %}is-transparent{% endif %} {% if section.settings.sticky_header %} {% endif %}{% if section.settings.logo-placement == 'above' %} logo_above{% endif %}{% if collection-overlay or homepage-overlay or list-collection-overlay or contact-overlay %} overlay-header{% endif %}{% if section.settings.dropdown_alignment == 'center' %} dropdown-alignment--center{% endif %}{% if section.settings.overlay_logo %} overlay-logo{% endif %}">
+    <div class="custom-logo  site-header__wrapper site-header__wrapper--logo-{{ section.settings.logo-placement }} site-header__wrapper--{% if top_links != blank %}with{% else %}without{% endif %}-menu">
+      {% comment %} <div class="site-header__wrapper__left">
+        {% if section.settings.logo-placement == 'left' %}
+          {{ header_logo_desktop }}
+        {% elsif section.settings.logo-placement == 'center' and site_nav != blank %}
+          {{ site_nav }}
+        {% else %}
+          {{ locale }}
+        {% endif %}
+      </div> {% endcomment %}
+
+      <div class="site-header__wrapper__left">
+        <div class="menu-search-wrap" id="menuSearchWrap">
+          <img src="https://www.atomfresh.com/cdn/shop/files/search_icon_ea6fd3c7-5ffc-4c2b-b882-bf9f33f7f157.png" alt="" width="100%" height="100%" class="white_search">
+          <img src="https://www.atomfresh.com/cdn/shop/files/search.png" alt="" width="100%" height="100%" class="black_search">
+          <span>MENU</span>
+        </div>
+      </div>
+
+      <div class="site-header__wrapper__center">
+        {% if section.settings.logo-placement != 'left' %}
+          {{ header_logo_desktop }}
+        {% endif %}
+      </div>
+
+      {% comment %} <div class="site-header__wrapper__right top-links">
+        <div class="menu-cart-wrap">
+          <span>CART</span>
+          <img src="https://www.atomfresh.com/cdn/shop/files/search_icon_ea6fd3c7-5ffc-4c2b-b882-bf9f33f7f157.png" alt="" width="100%" height="100%">
+        </div>
+      </div> {% endcomment %}
+
+      <div class="site-header__wrapper__right top-links">
+        {% if section.settings.logo-placement == 'left' %}
+          {{ site_nav }}
+          {{ locale }}
+        {% elsif section.settings.logo-placement == 'center' and site_nav != blank %}
+          {{ locale }}
+        {% endif %}
+
+        {{ top_links }}
+      </div>
+    </div>
+
+    {% if section.settings.logo-placement == 'above' and site_nav != blank %}
+      <div class="site-header__nav-standalone">
+        {{ site_nav }}
+      </div>
+    {% endif %}
+  </header>
+
+  <nav class="nav-bar mobile-nav-bar-wrapper{% if collection-overlay or homepage-overlay or list-collection-overlay or contact-overlay %} overlay-header{% endif %}">
+    <div class="wrapper-padded">
+      <div class="mobile-nav-bar--inner">
+        <div class="mobile-grid--table">
+
+          <div class="grid__item three-twelfths menu-btn">
+      
+            <div class="site-nav--mobile">
+           {% comment %} 
+              <button type="button" aria-label="{{ 'layout.navigation.menu' | t }}" class="hamburger-nav-button icon-fallback-text site-nav__link js-drawer-open-left-link standalone-icon--wrapper" aria-controls="NavDrawer" aria-expanded="false">
+                  {% render 'theme-icon' with icon: 'hamburger_nav', iconClasses: 'fa-2x', widthUnset: true %}       
+                <span class="fallback-text">{{ 'layout.navigation.menu' | t }}</span>
+              </button>
+           {% endcomment %}
+              <div class="js-drawer-open-left-link" style="display:none;"></div> {% comment %} 必须存在，隐藏即可，不然二层，三层效果无效{% endcomment %}
+              <button class="menu-toggle" >☰</button>
+              <div class="menu-search-wrap" id="menuSearchWrapPhone">
+                <img src="https://www.atomfresh.com/cdn/shop/files/search_icon_ea6fd3c7-5ffc-4c2b-b882-bf9f33f7f157.png" alt="" width="100%" height="100%" class="white_search">
+                <img src="https://www.atomfresh.com/cdn/shop/files/search.png" alt="" width="100%" height="100%" class="black_search">
+                <span>MENU</span>
+              </div>
+
+              
+            </div>
+
+      {% comment %} leon 2025-11-12 {% endcomment %}
+      
+      {% if section.settings.enable_search %}
+      <a href="{{ routes.search_url }}" style="margin-top:7px;"  aria-label="{{ 'layout.header.search' | t }}" aria-controls="SearchDrawer" aria-expanded="false">
+      <span class="" >
+        {% comment %}
+            手机端右边search 按钮
+        {% endcomment %}
+      {% render 'theme-icon' with icon: 'search', iconSize: 20 %}
+      <!-- <span class="">{{ 'layout.header.search' | t }}</span> -->
+      </span>
+      </a>
+      {% endif %}
+
+      {% comment %} leon 2025-11-12 {% endcomment %}
+           
+           
+          </div>
+
+          <div class="grid__item six-twelfths">
+            {{ header_logo_mobile }}
+          </div>
+
+          <div class="grid__item three-twelfths right-side{% unless section.settings.enable_search %} text-right{% else %} has-search-icon{% endunless %}">
+            <div class="site-nav--mobile">
+
+ 
+
+                 {% if shop.customer_accounts_enabled %}
+                {% if customer %}
+               
+                    <a href="{{ routes.account_url }}" title="{{ 'layout.customer.account' | t }}" class="log-in-button standalone-icon--wrapper">
+                      {% if section.settings.show_icons %}
+                        {% render 'theme-icon' with icon: 'user', iconSize: 30 %}
+                      {% else %}
+                        <!-- <span class="fallback-text">{{ 'layout.header.account' | t }}</span> -->
+                      {% endif %}
+                    </a>
+                 
+                {% else %}
+               
+                    <a href="{{ routes.account_login_url }}" aria-label="{{ 'layout.customer.log_in' | t }}" class="">
+                      {% if section.settings.show_icons %}
+                        {% render 'theme-icon' with icon: 'user', iconSize: 25 %}
+                      {% else %}
+                        <!-- <span class="fallback-text">{{ 'layout.header.account' | t }}</span> -->
+                      {% endif %}
+                    </a>
+             
+                {% endif %}
+              {% endif %}
+              
+
+              <a href="{{ routes.cart_url }}" aria-label="{{ 'layout.cart.title' | t }}" class="{% if settings.ajax_cart_method == 'drawer' %}js-drawer-open-right-link {% endif %}site-nav__link{% if section.settings.cart_count %} cart-count-enabled {{ section.settings.cart-style }}{% endif %}" aria-controls="CartDrawer" aria-expanded="false">
+                <span class="">
+                  {% render 'theme-icon' with icon: section.settings.cart-style, iconClasses: 'fa-2x', iconSize: 25  %}
+                  {% if section.settings.cart_count %}
+                    <span class="cart-item-count-bubble cart-item-count-header cart-item-count-header--quantity{% if cart.item_count == 0 %} hide{% endif %}" data-cart-count>{{ cart.item_count }}</span>
+                  {% endif %}
+                  <!-- <span class="fallback-text">{{ 'layout.cart.title' | t }}</span> -->
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+{% comment %}
+  <!-- 手机端 自定义导航 -->
+      <div class="custom-nav" >
+    <ul>
+   {% render 'custom-nav', mega_menu: mega_menu_block, logo_position: section.settings.logo-placement %}
+    </ul>
+  </div> <!-- menu end -->
+
+    {% endcomment %}
+    
+  </nav>
+</div>
+
+       
+<style>
+.custom-nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+    padding:0;
+}  
+.custom-nav ol li,.custom-nav ul li{
+      list-style: none;
+} 
+.custom-nav ul li{
+  font-size:12px;
+  padding:0 6px;
+  margin:5px;
+  box-sizing: border-box;
+  border-bottom:2px solid #fff;
+} 
+.custom-nav ul li.at{
+  border-bottom:2px solid #000;
+}  
+.custom-nav ul li ul{
+  display:none;
+}  
+</style>   
+          
+          
+<style>
+
+  :root {
+    --logo-max-width: {{ section.settings.logo_max_width | default: '450' | remove: 'px' }}px;
+    --header-overlay-background-color: {{ overlay_bg_color }};
+  }
+
+  .site-title{
+  	padding: {{ section.settings.logo_padding }}px 0;
+  }
+
+  @media screen and (max-width: 989px) {
+    .site-title{
+      padding:11px 0;
+    }
+  }
+
+  {% if section.settings.logo-placement == 'left' %}
+    .site-header .site-header__wrapper .site-header__wrapper__left {
+      margin-left: 30px;
+    }
+  {% endif %}
+
+  .site-header .site-header__wrapper .logo_image {
+    max-width: {{ section.settings.logo_max_width }}px;
+  }
+
+  @media screen and (max-width: 989px) {
+    .site-header .site-header__wrapper .logo_image {
+      max-width: {{ section.settings.logo_max_width_mobile }}px;
+    }
+  }
+
+  .site-nav__dropdown li, .inner .h4, .inner .h5 {
+    text-align: {{ section.settings.dropdown_alignment }};
+  }
+
+  .template-index .header-section.sticky-header:not(.sticked) .overlay-header,
+  .template-index .header-section:not(.sticky-header) .overlay-header,
+  {% if collection-overlay %}
+  .template-collection .header-section.sticky-header:not(.sticked) .overlay-header,
+  .template-collection .header-section:not(.sticky-header) .overlay-header,
+  {% endif %}
+  .template-list-collections .header-section.sticky-header:not(.sticked) .overlay-header,
+  .template-list-collections .header-section:not(.sticky-header) .overlay-header,
+  .contact-page .header-section.sticky-header:not(.sticked) .overlay-header,
+  .contact-page .header-section:not(.sticky-header) .overlay-header
+  {
+    background-color: {{ opaque_color }};
+  }
+
+  .overlay-header .grid--full {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  @media only screen and (min-width: 768px) and (max-width: 1200px) {
+    .overlay-header .grid--full {
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+  }
+
+  .template-index .overlay-header-wrapper,
+  {% if collection-overlay %}.template-collection .overlay-header-wrapper, {% endif %}
+  .template-list-collections .overlay-header-wrapper,
+  .contact-page .overlay-header-wrapper
+  {
+    max-height: 0px !important;
+    min-height: 0px !important;
+  }
+
+  .template-index .overlay-header.force-hover,
+  {% if collection-overlay %}.template-collection .overlay-header.force-hover, {% endif %}
+  .template-list-collections .overlay-header.force-hover
+  .contact-page .overlay-header.force-hover
+   {
+    background-color: {{ settings.header-bg-color }};
+  }
+
+  {% if section.settings.overlay_logo != blank and section.settings.logo == blank %}
+    @media only screen and (min-width: 768px) {
+      .template-index .overlay-header.ui.sticky:not(.top) .site-header__logo-link {
+          display: none;
+      }
+      .template-index .header-section.sticky-header:not(.sticked) .overlay-header.force-hover .site-header__logo-link,
+      .template-index .header-section.sticky-header:not(.sticked) .overlay-header:hover .site-header__logo-link,
+      .template-collection .header-section.sticky-header:not(.sticked) .overlay-header.force-hover .site-header__logo-link,
+      .template-collection .header-section.sticky-header:not(.sticked) .overlay-header:hover .site-header__logo-link,
+      .template-list-collections .header-section.sticky-header:not(.sticked) .overlay-header.force-hover .site-header__logo-link,
+      .template-list-collections .header-section.sticky-header:not(.sticked) .overlay-header:hover .site-header__logo-link,
+      .contact-page .header-section.sticky-header:not(.sticked) .overlay-header.force-hover .site-header__logo-link,
+      .contact-page .ui.sticky:not(.top) .overlay-header:hover .site-header__logo-link
+      {
+        display: block;
+      }
+    }
+  {% endif %}
+</style>
+<style>
+  .color{
+     color: #8DAA35 !important;
+  }
+
+</style>
+
+{% comment %} ===== 导航弹框 (整合自 popup.liquid) ===== {% endcomment %}
+<style>
+  /* 弹框遮罩 */
+  .nav-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .nav-overlay.is-open {
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  /* 半透明遮罩层 */
+  .nav-scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  .nav-overlay.is-open .nav-scrim {
+    opacity: 1;
+  }
+
+  /* 抽屉主体 */
+  .nav-drawer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-height: 800px;
+    height: 100%;
+    background: #fff;
+    display: flex;
+    align-items: flex-start;
+    transform: translateY(-100%);
+    transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+    overflow: hidden;
+  }
+  .nav-overlay.is-open .nav-drawer {
+    {% comment %} transform: translateX(0); {% endcomment %}
+    transform: translateY(0);
+  }
+
+  /* 顶部栏 */
+  .nav-topbar {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+    flex-shrink: 0;
+  }
+
+  /* 关闭按钮 */
+  .nav-close {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 34px;
+  }
+  .nav-close svg {
+    width: 20px;
+    height: 20px;
+  }
+  .close-label {
+    font-size: 13px;
+  }
+
+  /* PC 搜索框 */
+  .nav-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    padding: 4px 14px;
+    background: #f4f4f4;
+  }
+  .nav-search svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  .nav-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* 顶部右侧链接 */
+  .nav-topbar-actions {
+    display: flex;
+    gap: 20px;
+    padding: 34px;
+  }
+  .nav-topbar-actions a {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    color: #222;
+  }
+  .nav-topbar-actions a:hover {
+    text-decoration: underline;
+  }
+
+  /* 移动端搜索 */
+  .mob-search {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+  }
+  .mob-search svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  .mob-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  /* 弹框内容区 */
+  .nav-body {
+    width: 70%;
+    height: 600px;
+    margin: auto;
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* 搜索结果层 */
+  .search-results-overlay {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: #fff;
+    overflow-y: auto;
+    z-index: 10;
+    padding: 20px;
+  }
+  .search-results-overlay.active {
+    display: block;
+  }
+
+  /* PC 三列布局 */
+  .pc-col-primary {
+    width: 220px;
+    flex-shrink: 0;
+    {% comment %} border-right: 1px solid #eee; {% endcomment %}
+    overflow-y: auto;
+    padding: 24px 0;
+  }
+  .pc-col-sub {
+    width: 220px;
+    flex-shrink: 0;
+    {% comment %} border-right: 1px solid #eee; {% endcomment %}
+    overflow-y: auto;
+    padding: 24px 0;
+  }
+  .pc-col-featured {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* 主菜单项 */
+  .pc-primary-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 28px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.15s;
+  }
+  .pc-primary-item:hover,
+  .pc-primary-item.active {
+    background: #f5f5f5;
+  }
+  .pc-primary-item a {
+    text-decoration: none;
+    color: inherit;
+  }
+  .pc-primary-item .arrow {
+    font-size: 18px;
+    color: #999;
+  }
+
+  /* 子菜单面板 */
+  .pc-submenu-panel {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0 12px;
+  }
+  .pc-submenu-panel.active {
+    display: flex;
+  }
+  .menu-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #999;
+    padding: 12px 16px 8px;
+    text-transform: uppercase;
+  }
+  .pc-submenu-item {
+    display: block;
+    padding: 9px 16px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #222;
+    border-radius: 4px;
+    transition: background 0.15s;
+  }
+  .pc-submenu-item:hover {
+    background: #f5f5f5;
+  }
+
+  /* 特色区水印 */
+  .nav-watermark {
+    font-size: 60px;
+    font-weight: 800;
+    color: #f0f0f0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    user-select: none;
+  }
+  .pc-featured-panel {
+    display: none;
+  }
+  .pc-featured-panel.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* 移动端面板 */
+  .mob-panel {
+    position: absolute;
+    inset: 0;
+    overflow-y: auto;
+    background: #fff;
+    padding: 0;
+    transition: transform 0.3s ease;
+  }
+  .mob-panel-primary {
+    transform: translateX(0);
+  }
+  .mob-panel-sub {
+    transform: translateX(100%);
+  }
+  .mob-panel-sub.active {
+    transform: translateX(0);
+  }
+  .mob-section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #999;
+    padding: 20px 24px 8px;
+    text-transform: uppercase;
+  }
+  .mob-menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 24px;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .mob-menu-item .arrow {
+    font-size: 20px;
+    color: #bbb;
+  }
+  .mob-flat-item {
+    display: block;
+    padding: 14px 24px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #222;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .mob-sub-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px 24px;
+    background: #f8f8f8;
+    border: none;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .back-icon {
+    font-size: 20px;
+  }
+  #mobSubContent a {
+    display: block;
+    padding: 14px 24px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #222;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  #mobSubContent a:hover {
+    background: #f5f5f5;
+  }
+
+  /* 响应式 */
+  .pc-only { display: flex; }
+  .mobile-only { display: none; }
+  .mob-search { display: none; }
+
+  #navOverlay .removeKey {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    cursor: pointer;
+    color: #333333;
+    font-size: 20px;
+    text-align: center;
+    line-height: 24px;
+    border-radius: 50%;
+    background: #FFFFFF;
+  }
+
+  #navOverlay input:not(.btn):focus {
+    border-bottom: none;
+  }
+
+  @media (max-width: 767px) {
+    .pc-only { display: none !important; }
+    .mobile-only { display: block !important; }
+    .mob-search { display: flex !important; }
+    .nav-drawer {
+      max-width: 100%;
+      flex-direction: column;
+      {% comment %} transform: translateX(-100%);
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1); {% endcomment %}
+    }
+    .nav-overlay.is-open .nav-drawer {
+      {% comment %} transform: translateX(0); {% endcomment %}
+    }
+    .nav-close {
+      padding: 20px 10px;
+    }
+    .nav-topbar {
+      display: none;
+      padding: 14px 16px;
+    }
+    .nav-topbar-actions { 
+      position: absolute;
+      right: 20px;
+      padding: 20px 10px;
+      {% comment %} display: none; {% endcomment %}
+    }
+    .site-header .site-header__wrapper .site-header__wrapper__left,.site-header .site-header__wrapper .site-header__wrapper__right {
+      margin: 0 16px;
+    }
+    .standalone-icon--wrapper svg {
+      margin-right: 0 !important;
+    }
+    .cart-item-count-bubble {
+      left: 30px;
+    }
+    .nav-body {
+      width: 100%;
+    }
+    .mob-sub-header {
+      background: #FFFFFF;
+    }
+    .predictive-search-results {
+      padding: 0 !important;
+    }
+    .search-result-group {
+      margin-bottom: 40px !important;
+    }
+    .predictive-search-results .product-list-wrap li {
+      width: 48% !important;
+    }
+    header.site-header,.site-header .site-header__wrapper {
+      height: 60px;
+    }
+  }
+</style>
+
+{% comment %} 导航弹框 HTML {% endcomment %}
+<div class="nav-overlay" id="navOverlay">
+  <div class="nav-scrim" id="navScrim"></div>
+
+  <div class="nav-drawer" id="navDrawer">
+
+    <button class="nav-close" id="btnNavClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span class="close-label">MENU</span>
+    </button>
+
+    <div style="flex: 1;width: 100%;">
+      <div class="nav-topbar">
+        <div class="nav-search pc-only">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="pcSearchInput" placeholder="{{ 'general.search.placeholder' | t | default: 'What Are You Looking For?' }}" autocomplete="off">
+          <div class="removeKey" id="removeKey">×</div>
+        </div>
+      </div>
+
+      <div class="mob-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="mobSearchInput" placeholder="{{ 'general.search.placeholder' | t | default: 'Search' }}" autocomplete="off">
+      </div>
+
+      <div class="nav-body">
+
+        <div class="search-results-overlay" id="searchResults">
+          <div id="searchContentContainer"></div>
+        </div>
+
+        <div class="pc-col-primary pc-only" style="flex-direction: column;">
+          {% for link in linklists[section.settings.main_linklist].links %}
+            <div class="pc-primary-item" data-pc-target="menu-{{ forloop.index }}">
+              <a href="{{ link.url }}">{{ link.title }}</a>
+              {% if link.links != blank %}<span class="arrow">&rsaquo;</span>{% endif %}
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="pc-col-sub pc-only">
+          {% for link in linklists[section.settings.main_linklist].links %}
+            {% if link.links != blank %}
+              <div class="pc-submenu-panel" id="pc-sub-menu-{{ forloop.index }}">
+                <div class="menu-label">SHOP {{ link.title }}</div>
+                {% for childlink in link.links %}
+                  <a class="pc-submenu-item" href="{{ childlink.url }}">{{ childlink.title }}</a>
+                {% endfor %}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+
+        {% comment %} <div class="pc-col-featured pc-only">
+          <div class="pc-featured-panel active" id="pc-feat-default">
+            <div class="nav-watermark">{{ shop.name }}</div>
+          </div>
+        </div> {% endcomment %}
+
+        <div class="mob-panel mob-panel-primary mobile-only" id="mobPrimary">
+          <div class="mob-section-label">CATEGORIES</div>
+          {% for link in linklists[section.settings.main_linklist].links %}
+            {% if link.links != blank %}
+              <button class="mob-menu-item" data-mob-target="menu-{{ forloop.index }}">
+                {{ link.title }} <span class="arrow">›</span>
+              </button>
+            {% else %}
+              <a class="mob-flat-item" href="{{ link.url }}">{{ link.title }}</a>
+            {% endif %}
+          {% endfor %}
+        </div>
+
+        <div class="mob-panel mob-panel-sub mobile-only" id="mobSub">
+          <button class="mob-sub-header" id="mobSubBack">
+            <span class="back-icon">‹</span>
+            <span class="back-title" id="mobSubTitle"></span>
+          </button>
+          <div id="mobSubContent"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="nav-topbar-actions">
+      <a href="{{ routes.account_login_url }}">ACCOUNT</a>
+      {% comment %} <a href="{{ routes.account_url }}">ACCOUNT</a> {% endcomment %}
+      {% comment %} <a href="/pages/wishlist">WISHLIST</a> {% endcomment %}
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  // --- 打开 / 关闭弹框 ---
+  var overlay   = document.getElementById('navOverlay');
+  var scrim     = document.getElementById('navScrim');
+  var btnOpen   = document.getElementById('menuSearchWrap');
+  var btnClose  = document.getElementById('btnNavClose');
+  var removeKey  = document.getElementById('removeKey');
+  var btnOpenPhone   = document.getElementById('menuSearchWrapPhone');
+  console.error('btnOpenPhone',btnOpenPhone)
+  function openNav() {
+    console.log('is-open');
+    overlay.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeNav() {
+    overlay.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+
+  if (btnOpen)  btnOpen.addEventListener('click', openNav);
+  if (btnOpenPhone)  btnOpen.addEventListener('click', openNav);
+  if (btnClose) btnClose.addEventListener('click', closeNav);
+  if (scrim)    scrim.addEventListener('click', closeNav);
+  if (removeKey) btnClose.addEventListener('click', closeNav);
+  
+
+  // ESC 关闭
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeNav();
+  });
+
+  // --- PC 菜单悬停逻辑 ---
+  var primaryItems = document.querySelectorAll('.pc-primary-item');
+  var subPanels    = document.querySelectorAll('.pc-submenu-panel');
+  var featDefault  = document.getElementById('pc-feat-default');
+
+  {% comment %} primaryItems[0].classList.add('active');
+  var subPanel = document.getElementById('pc-sub-1');
+  console.error('subPanel',subPanel)
+  if (subPanel) {
+    subPanel.classList.add('active');
+    if (featDefault) featDefault.style.display = 'none';
+  } else {
+    if (featDefault) featDefault.style.display = 'flex';
+  } {% endcomment %}
+
+  primaryItems.forEach(function(item) {
+    item.addEventListener('mouseenter', function() {
+      var target = this.dataset.pcTarget;
+      primaryItems.forEach(function(i) { i.classList.remove('active'); });
+      this.classList.add('active');
+
+      subPanels.forEach(function(p) { p.classList.remove('active'); });
+      var subPanel = document.getElementById('pc-sub-' + target);
+      if (subPanel) {
+        subPanel.classList.add('active');
+        if (featDefault) featDefault.style.display = 'none';
+      } else {
+        if (featDefault) featDefault.style.display = 'flex';
+      }
+    });
+  });
+
+  // --- Mobile 子菜单钻取逻辑 ---
+  var mobPrimary = document.getElementById('mobPrimary');
+  var mobSub     = document.getElementById('mobSub');
+  var mobSubBack = document.getElementById('mobSubBack');
+  var mobSubTitle   = document.getElementById('mobSubTitle');
+  var mobSubContent = document.getElementById('mobSubContent');
+
+  // 从 PC 子菜单面板中提取子菜单链接（复用已渲染的 Liquid 数据）
+  document.querySelectorAll('.mob-menu-item').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var target  = this.dataset.mobTarget;
+      var title   = this.textContent.trim().replace('›', '').trim();
+      var pcPanel = document.getElementById('pc-sub-' + target);
+
+      mobSubTitle.textContent = title;
+      mobSubContent.innerHTML = '';
+
+      if (pcPanel) {
+        var links = pcPanel.querySelectorAll('.pc-submenu-item');
+        links.forEach(function(link) {
+          var a = document.createElement('a');
+          a.href = link.href;
+          a.textContent = link.textContent;
+          mobSubContent.appendChild(a);
+        });
+      }
+
+      mobSub.classList.add('active');
+    });
+  });
+
+  if (mobSubBack) {
+    mobSubBack.addEventListener('click', function() {
+      mobSub.classList.remove('active');
+    });
+  }
+
+  // --- 搜索联动 ---
+  var searchInputs     = [document.getElementById('pcSearchInput'), document.getElementById('mobSearchInput')];
+  var resultsOverlay   = document.getElementById('searchResults');
+  var contentContainer = document.getElementById('searchContentContainer');
+
+  function debounce(fn, wait) {
+    var t;
+    return function() {
+      var args = arguments;
+      clearTimeout(t);
+      t = setTimeout(function() { fn.apply(this, args); }, wait);
+    };
+  }
+
+  // 清空输入内容
+  if (removeKey) {
+    removeKey.addEventListener('click', function() {
+      document.getElementById('pcSearchInput').value = "";
+      resultsOverlay.classList.remove('active');
+    });
+  }
+
+  searchInputs.forEach(function(input) {
+    if (!input) return;
+    input.addEventListener('input', debounce(function(event) {
+      var searchTerm = event.target.value.trim();
+      if (searchTerm.length < 2) {
+        resultsOverlay.classList.remove('active');
+        return;
+      }
+
+      const sectionId = 'predictive-search'; // 确保文件名是 predictive-search.liquid
+
+      // 1. 动态获取路由前缀
+      const routes = window.Shopify ? window.Shopify.routes.root : '/';
+      const url = `${routes}search/suggest?q=${encodeURIComponent(searchTerm)}&resources[type]=product,collection&section_id=${sectionId}`;
+
+      fetch(url)
+        .then(response => {
+          // 如果返回 404，通常是 section_id 指定的文件不存在
+          if (!response.ok) throw new Error(`Status ${response.status}: Check if sections/${sectionId}.liquid exists.`);
+          return response.text();
+        })
+        .then(html => {
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          // 注意：Shopify 会自动在 section 外层包裹一个 id 为 shopify-section-[sectionId] 的 div
+          const section = doc.querySelector(`#shopify-section-${sectionId}`) || doc.body;
+          
+          if (section) {
+            contentContainer.innerHTML = section.innerHTML;
+            resultsOverlay.classList.add('active');
+          }
+        })
+        .catch(error => {
+          console.error('Error fetching predictive search:', error);
+        });
+
+      {% comment %} const searchRoute = window.Shopify ? window.Shopify.routes.root : '/';
+       fetch(`${searchRoute}search/suggest?q=${encodeURIComponent(searchTerm)}&resources[type]=product,collection&section_id=${sectionId}`)
+        .then(response => {
+          if (!response.ok) throw new Error('Network response was not ok ' + response.status);
+          return response.text();
+        })
+        .then(html => {
+          // 处理结果
+          var doc = new DOMParser().parseFromString(html, 'text/html');
+          var section = doc.getElementById('shopify-section-predictive-search');
+          if (section) contentContainer.innerHTML = section.innerHTML;
+          resultsOverlay.classList.add('active');
+        })
+        .catch(error => console.error('Error fetching predictive search:', error)); {% endcomment %}
+
+      {% comment %} fetch(window.Shopify.routes.root + 'search/suggest?q=' + encodeURIComponent(searchTerm) + '&resources[type]=product,collection&section_id=predictive-search')
+        .then(function(res) { return res.text(); })
+        .then(function(html) {
+          var doc = new DOMParser().parseFromString(html, 'text/html');
+          var section = doc.getElementById('shopify-section-predictive-search');
+          if (section) contentContainer.innerHTML = section.innerHTML;
+          resultsOverlay.classList.add('active');
+        }); {% endcomment %}
+    }, 300));
+  });
+})();
+</script>
+{% schema %}
+{
+  "name": "t:sections.header.name",
+  "class": "header-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "sticky_header",
+      "label": "t:sections.header.settings.sticky_header.label",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_search",
+      "label": "t:sections.header.settings.enable_search.label",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:all.Logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "t:all.Logo_image"
+    },
+    {
+      "type": "select",
+      "id": "logo-placement",
+      "label": "t:sections.header.settings.logo-placement.label",
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:all.Left"
+        },
+        {
+          "value": "center",
+          "label": "t:all.Center"
+        },
+        {
+          "value": "above",
+          "label": "t:sections.header.settings.logo-placement.options.above"
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "logo_max_width",
+      "min": 50,
+      "max": 500,
+      "step": 5,
+      "unit": "t:all.px",
+      "label": "t:all.Logo_width_on_desktop",
+      "default": 125
+    },
+    {
+      "type": "range",
+      "id": "logo_max_width_mobile",
+      "min": 50,
+      "max": 150,
+      "step": 5,
+      "unit": "t:all.px",
+      "label": "t:all.Logo_width_on_mobile",
+      "info": "t:sections.header.settings.logo_max_width_mobile.info",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "logo_padding",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "t:all.px",
+      "label": "t:sections.header.settings.logo_padding.label",
+      "default": 10
+    },
+    {
+      "type": "header",
+      "content": "t:all.Mobile_navigation"
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_social_icons",
+      "label": "t:all.Show_social_media_icons",
+      "info": "t:all.To_choose_which_icons_to_display_go_to_Theme_settings__Social_media_",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "t:sections.header.settings.header-10.content"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_icons",
+      "label": "t:sections.header.settings.show_icons.label",
+      "default": true,
+      "info": "t:sections.header.settings.show_icons.info"
+    },
+    {
+      "type": "radio",
+      "id": "cart-style",
+      "label": "t:sections.header.settings.cart-style.label",
+      "options": [
+        {
+          "value": "shopping-bag",
+          "label": "t:sections.header.settings.cart-style.options.shopping_bag"
+        },
+        {
+          "value": "shopping-cart",
+          "label": "t:sections.header.settings.cart-style.options.shopping_cart"
+        }
+      ],
+      "default": "shopping-cart"
+    },
+    {
+      "type": "checkbox",
+      "id": "cart_count",
+      "label": "t:sections.header.settings.cart_count.label",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:sections.header.settings.header-14.content"
+    },
+    {
+      "type": "checkbox",
+      "id": "overlay_header_homepage",
+      "label": "t:sections.header.settings.overlay_header_homepage.label",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "overlay_header_collection",
+      "label": "t:sections.header.settings.overlay_header_collection.label",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "overlay_header_list_collection",
+      "label": "t:sections.header.settings.overlay_header_list_collection.label",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "overlay_header_contact",
+      "label": "t:sections.header.settings.overlay_header_contact.label",
+      "default": false
+    },
+    {
+      "type": "image_picker",
+      "id": "overlay_logo",
+      "label": "t:sections.header.settings.overlay_logo.label"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "label": "t:sections.header.settings.overlay_opacity.label",
+      "default": 0,
+      "unit": "t:all.percentage",
+      "info": "t:sections.header.settings.overlay_opacity.info"
+    },
+    {
+      "type": "header",
+      "content": "t:all.Country_region_selector",
+      "info": "t:all.To_add_a_country_region_go_to_your_market_settings__admin_settings_markets"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_currency_selector",
+      "label": "t:all.Enable_country_region_selector",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:all.Language_selector",
+      "info": "t:all.To_add_a_language_go_to_your_language_settings__admin_settings_languages"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_locale_selector",
+      "label": "t:all.Enable_language_selector",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:all.Navigation"
+    },
+    {
+      "type": "link_list",
+      "id": "main_linklist",
+      "label": "t:sections.header.settings.main_linklist.label",
+      "default": "main-menu"
+    },
+    {
+      "type": "select",
+      "id": "dropdown_alignment",
+      "label": "t:sections.header.settings.dropdown_alignment.label",
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:all.Left"
+        },
+        {
+          "value": "center",
+          "label": "t:all.Center"
+        },
+        {
+          "value": "right",
+          "label": "t:all.Right"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "t:sections.header.blocks.content.name",
+      "settings": [
+        {
+          "id": "mega-menu",
+          "type": "text",
+          "label": "t:all.Menu_item",
+          "info": "t:sections.header.blocks.content.settings.mega-menu.info"
+        },
+        {
+          "type": "header",
+          "content": "移动端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "mega_image_phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+        {
+          "type": "url",
+          "id": "mega_image_link",
+          "label": "Link",
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.content.settings.header-1.content"
+        },
+        {
+          "type": "image_picker",
+          "id": "mega_image_1",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "select",
+          "id": "image_1_aspect_ratio",
+          "label": "t:all.Image_aspect_ratio",
+          "default": "square",
+          "options": [
+            {
+              "value": "natural",
+              "label": "t:all.Original"
+            },
+            {
+              "value": "square",
+              "label": "t:all.Square_1_1"
+            },
+            {
+              "value": "tall",
+              "label": "t:all.Tall_2_3"
+            },
+            {
+              "value": "wide",
+              "label": "t:all.Wide_4_3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "mega_image_header_1",
+          "label": "t:all.Heading"
+        },
+        {
+          "type": "text",
+          "id": "mega_image_subheader_1",
+          "label": "t:all.Subheading"
+        },
+        {
+          "type": "checkbox",
+          "id": "overlay_text_on_image_promo_1",
+          "label": "t:all.Overlay_text_on_image",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_promo_1",
+          "label": "t:all.Overlay_text_color",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "url",
+          "id": "mega_image_link_1",
+          "label": "t:all.Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_promo_1_in_mobile_drawer",
+          "label": "t:all.Show_in_mobile_drawer",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.content.settings.header-10.content"
+        },
+        {
+          "type": "image_picker",
+          "id": "mega_image_2",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "select",
+          "id": "image_2_aspect_ratio",
+          "label": "t:all.Image_aspect_ratio",
+          "default": "square",
+          "options": [
+            {
+              "value": "natural",
+              "label": "t:all.Original"
+            },
+            {
+              "value": "square",
+              "label": "t:all.Square_1_1"
+            },
+            {
+              "value": "tall",
+              "label": "t:all.Tall_2_3"
+            },
+            {
+              "value": "wide",
+              "label": "t:all.Wide_4_3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "mega_image_header_2",
+          "label": "t:all.Heading"
+        },
+        {
+          "type": "text",
+          "id": "mega_image_subheader_2",
+          "label": "t:all.Subheading"
+        },
+        {
+          "type": "checkbox",
+          "id": "overlay_text_on_image_promo_2",
+          "label": "t:all.Overlay_text_on_image",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_promo_2",
+          "label": "t:all.Overlay_text_color",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "url",
+          "id": "mega_image_link_2",
+          "label": "t:all.Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_promo_2_in_mobile_drawer",
+          "label": "t:all.Show_in_mobile_drawer",
+          "default": true
+        },
+        {
+          "type": "image_picker",
+          "id": "mega_image_3",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "select",
+          "id": "image_3_aspect_ratio",
+          "label": "t:all.Image_aspect_ratio",
+          "default": "square",
+          "options": [
+            {
+              "value": "natural",
+              "label": "t:all.Original"
+            },
+            {
+              "value": "square",
+              "label": "t:all.Square_1_1"
+            },
+            {
+              "value": "tall",
+              "label": "t:all.Tall_2_3"
+            },
+            {
+              "value": "wide",
+              "label": "t:all.Wide_4_3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "mega_image_header_3",
+          "label": "t:all.Heading"
+        },
+        {
+          "type": "text",
+          "id": "mega_image_subheader_3",
+          "label": "t:all.Subheading"
+        },
+        {
+          "type": "checkbox",
+          "id": "overlay_text_on_image_promo_3",
+          "label": "t:all.Overlay_text_on_image",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_promo_3",
+          "label": "t:all.Overlay_text_color",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "url",
+          "id": "mega_image_link_3",
+          "label": "t:all.Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_promo_3_in_mobile_drawer",
+          "label": "t:all.Show_in_mobile_drawer",
+          "default": true
+        },
+        {
+          "type": "image_picker",
+          "id": "mega_image_4",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "select",
+          "id": "image_4_aspect_ratio",
+          "label": "t:all.Image_aspect_ratio",
+          "default": "square",
+          "options": [
+            {
+              "value": "natural",
+              "label": "t:all.Original"
+            },
+            {
+              "value": "square",
+              "label": "t:all.Square_1_1"
+            },
+            {
+              "value": "tall",
+              "label": "t:all.Tall_2_3"
+            },
+            {
+              "value": "wide",
+              "label": "t:all.Wide_4_3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "mega_image_header_4",
+          "label": "t:all.Heading"
+        },
+        {
+          "type": "text",
+          "id": "mega_image_subheader_4",
+          "label": "t:all.Subheading"
+        },
+        {
+          "type": "checkbox",
+          "id": "overlay_text_on_image_promo_4",
+          "label": "t:all.Overlay_text_on_image",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_promo_4",
+          "label": "t:all.Overlay_text_color",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "url",
+          "id": "mega_image_link_4",
+          "label": "t:all.Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_promo_4_in_mobile_drawer",
+          "label": "t:all.Show_in_mobile_drawer",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

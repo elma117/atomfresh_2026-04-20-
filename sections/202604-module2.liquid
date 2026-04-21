@@ -1,0 +1,298 @@
+{%- style -%}
+  .gift-sets-{{ section.id }} {
+    width: 90%;
+    margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px;
+    padding: 0 20px;
+  }
+
+  .gift-sets-{{ section.id }} .title {
+    font-family: 'Playfair Display', "Times New Roman", serif;
+    color: #333333;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+  }
+
+  .gift-sets-{{ section.id }} a.gift-img {
+    display: block;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .gift-sets-{{ section.id }} a.gift-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .gift-sets-{{ section.id }} a.gift-img:hover img {
+    transform: scale(1.03);
+  }
+
+  .gift-sets-{{ section.id }} .buttonWrap {
+    display: flex;
+  }
+
+  .gift-sets-{{ section.id }} .buttonWrap .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    padding: 12px 28px;
+    border: 1px solid #333;
+    border-radius: 50px;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: #333;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+  }
+
+  .gift-sets-{{ section.id }} .buttonWrap .btn:hover {
+    background-color: #333;
+    color: #fff;
+  }
+
+  @media screen and (min-width: 769px) {
+    .gift-sets-{{ section.id }} .content {
+      display: grid;
+      gap: 40px;
+      grid-template-areas: 
+        "main sub"
+        "action sub";
+      grid-template-columns: 55% 1fr;
+      grid-template-rows: auto auto;
+      align-items: center;
+    }
+    .gift-sets-{{ section.id }} .leftView { grid-area: main; }
+    .gift-sets-{{ section.id }} .rightView { grid-area: sub; }
+    .gift-sets-{{ section.id }} .rightView img {
+      max-width: 85%;
+      margin-left: auto;
+    }
+    .gift-sets-{{ section.id }} .buttonWrap {
+      grid-area: action;
+      margin-top: 15px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .gift-sets-{{ section.id }} {
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .gift-sets-{{ section.id }} .title {
+      font-size: 20px;
+      margin-bottom: 24px;
+    }
+    .gift-sets-{{ section.id }} .content {
+      display: grid;
+      gap: 20px;
+      grid-template-areas: 
+        "main main"
+        "sub action";
+      grid-template-columns: 58% 1fr;
+    }
+    .gift-sets-{{ section.id }} .leftView { grid-area: main; }
+    .gift-sets-{{ section.id }} .rightView { grid-area: sub; }
+    .gift-sets-{{ section.id }} .buttonWrap {
+      grid-area: action;
+      justify-content: flex-end;
+      align-items: flex-end;
+      padding-bottom: 4px;
+    }
+    .gift-sets-{{ section.id }} .buttonWrap .btn {
+      font-size: 12px;
+      padding: 10px 18px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="gift-sets-{{ section.id }}">
+  {% if section.settings.title != blank %}
+    <div class="title">{{ section.settings.title }}</div>
+  {% endif %}
+  
+  <div class="content">
+    {%- comment -%} 左侧大图 {%- endcomment -%}
+    <a href="{{ section.settings.link_1 }}" class="leftView gift-img">
+      {% if section.settings.image_1 != blank %}
+        {%- liquid
+            assign pc_width = 1608
+            assign phone_width = 1042
+            
+            if section.settings.image_1
+                assign pc_height = pc_width | divided_by: section.settings.image_1.aspect_ratio | round
+                assign phone_height = phone_width | divided_by: section.settings.image_1.aspect_ratio | round
+            else
+                assign pc_height = 964
+                assign phone_height = 773
+            endif
+        -%}
+
+        <picture>
+            <source media="(max-width: 760px)" 
+                srcset="{{ section.settings.image_1 | image_url: width: 828 }} 828w,
+                        {{ section.settings.image_1 | image_url: width: 640 }} 640w"
+                width="{{ phone_width }}"
+                height="{{ phone_height }}">
+            
+            <source media="(min-width: 761px)" 
+                srcset="{{ section.settings.image_1 | image_url: width: 1920 }} 1920w,
+                        {{ section.settings.image_1 | image_url: width: 1440 }} 1440w,
+                        {{ section.settings.image_1 | image_url: width: 1200 }} 1200w"
+                width="{{ pc_width }}"
+                height="{{ pc_height }}">
+            
+            <img src="{{ section.settings.image_1 | image_url: width: 1920 }}" 
+                alt="{{ section.settings.image_1.alt | escape }}" 
+                width="{{ pc_width }}"
+                height="{{ pc_height }}"
+                loading="lazy">
+        </picture>
+      {% else %}
+        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+      {% endif %}
+    </a>
+
+    {%- comment -%} 右侧小图 {%- endcomment -%}
+    <a href="{{ section.settings.link_2 }}" class="rightView gift-img">
+      {% if section.settings.image_2 != blank %}
+        {%- liquid
+            assign pc_width = 1608
+            assign phone_width = 1042
+            
+            if section.settings.image_2
+                assign pc_height = pc_width | divided_by: section.settings.image_2.aspect_ratio | round
+                assign phone_height = phone_width | divided_by: section.settings.image_2.aspect_ratio | round
+            else
+                assign pc_height = 964
+                assign phone_height = 773
+            endif
+        -%}
+
+        <picture>
+            <source media="(max-width: 760px)" 
+                srcset="{{ section.settings.image_2 | image_url: width: 828 }} 828w,
+                        {{ section.settings.image_2 | image_url: width: 640 }} 640w"
+                width="{{ phone_width }}"
+                height="{{ phone_height }}">
+            
+            <source media="(min-width: 761px)" 
+                srcset="{{ section.settings.image_2 | image_url: width: 1920 }} 1920w,
+                        {{ section.settings.image_2 | image_url: width: 1440 }} 1440w,
+                        {{ section.settings.image_2 | image_url: width: 1200 }} 1200w"
+                width="{{ pc_width }}"
+                height="{{ pc_height }}">
+            
+            <img src="{{ section.settings.image_2 | image_url: width: 1920 }}" 
+                alt="{{ section.settings.image_2.alt | escape }}" 
+                width="{{ pc_width }}"
+                height="{{ pc_height }}"
+                loading="lazy">
+        </picture>
+      {% else %}
+        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+      {% endif %}
+    </a>
+
+    {%- comment -%} 按钮区域 {%- endcomment -%}
+    {% if section.settings.button_label != blank %}
+      <div class="buttonWrap">
+        <a href="{{ section.settings.button_link }}" class="btn">
+          {{ section.settings.button_label }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "202604-module2",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "SHOP OUR GIFT SETS"
+    },
+    {
+      "type": "header",
+      "content": "First Product (Large)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "Large Image"
+    },
+    {
+      "type": "url",
+      "id": "link_1",
+      "label": "Large Image Link"
+    },
+    {
+      "type": "header",
+      "content": "Second Product (Small)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Small Image"
+    },
+    {
+      "type": "url",
+      "id": "link_2",
+      "label": "Small Image Link"
+    },
+    {
+      "type": "header",
+      "content": "Call to Action"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "GIFTS & SETS"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "header",
+      "content": "Section Spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Margin Top",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Margin Bottom",
+      "default": 80
+    }
+  ],
+  "presets": [
+    {
+      "name": "202604-module2"
+    }
+  ]
+}
+{% endschema %}

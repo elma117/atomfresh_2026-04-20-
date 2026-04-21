@@ -1,0 +1,231 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "advanced_layout_hero_PGGttg": {
+      "type": "advanced-layout--hero",
+      "disabled": true,
+      "settings": {
+        "homepage-hero-featured-content": "homepage-hero-image-selection",
+        "home-page-hero-image": "shopify://shop_images/20240131-172903.jpg",
+        "image_overlay_opacity": 0,
+        "homepage-hero-image-heading": "",
+        "homepage-hero-image-description": "",
+        "text-color": "#ffffff",
+        "homepage-hero-image-button-label": "",
+        "homepage-hero-image-link": "",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "homepage-hero-video-autoplay": true,
+        "homepage-hero-video-loop": true,
+        "homepage-hero-video-mute": false,
+        "button_text_color": "#ffffff",
+        "button_background_color": "#242424"
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "full-width"
+      }
+    },
+    "image_image_with_text_overlay_WrxeaM": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/123.jpg",
+        "image_height": "50vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": true,
+        "title": "",
+        "text": "",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "1749639107be0b437e": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_referrals_GENNqN": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/referrals/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_referrals_GENNqN"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "gift_shop_demo_NGxBNd": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "right",
+        "gift_bg_color": "#e95050"
+      }
+    },
+    "gift_shop_demo_UV7PV6": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "left",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "gift_shop_demo_xcMTJK": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "left",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "gift_shop_demo_xwUhXi": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "right",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "spring_event_banner_MncaNT": {
+      "type": "spring-event-banner",
+      "name": "spring-event-banner",
+      "settings": {
+        "title": "AtomFresh",
+        "image-pc": "shopify://shop_images/banner-pc-20260206.jpg",
+        "image-phone": "shopify://shop_images/banner-phone-20260206.jpg"
+      }
+    },
+    "spring_event_product_HkJEaP": {
+      "type": "spring-event-product",
+      "name": "spring-event-product",
+      "settings": {
+        "image_pc": "shopify://shop_images/pc-08-20260204_3.jpg",
+        "image_desktop": "shopify://shop_images/mobile-14-20260204_3.jpg",
+        "title": "Try Invigorating Scent - Zesty Citrus Sage",
+        "subTitle": "Fresh, fruity, and one of our most popular scents this season.",
+        "subTitle1": "Fresh, fruity, and one of our most popular",
+        "subTitle2": "scents this season.",
+        "desc": "GREEN.GROWING.ALIVE.",
+        "block_id": "",
+        "collection": "spring"
+      }
+    },
+    "spring_event_product2_mjTrrM": {
+      "type": "spring-event-product2",
+      "name": "spring-event-product2",
+      "settings": {
+        "image_pc": "shopify://shop_images/pc-08-20260204_4.jpg",
+        "image_desktop": "shopify://shop_images/mobile-14-20260204_4.jpg",
+        "title": "Try Intoxicating Scent - Rose Freesia Oud",
+        "subTitle": "Floral, alluring, a timeless classic and one of our all-time bestsellers.",
+        "subTitle1": "Floral, alluring, a timeless classic and one of our",
+        "subTitle2": "all-time bestsellers.",
+        "desc": "BLOOMING.LUMINOUS. ROMANTIC.",
+        "block_id": "",
+        "collection": "spring"
+      }
+    },
+    "spring_event_product3_BU4gwW": {
+      "type": "spring-event-product3",
+      "name": "spring-event-product3",
+      "settings": {
+        "image_pc": "shopify://shop_images/pc-08-20260204_5.jpg",
+        "image_desktop": "shopify://shop_images/mobile-14-20260204_5.jpg",
+        "title": "Try Captivating Scent - Sweet Jam Jasmine",
+        "subTitle": "Luscious, honeyed and a reminder of your favorite treats, our fan-loved bestseller.",
+        "subTitle1": "Luscious, honeyed and a reminder of your favorite treats, our",
+        "subTitle2": "fan-loved bestseller.",
+        "desc": "WARM.GENTLE.GOLD.",
+        "block_id": "",
+        "collection": "spring"
+      }
+    },
+    "spring_event_text_MGec7U": {
+      "type": "spring-event-text",
+      "name": "spring-event-text",
+      "settings": {
+        "title": "What's Your Choice This Spring?",
+        "subTitle1": "Don't just meet a need.",
+        "subTitle2": "Choose a feeling of being ready.",
+        "subTitle3": ""
+      }
+    },
+    "spring_event_banner2_JE7ALq": {
+      "type": "spring-event-banner2",
+      "name": "spring-event-banner2",
+      "settings": {
+        "title": "AtomFresh",
+        "image-pc": "shopify://shop_images/pc-08-20260204_1.jpg",
+        "image-phone": "shopify://shop_images/mobile-14-20260204_1.jpg"
+      }
+    }
+  },
+  "order": [
+    "advanced_layout_hero_PGGttg",
+    "main",
+    "image_image_with_text_overlay_WrxeaM",
+    "1749639107be0b437e",
+    "gift_shop_demo_NGxBNd",
+    "gift_shop_demo_UV7PV6",
+    "gift_shop_demo_xcMTJK",
+    "gift_shop_demo_xwUhXi",
+    "spring_event_banner_MncaNT",
+    "spring_event_product_HkJEaP",
+    "spring_event_product2_mjTrrM",
+    "spring_event_product3_BU4gwW",
+    "spring_event_text_MGec7U",
+    "spring_event_banner2_JE7ALq"
+  ]
+}

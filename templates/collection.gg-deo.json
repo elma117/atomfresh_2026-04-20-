@@ -1,0 +1,479 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_category_PBd6fm": {
+      "type": "custom-category",
+      "name": "custom-category",
+      "settings": {
+        "title": "Deodorants"
+      }
+    },
+    "image_slideshow_tdEWWn": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_MtM7Y6": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/2.0_-_PC.jpg",
+            "desktop-caption-heading-size": 50,
+            "desktop-caption-body-text-size": 28,
+            "text_position": "center",
+            "mobile_image": "shopify://shop_images/2.0_-_mobile.jpg",
+            "mobile-caption-heading-size": 20,
+            "mobile-caption-body-text-size": 12,
+            "mobile_text_position": "center",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 15,
+            "caption-text": "#ffffff",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_MtM7Y6"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "large",
+        "mobile_height": "medium",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_jYJnbJ": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_YaTd8d": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/all",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/atom_-03_37accf1c-b455-4df7-a0ae-d82bdea46954.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_YaTd8d"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "collection-header": {
+      "type": "template--collection--header",
+      "blocks": {
+        "collection-image": {
+          "type": "collection_image",
+          "settings": {
+            "collection-image-size": "20vh"
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "collection-image",
+        "title"
+      ],
+      "settings": {}
+    },
+    "text_rich_text_KED4D9": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_VMFBXK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Natural, Gentle yet Powerful"
+          }
+        },
+        "richtext_Hj3kcd": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>With 72-hour odor protection and refined, elegant scents, our deodorant is made for modern living—from boardrooms to barre class. Infused with skin-loving ingredients and a pH6 balance, it stays light, clean, and effective—just like your day.<br/><br/></p>",
+            "text_size": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_VMFBXK",
+        "richtext_Hj3kcd"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "text_text_adverts_aMyMV3": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_PKqcAt": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA",
+            "link": ""
+          }
+        },
+        "text_cHRjkY": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "VEGAN | CRUELTY FREE｜NO PARABEN",
+            "link": ""
+          }
+        },
+        "text_R3YBKJ": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_PKqcAt",
+        "text_cHRjkY",
+        "text_R3YBKJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "custom_class_product_MBTjbr": {
+      "type": "custom-class-product",
+      "name": "custom-class-product",
+      "settings": {
+        "title": "",
+        "richtext": "",
+        "image-pc": "shopify://shop_images/shop-pc-20251120_4.jpg",
+        "image-phone": "shopify://shop_images/shop-mb-20251120_4.jpg",
+        "link": "",
+        "collection": "deodorant-gift-guide"
+      }
+    },
+    "custom_page_product_item_JgVeUU": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "name": "custom-page-product-item",
+      "settings": {
+        "title": "Natural, Fresh, Gentle Deodorant",
+        "richtext": "<p>From our clinically proven 72-hour odor protection to luxurious scents, every formula is crafted to keep you fresh and empowered. Our unique formula combines the gentle acidity of pH6 with skin-loving, natural ingredients and a non-greasy, residue-free finish, we care for your skin as much as your lifestyle.</p>",
+        "link": "",
+        "collection": "deodorants"
+      }
+    },
+    "text_text_adverts_8xT4af": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_M4Khgm": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA",
+            "link": ""
+          }
+        },
+        "text_Gc3cWz": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "VEGAN    |   CRUELTY FREE｜NO PARABEN",
+            "link": ""
+          }
+        },
+        "text_33YNP7": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_M4Khgm",
+        "text_Gc3cWz",
+        "text_33YNP7"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "product-grid": {
+      "type": "template--collection",
+      "disabled": true,
+      "settings": {
+        "products-per-page": 4,
+        "desktop-products-per-row": 4,
+        "mobile-products-per-row": "2",
+        "pagination_options": "pagination_infinite_scrolling",
+        "desktop_position": "topbar",
+        "enable_collection_title": false,
+        "enable_collection_description": false,
+        "enable_filtering": false,
+        "show_swatch_filter_labels": false,
+        "enable_sorting": false
+      }
+    },
+    "159499053747727383": {
+      "type": "apps",
+      "blocks": {
+        "fc0bbaac-07b9-4af8-a564-33dba6892308": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fc0bbaac-07b9-4af8-a564-33dba6892308"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "text_testimonials_GBr4Fw": {
+      "type": "text--testimonials",
+      "blocks": {
+        "text_rT7jXB": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2095_99076def-0792-460b-98f3-b03b522b6c5f.jpg",
+            "testimonial_text": "<p>\"Smells great and keeps me fresh, even through intense workouts and lots of perspiration. It does not stain my clothing like others do. It slides on easily and feels comfortable on. I reapply it throughout the day. \"</p>",
+            "customer_name": "Emily Conley",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_T3JihA": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5418.jpg",
+            "testimonial_text": "<p>\"I am very impressed with this product for being natural and aluminum-free. The smell is a little different than I imagined, not bad, just different. I like the light scent. It easy glides on doesn't flake off. I like using it, very easy to use and light on my skin.\"</p>",
+            "customer_name": "Asiye Karakus",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_YzVfir": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4726.jpg",
+            "testimonial_text": "<p>\"I absolutely love ATOMFRESH's deodorant! All other deodorants irritate my skin big time to the point where it's not even worth using it, this is the only one I can use. I am a customer for life!\"</p>",
+            "customer_name": "Vanessa McLaughlin",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_WrfTcf": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20240708-114627.jpg",
+            "testimonial_text": "<p>\"I don't sweat a ton or have bad bo, unless it's extremely hot or I do a strenuous workout, but I wear deodorant just incase. Even after working out, I still feel dry and not stinky with this. I'm not sure if I think it fully smells like roses and amber, but I does have a fresh floral smell. I like it.\"</p>",
+            "customer_name": "Sokes",
+            "link": "",
+            "stars": 5
+          }
+        }
+      },
+      "block_order": [
+        "text_rT7jXB",
+        "text_T3JihA",
+        "text_YzVfir",
+        "text_WrfTcf"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "circle_images": true,
+        "title": "From Our Customers"
+      }
+    },
+    "accordion_xL3Rjx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_9WNMKf": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How is the scent different from other deodorants?",
+            "text": "<p>A: We craft fine-fragrance blends with complexity — elegant, subtle, and long-lasting without being heavy.</p>"
+          }
+        },
+        "tab_content_fhRfb6": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is it safe for sensitive skin?",
+            "text": "<p>A: Absolutely. We formulated our balm and cream for even the most delicate underarms—no baking soda, alcohol, or harsh preservatives. Instead, we use chamomile-derived bisabolol and licorice root extract to soothe irritation and redness.</p>"
+          }
+        },
+        "tab_content_LPWRbm": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does it really last all day?",
+            "text": "<p>A: Yes. Our natural active ingredients are designed to target odor-causing bacteria at the source. Whether you're on-the-go, working out, or just going about your day, you’ll stay fresh for up to 24–72 hours depending on your skin and activity level.</p>"
+          }
+        },
+        "tab_content_mjWGGb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on areas besides underarms?",
+            "text": "<p>A: Yes. Our formulas are full-body safe and tested for multi-zone use. You can apply on inner thighs, under the chest, or anywhere prone to sweat and friction.</p>"
+          }
+        },
+        "tab_content_V77qBj": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is the scent strong?",
+            "text": "<p>A: Not overly. Atomfresh is known for refined, skin-friendly scents that sit close and clean—not perfume-like. We blend floral, woody, and citrus notes into modern, subtle fragrances that never overwhelm.</p>"
+          }
+        },
+        "tab_content_D4CXnW": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it after shaving?",
+            "text": "<p>A: Yes, and it's actually a great time to apply. Our formulas are made to calm post-shave sensitivity, thanks to ingredients like stearyl glycyrrhetinate and hydrating coconut oil that reduce friction and redness.</p>"
+          }
+        },
+        "tab_content_MyEzkH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will it block sweat?",
+            "text": "<p>A: No. It lets your body breathe while keeping you completely odor-free.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_9WNMKf",
+        "tab_content_fhRfb6",
+        "tab_content_LPWRbm",
+        "tab_content_mjWGGb",
+        "tab_content_V77qBj",
+        "tab_content_D4CXnW",
+        "tab_content_MyEzkH"
+      ],
+      "disabled": true,
+      "name": "t:sections.accordion.presets.name",
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "image_slideshow_pwFLQX": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_KV7EjY": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/caring_service2.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/caring_service1.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_KV7EjY"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "custom_product_img_9GiAj7": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/pc-20251128.webp",
+        "image-phone": "shopify://shop_images/mb-20251128.webp",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "custom_category_PBd6fm",
+    "image_slideshow_tdEWWn",
+    "image_slideshow_jYJnbJ",
+    "collection-header",
+    "text_rich_text_KED4D9",
+    "text_text_adverts_aMyMV3",
+    "custom_class_product_MBTjbr",
+    "custom_page_product_item_JgVeUU",
+    "text_text_adverts_8xT4af",
+    "product-grid",
+    "159499053747727383",
+    "text_testimonials_GBr4Fw",
+    "accordion_xL3Rjx",
+    "image_slideshow_pwFLQX",
+    "custom_product_img_9GiAj7"
+  ]
+}

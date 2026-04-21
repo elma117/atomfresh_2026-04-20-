@@ -1,0 +1,399 @@
+<style>
+    .custom-block3-{{ section.id }} {
+        padding-top: 80px;
+        margin-bottom: -1px !important;
+        border-top: 1px solid #bababa;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container {
+        display: flex;
+        align-items: center;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .leftView {
+        z-index: 1;
+        {% comment %} width: 50%; {% endcomment %}
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        {% comment %} background-color: #f9f9f9; {% endcomment %}
+    }
+    
+    .custom-block3-{{ section.id }} .custom-block3-container .leftView-content {
+        {% comment %} max-width: 80%; {% endcomment %}
+        {% comment %} padding-right: 80px; {% endcomment %}
+        margin-left: calc(20%);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .custom-block3-{{ section.id }} .custom-block3-container .subTitle-pc {
+      display: block;
+      white-space: nowrap;
+    }
+    
+    .custom-block3-{{ section.id }} .custom-block3-container .subTitle-mobile {
+      display: none;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container h2 {
+        font-size: 34px;
+        font-weight: 400;
+        display: flex;
+        margin-bottom: 11px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container p {
+        font-size: 20px;
+        font-family: "Poppins";
+    }
+
+
+    .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+        z-index: 1;
+        display: inline-block;
+        color: #000000;
+        overflow: hidden;
+        position: relative;
+        border-radius: 2px;
+        margin-top: 20px;
+        width: fit-content;
+        {% comment %} border: 1px solid #FFFFFF; {% endcomment %}
+        background-color: #FFFFFF;
+
+        padding: 13px 64px;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button:after {
+      background-image: linear-gradient(90deg, transparent, hsla(0, 0%, 100%, .25), transparent);
+      content: "";
+      height: 100%;
+      left: 150%;
+      position: absolute;
+      top: 0;
+      transform: skew(-20deg);
+      width: 200%;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button:hover:after{
+      animation: shineAgain .75s cubic-bezier(.01, .56, 1, 1);
+    }
+
+    {% comment %} .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button:hover {
+        border: 1px solid #000000;
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #000;
+        /* transition: left 0.4s ease; */
+        transition: transform .45s cubic-bezier(.785, .135, .15, .86);
+        transform-origin: right center;
+        transform: scaleX(0);
+        z-index: -1;
+        
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button:hover::before {
+        /* left: 0; */
+        transform: scale(1);
+        transform-origin: left center;
+    } {% endcomment %}
+
+    .custom-block3-{{ section.id }} .custom-block3-container .rightView {
+        {% comment %} width: 50%; {% endcomment %}
+    }
+
+    .custom-block3-{{ section.id }} .custom-block3-container .rightView img {
+        width: 100%;
+        display: block;
+    }
+
+    @media only screen and (max-width: 1950px) {
+      .custom-block3-{{ section.id }} .custom-block3-container h2 {
+        font-size: 32px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container p {
+        font-size: 18px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+        font-size: 22px;
+        padding: 10px 70px;
+      }
+    }
+
+    @media only screen and (max-width: 1700px) {
+      .custom-block3-{{ section.id }} .custom-block3-container h2 {
+        font-size: 30px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container p {
+        font-size: 16px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+        font-size: 20px;
+        padding: 8px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 1550px) {
+      .custom-block3-{{ section.id }} .custom-block3-container h2 {
+        font-size: 26px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container p {
+        font-size: 16px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+        font-size: 18px;
+        padding: 6px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 1230px) {
+      .custom-block3-{{ section.id }} .custom-block3-container h2 {
+        font-size: 18px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container p {
+        font-size: 12px;
+      }
+
+      .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+        font-size: 18px;
+        padding: 6px 60px;
+      }
+    }
+
+    @media only screen and (max-width: 760px) {
+        .custom-block3-{{ section.id }} {
+          padding: 0;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container {
+            flex-direction: column;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container .leftView {
+            width: 100%;
+            align-items: flex-start;
+            position: absolute;
+            {% comment %} position: relative;
+            color: #000000; {% endcomment %}
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container .leftView-content {
+            margin: 26px 30px;
+            width: 88%;
+            padding: 0;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container .subTitle-pc {
+          display: none;
+        }
+        
+        .custom-block3-{{ section.id }} .custom-block3-container .subTitle-mobile {
+          display: block;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container h2 {
+            width: 282px;
+            font-size: 24px;
+            line-height: normal;
+            margin-bottom: 10px;
+            word-break: break-all;
+            flex-direction: column;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container p {
+            font-size: 12px;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container .rightView {
+            width: 100%;
+        }
+
+        .custom-block3-{{ section.id }} .custom-block3-container .custom-animation-button {
+            margin-top: 8px;
+
+            font-size: 14px;
+            font-weight: 600;
+            padding: 6px 20px;
+        }
+    }
+</style>
+<div class="custom-block3-{{ section.id }}" style="{% if section.settings.margin %} margin: {{ section.settings.margin }} {% endif %}">
+    <div class="custom-block3-container">
+        <div class="leftView">
+            <div class="leftView-content">
+                <div>
+                  <h2>
+                    <div>{{ section.settings.title1 }}<span style="font-family: system-ui;">,</span></div>
+                    <div>{{ section.settings.title2 }}</div>
+                  </h2>
+                  <p class="subTitle-pc">{{ section.settings.subTitle-pc }}</p>
+                  <p class="subTitle-mobile">{{ section.settings.subTitle-mobile }}</p>
+                </div>
+                <a href="{{ section.settings.link }}" class="custom-animation-button">Discover the Mini Set</a>
+            </div>
+        </div>
+        <div class="rightView">
+            {% comment %} <img src="{{ section.settings.image-pc | img_url: '1200x' }}" alt="{{ section.settings.alt }}"
+                width="100%"
+                height="100%"> {% endcomment %}
+            {%- liquid
+              assign pc_width = 1920
+              assign phone_width = 828
+              
+              if section.settings.image-pc
+                  assign pc_height = pc_width | divided_by: section.settings.image-pc.aspect_ratio | round
+              else
+                  assign pc_height = 600
+              endif
+              
+              if section.settings.image-phone
+                  assign phone_height = phone_width | divided_by: section.settings.image-phone.aspect_ratio | round
+              else
+                  assign phone_height = 1100
+              endif
+          -%}
+            <picture>
+              {%- comment -%} 移动端图片 (≤760px) {%- endcomment -%}
+              <source media="(max-width: 760px)" 
+                srcset="{{ section.settings.image-phone | image_url: width: 828 }} 828w,
+                        {{ section.settings.image-phone | image_url: width: 640 }} 640w"
+                sizes="(max-width: 760px) 721px, 100vw"
+                width="721"
+                height="{{ phone_height }}">
+              
+              {%- comment -%} 桌面端图片 (>760px) {%- endcomment -%}
+              <source media="(min-width: 761px)" 
+                srcset="{{ section.settings.image-pc | image_url: width: 1920 }} 1920w,
+                        {{ section.settings.image-pc | image_url: width: 1440 }} 1440w,
+                        {{ section.settings.image-pc | image_url: width: 1200 }} 1200w"
+                width="{{ pc_width }}"
+                height="{{ pc_height }}">
+              
+              {%- comment -%} 回退图片（旧浏览器） {%- endcomment -%}
+              <img src="{{ section.settings.image-pc | image_url: width: 1920 }}" 
+                  alt="{{ section.settings.alt | default: 'AtomFresh' | escape }}" 
+                  width="{{ pc_width }}"
+                  height="{{ pc_height }}"
+                  loading="lazy">
+            </picture>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "custom-block3",
+  "class": "section",
+  "settings": [
+    {
+        "type": "image_picker",
+        "id": "image-pc",
+        "label": "Image",
+        "info": "电脑端图片"
+    },
+    {
+        "type": "image_picker",
+        "id": "image-phone",
+        "label": "Image",
+        "info": "手机端图片"
+    },
+    {
+        "type": "url",
+        "id": "link",
+        "label": "Link",
+        "info": "Optional"
+    },
+    {
+      "type": "text",
+      "id": "title1",
+      "label": "title1",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "title2",
+      "label": "title2",
+      "default": "Text details"
+    },
+    {
+      "type": "textarea",
+      "id": "subTitle-pc",
+      "label": "电脑端描述文本"
+    },
+    {
+      "type": "textarea",
+      "id": "subTitle-mobile",
+      "label": "移动端描述文本"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    }
+  ],
+  "blocks": [
+
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        }
+      ]
+    },
+
+  ],
+  "presets": [
+    {
+      "name":"custom-block3"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

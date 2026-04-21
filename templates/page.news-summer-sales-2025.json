@@ -1,0 +1,170 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_product_img_qpFy3P": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025_summer_banner-pc.jpg",
+        "image-phone": "shopify://shop_images/2025_summer_banner-mb.jpg",
+        "link": "shopify://collections/multi-flavor-set",
+        "alt": "atomfresh summer sale",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "countdown_timer_WMHzrE": {
+      "type": "countdown-timer",
+      "blocks": {
+        "timer_complete_message_nrXhCT": {
+          "type": "timer_complete_message",
+          "disabled": true,
+          "settings": {
+            "text": "Back to School"
+          }
+        },
+        "heading_3mX44h": {
+          "type": "heading",
+          "settings": {
+            "heading": "ENROLLMENT"
+          }
+        },
+        "countdown_timer_xkfCih": {
+          "type": "countdown_timer",
+          "settings": {
+            "end_date": "08-12-2025",
+            "end_time": "23:59:55",
+            "hide_when_complete": true,
+            "time_labels": true
+          }
+        },
+        "subheading_CMK7Xg": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Build Your Routine, Boost Your Savings:Buy 2,Get 20% Off | Buy 3+, Get 30% OffNo Code Needed - Auto-Save at Checkout!"
+          }
+        }
+      },
+      "block_order": [
+        "timer_complete_message_nrXhCT",
+        "heading_3mX44h",
+        "countdown_timer_xkfCih",
+        "subheading_CMK7Xg"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/20250722-181653.png",
+        "text_alignment": "center",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "button_text_color": "#ffffff",
+        "button_background_color": "#242424",
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 0
+      }
+    },
+    "school_img_and_swiper_UxN3fQ": {
+      "type": "school-img-and-swiper",
+      "blocks": {
+        "image_TXbFbM": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/2025_summer_banner-pc-1.jpg",
+            "image-phone": "shopify://shop_images/2025_summer_banner-mb-2.jpg",
+            "link": "shopify://products/mini-deodorant-starter-set"
+          }
+        },
+        "image_9KNMfH": {
+          "type": "image",
+          "settings": {
+            "title": "AtomFresh",
+            "image-pc": "shopify://shop_images/2025_summer_banner-pc-2.jpg",
+            "image-phone": "shopify://shop_images/2025_summer_banner-mb-1.jpg",
+            "link": "shopify://collections/body-care"
+          }
+        }
+      },
+      "block_order": [
+        "image_TXbFbM",
+        "image_9KNMfH"
+      ],
+      "name": "school-img-and-swiper",
+      "settings": {
+        "title": "AtomFresh",
+        "image-pc": "shopify://shop_images/2025_summer_banner-pc-3.jpg",
+        "image-phone": "shopify://shop_images/2025_summer_banner-mb-3.jpg",
+        "link": "",
+        "margin": "80px 0px 0px 0px",
+        "margin-m": "40px 0px 40px 0px"
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": false,
+        "page_width": "full-width"
+      }
+    },
+    "custom_page_school_bUezka": {
+      "type": "custom-page-school",
+      "disabled": true,
+      "name": "custom-page-school",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025_summer_banner-pc-5_3d8d0580-b80f-419c-9a23-e46b04c5010c.jpg",
+        "image-phone": "shopify://shop_images/2025_summer_banner-mb-5.jpg",
+        "link": "shopify://collections/multi-flavor-set",
+        "alt": "Atomfresh body wash",
+        "collection": "back-to-school",
+        "margin": "70px 0px 70px 0px",
+        "margin-m": "40px 0px 10px 0px"
+      }
+    },
+    "custom_product_img_zwkbLn": {
+      "type": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025_summer_banner-pc-4.jpg",
+        "image-phone": "shopify://shop_images/2025_summer_banner-mb-4.jpg",
+        "link": "shopify://products/body-wash-deodorant-set",
+        "alt": "Atomfresh body care set",
+        "margin": "0px 0px 40px 0px",
+        "margin-m": "0px 0px 40px 0px"
+      }
+    },
+    "custom_product_img_cRakFa": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/bts-banner-pc-3.jpg",
+        "image-phone": "shopify://shop_images/bts-banner-mb-3.jpg",
+        "link": "",
+        "alt": "AtomFresh Join Our",
+        "margin": "70px 0px 70px 0px",
+        "margin-m": "40px 0px 40px 0px"
+      }
+    }
+  },
+  "order": [
+    "custom_product_img_qpFy3P",
+    "countdown_timer_WMHzrE",
+    "school_img_and_swiper_UxN3fQ",
+    "main",
+    "custom_page_school_bUezka",
+    "custom_product_img_zwkbLn",
+    "custom_product_img_cRakFa"
+  ]
+}

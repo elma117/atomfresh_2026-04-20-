@@ -1,0 +1,627 @@
+<style>
+    .{{ section.id }} .custom-index-swiper-content{
+        margin:{{ section.settings.margin }};
+        width:100%;
+        overflow: hidden;
+        /* padding:0px 30px 0 30px; */
+        box-sizing: border-box;
+        position: relative;
+    }
+    .custom-swiper-wrap{
+        overflow: hidden;
+        position: relative;
+    }
+    .custom-swipoer-phone{
+        display:none;
+    }
+
+    .swiper-container-{{ section.id }}{
+        position: relative;
+    }
+    /* 自定义分页器样式 */
+    .custom-index-swiper-content .swiper-pagination-{{ section.id }} {
+        position: absolute;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        text-align: center;
+    }
+
+
+    .swiper-container-{{ section.id }} .swiper-scrollbar{
+        display:block;
+        width:100px;
+        margin:0 auto;
+        position: relative;
+        bottom:30px;
+        left: 0;
+        right: 0;
+        height:1px;  /* 滚动条高度 */
+        background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+        z-index:10;
+    }
+
+    /* 自定义滚动条的样式 */
+    .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+        background-color: #000;  /* 滚动条的拖动部分的颜色 */
+        border-radius: 4px;  /* 滚动条的圆角 */
+        width:50% !important;
+        opacity: 1;
+    }
+
+    .swiper-wrapper {
+        align-items: flex-end !important;
+    }
+
+    .swiper-wrapper .swiper-slide .item .img{
+
+    }
+    .swiper-wrapper .swiper-slide .item .img img{
+        width:100%;
+        height:auto;
+        max-height: 80vh;
+        vertical-align: middle;
+        /* border-radius: 10px; */
+        object-fit: cover;
+        object-position: center;
+    }
+
+    {% comment %} 文本样式 {% endcomment %}
+    .{{ section.id }} .custom-index-swiper-content .desc-wrap {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-content {
+      color: #FFFFFF;
+      font-size: 20px;
+      letter-spacing: 1px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-content h1 {
+      font-size: 50px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .desc-content p {
+      font-size: 22px;
+      margin-bottom: 0;
+    }
+
+    .{{ section.id }} .custom-index-swiper-content .custom-button {
+      z-index: 1;
+      display: inline-block;
+      color: {{ section.settings.btn_text_color }};
+      font-size: 17px;
+      font-weight: 600;
+      overflow: hidden;
+      position: relative;
+      border-radius: 0;
+      margin-top: 30px;
+      padding: 15px 80px;
+      border: 1px solid #FFFFFF;
+      background-color: {{ section.settings.btn_bg_color }};
+      text-decoration: none;
+      will-change: border-color;
+      transition: border-color 0.3s ease;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      transition: transform .45s cubic-bezier(.785, .135, .15, .86);
+      transform-origin: right center;
+      transform: scaleX(0);
+      z-index: -1;
+      will-change: transform;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover {
+      border-color: #000000;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover::before {
+      transform: scaleX(1);
+      transform-origin: left center;
+  }
+
+  .{{ section.id }} .custom-index-swiper-content .custom-animation-button:focus::before {
+      transform: scaleX(1);
+  }
+
+  .sub-title-pc {
+    display:block;
+  }
+
+  .sub-title-mobile {
+    display:none;
+  }
+
+    @media only screen and (max-width: 1000px) {
+
+    }
+
+    @media only screen and (max-width: 760px) {
+        .{{ section.id }} .custom-index-swiper-content{
+            margin:{{ section.settings.margin-m }};
+            /* padding:0 22px; */
+
+        }
+        .swiper-wrapper .swiper-slide .item .img img{
+            /* max-height:82vh;   */
+            max-height:inherit;
+        }
+        .custom-swiper-pc{
+            display:none;
+        }
+        .custom-swipoer-phone{
+            display:block;
+        }
+
+        .sub-title-pc {
+          display:none;
+        }
+
+        .sub-title-mobile {
+          display:block;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-wrap {
+          left: 0;
+          bottom: 0;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: flex-start;
+          {% comment %} align-items: center; {% endcomment %}
+          justify-content: center;
+        }
+
+        {% comment %} 上下居中 {% endcomment %}
+        .{{ section.id }} .custom-index-swiper-content .desc-content {
+          width: 450px;
+          max-width: 90%;
+          margin-top: 20px;
+          letter-spacing: 0px;
+          align-items: center;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-content h1 {
+          font-size: 24px;
+          text-align: center;
+          {% comment %} font-size: 32px; {% endcomment %}
+          margin-bottom: 6px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .desc-content p {
+          {% comment %} font-size: 18px; {% endcomment %}
+          width: 230px;
+          font-size: 15px;
+          text-align: center;
+          {% comment %} margin-bottom: 14px; {% endcomment %}
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button {
+            font-size: 17px;
+            padding: 8px 26px;
+            margin-top: 24px;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button::before {
+            display: none;
+        }
+
+        .{{ section.id }} .custom-index-swiper-content .custom-animation-button:hover {
+            background-color: #000000;
+        }
+    }
+</style>
+<div class="{{ section.id }}">
+  <div class="custom-index-swiper-content">
+    <!--
+      <div class="top">
+        <h2>{{ section.settings.title }}</h2>
+        <div class="txt">{{ section.settings.richtext }}</div>
+      </div>
+    -->
+
+    <div class="custom-swiper-wrap">
+      <div class="swiper-container-{{ section.id }}">
+        <div class="swiper-wrapper" style="align-items: flex-end !important;">
+          {% for block in section.blocks %}
+            <div class="swiper-slide">
+              <div class="item">
+                <div class="img">
+                  {% if block.settings.link != blank %}
+                    <a href="{{ block.settings.link }}" title="AtomFresh {{ block.settings.title }}">
+                  {% endif %}
+                  {% comment %}
+                    <img src="{{ block.settings.image-pc | img_url: 'master' }}" class="custom-swiper-pc"   alt="AtomFresh {{ block.settings.title }}" >
+                    <img src="{{ block.settings.image-phone | img_url: 'master' }}" class="custom-swipoer-phone"   alt="AtomFresh {{ block.settings.title }}" >
+                  {% endcomment %}
+                  {% if forloop.first %}
+
+                    <img
+                      src="{{ block.settings.image-pc | img_url: '1200x' }}"
+                      srcset="
+                        {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                        {{ block.settings.image-pc | img_url: '600x' }} 600w,
+                        {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                        {{ block.settings.image-pc | img_url: '1200x' }} 1200w,
+                        {{ block.settings.image-pc | img_url: '1600x' }} 1600w,
+                        {{ block.settings.image-pc | img_url: '2100x' }} 2100w,
+                        {{ block.settings.image-pc | img_url: '2500x' }} 2500w
+                      "
+                      sizes="
+                        (max-width: 479px) 85vw,
+                        (max-width: 767px) 85vw,
+                        (max-width: 1199px) 85vw,
+                        (max-width: 1500px) 85vw,
+                        (max-width: 2100px) 85vw,
+                        85vw
+                      "
+                      alt="AtomFresh {{ block.settings.title }}"
+                      width="100%"
+                      height="100%"
+                      loading="eager"
+                      fetchpriority="high"
+                      type="image/webp"
+                      class="custom-swiper-pc"
+                    >
+
+                    <img
+                      src="{{ block.settings.image-phone | img_url: '600x' }}"
+                      srcset="
+                        {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                        {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '600x' }} 600w,
+                        {{ block.settings.image-phone | img_url: '760x' }} 760w,
+                      "
+                      sizes="
+                        (max-width: 400px) 70vw,
+                        (max-width: 500px) 70vw,
+                        (max-width: 600px) 70vw,
+                        (max-width: 760px) 70vw,
+                        70vw
+                      "
+                      width="100%"
+                      height="100%"
+                      loading="eager"
+                      fetchpriority="high"
+                      type="image/webp"
+                      class="custom-swipoer-phone"
+                      alt="AtomFresh {{ block.settings.title }}"
+                    >
+                  {% else %}
+                    <img
+                      src="{{ block.settings.image-pc | img_url: '1200x' }}"
+                      srcset="
+                        {{ block.settings.image-pc | img_url: '400x' }} 400w,
+                        {{ block.settings.image-pc | img_url: '600x' }} 600w,
+                        {{ block.settings.image-pc | img_url: '800x' }} 800w,
+                        {{ block.settings.image-pc | img_url: '1200x' }} 1200w,
+                        {{ block.settings.image-pc | img_url: '1600x' }} 1600w,
+                        {{ block.settings.image-pc | img_url: '2100x' }} 2100w,
+                        {{ block.settings.image-pc | img_url: '2500x' }} 2500w,
+                        {{ block.settings.image-pc | img_url: '3000x' }} 3000w
+                      "
+                      sizes="
+                        (max-width: 479px) 85vw,
+                        (max-width: 767px) 85vw,
+                        (max-width: 1199px) 85vw,
+                        (max-width: 1500px) 85vw,
+                        (max-width: 2100px) 100vw,
+                        100vw
+                      "
+                      alt="AtomFresh {{ block.settings.title }}"
+                      width="100%"
+                      height="100%"
+                      fetchpriority="high"
+                      class="custom-swiper-pc"
+                    >
+
+                    <img
+                      src="{{ block.settings.image-phone | img_url: '600x' }}"
+                      srcset="
+                        {{ block.settings.image-phone | img_url: '400x' }} 400w,
+                        {{ block.settings.image-phone | img_url: '500x' }} 500w,
+                        {{ block.settings.image-phone | img_url: '600x' }} 600w,
+                        {{ block.settings.image-phone | img_url: '760x' }} 760w,
+                        {{ block.settings.image-phone | img_url: '900x' }} 900w,
+                        {{ block.settings.image-phone | img_url: '1000x' }} 1000w,
+                      "
+                      sizes="
+                        (max-width: 400px) 100vw,
+                        (max-width: 500px) 100vw,
+                        (max-width: 600px) 100vw,
+                        (max-width: 760px) 100vw,
+                        100vw
+                      "
+                      width="100%"
+                      height="100%"
+                      fetchpriority="high"
+                      class="custom-swipoer-phone"
+                      alt="AtomFresh {{ block.settings.title }}"
+                    >
+                  {% endif %}
+
+                  {% if block.settings.link != blank %} </a> {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <!-- Scrollbar -->
+        {% comment %} <div class="swiper-scrollbar"></div> {% endcomment %}
+      </div>
+
+      <div class="desc-wrap">
+        <div class="desc-content">
+          <h1>{{ section.settings.title }}</h1>
+          <div class="sub-title-pc">
+            <p>{{ section.settings.subTitle_pc }}</p>
+          </div>
+          <div class="sub-title-mobile">
+            <p>{{ section.settings.subTitle_mobile }}</p>
+            <p>{{ section.settings.subTitle2_mobile }}</p>
+          </div>
+          {%- if section.settings.link != blank -%}
+            <a href="{{ section.settings.link }}" class="custom-button {% if section.settings.button_animation %}custom-animation-button{% endif %}">Shop Up To 40% Off</a>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+    <!-- custom-swiper-m -->
+  </div>
+  <!-- custom-index-swiper-content end -->
+
+  <!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> -->
+  {% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>   {% endcomment %}
+</div>
+<!-- section.id  end -->
+
+{% comment %} <script src="{{ 'swiper-bundle.min.js' | asset_url }}"></script> {% endcomment %}
+
+{% comment %}
+  <script>
+    // 初始化 Swiper
+    var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1,
+      spaceBetween: 40,
+      loop: false,
+      speed: 1000,
+      autoplay: {
+        delay: 4000,  // 第一次延迟 4000ms
+        disableOnInteraction: false,
+      },
+      scrollbar: {
+        el: '.swiper-scrollbar',
+        hide: false,
+        draggable: true,
+        dragSize: 'auto',
+        dragRatio: 0.5,
+      },
+      breakpoints: {
+        1024: {
+          slidesPerView: 1,
+        },
+        768: {
+          slidesPerView: 1,
+        },
+        480: {
+          slidesPerView: 1,
+        }
+      },
+      // 监听切换事件
+      on: {
+        slideChange: function() {
+          // 从第二次切换开始,将延迟改为 6000ms
+          if (this.autoplay && this.autoplay.running) {
+            this.params.autoplay.delay = 7000;
+            console.log(this.params.autoplay.delay)
+          }
+        }
+      }
+    });
+  </script>
+{% endcomment %}
+
+{% comment %} <script>
+  // 初始化计数器
+  var slideChangeCount = 0;
+
+  // 初始化 Swiper
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1,
+      spaceBetween: 40,
+      loop: false,
+      speed: 1000,
+      autoplay: {
+          delay: 4000,  // 第一次和第二次延迟 4000ms
+          disableOnInteraction: false,
+      },
+      scrollbar: {
+          el: '.swiper-scrollbar',
+          hide: false,
+          draggable: true,
+          dragSize: 'auto',
+          dragRatio: 0.5,
+      },
+      breakpoints: {
+          1024: {
+              slidesPerView: 1,
+          },
+          768: {
+              slidesPerView: 1,
+          },
+          480: {
+              slidesPerView: 1,
+          }
+      },
+      // 监听自动播放开始事件
+      on: {
+          autoplayTimeLeft: function(s, time, progress) {
+              // 实时输出剩余时间调试信息
+              {% comment %} console.log('剩余时间: ' + Math.ceil(time) + 'ms, 进度: ' + (progress * 100).toFixed(2) + '%'); {% endcomment %}
+          },
+          slideChangeTransitionStart: function() {
+              slideChangeCount++;
+              {% comment %} console.log('=== 第 ' + slideChangeCount + ' 次切换 ==='); {% endcomment %}
+              {% comment %} console.log('当前索引: ' + this.activeIndex); {% endcomment %}
+
+              // 前两次切换后仍保持 4000ms，第三次切换后改为 7000ms
+              if (slideChangeCount >= 2) {
+                  this.params.autoplay.delay = 7000;
+                  {% comment %} console.log('延迟已改为: 7000ms'); {% endcomment %}
+              } else {
+                  {% comment %} console.log('当前延迟: 4000ms'); {% endcomment %}
+              }
+          },
+          autoplayStart: function() {
+              {% comment %} console.log('自动播放已启动'); {% endcomment %}
+          },
+          autoplayStop: function() {
+              {% comment %} console.log('自动播放已停止'); {% endcomment %}
+          }
+      }
+  });
+
+  // 初始状态输出
+  {% comment %} console.log('Swiper 初始化完成'); {% endcomment %}
+  {% comment %} console.log('初始延迟: ' + swiper.params.autoplay.delay + 'ms'); {% endcomment %}
+</script> {% endcomment %}
+
+{% schema %}
+{
+  "name": "custom-index-banner2",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle_pc",
+      "label": "电脑端副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle_mobile",
+      "label": "移动端第一个副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "text",
+      "id": "subTitle2_mobile",
+      "label": "移动端第二个副标题",
+      "default": "Text details"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+    {
+      "type": "text",
+      "id": "margin",
+      "label": "Heading",
+      "default": "0px 0px 0px 0px",
+      "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "text",
+      "id": "margin-m",
+      "label": "margin",
+      "default": "0px 0px 0px 0px",
+      "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px"
+    },
+    {
+      "type": "richtext",
+      "id": "richtext",
+      "label": "Text",
+      "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_animation",
+      "label": "显示按钮动画",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "btn_bg_color",
+      "label": "按钮颜色",
+      "default": "transparent"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "按钮字体颜色",
+      "default": "#FFFFFF"
+    },
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "AtomFresh"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+          "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+          "info": "手机端图片"
+        },
+
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-index-banner2"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

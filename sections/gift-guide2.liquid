@@ -1,0 +1,129 @@
+<style>
+    [id^="shopify-section-template-"][id*="gift_guide2"] {
+        position: sticky !important;
+        top: 100px !important;
+        z-index: 500 !important;
+    }
+
+    .gift-guide2 .gift-guide2-container {
+        position: relative;
+    }
+
+    .gift-guide2 .gift-guide2-content {
+        width: 100%;
+        color: #FFFFFF;
+        font-size: 17px;
+        font-family: "Times New Roman", Times, serif;
+        background-color: #443933;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 100px;
+        margin-top: -1px;
+        padding-block: 16px;
+    }
+
+    .gift-guide2 .gift-guide2-content a {
+        color: #FFFFFF;
+        font-size: 17px;
+        height: 26px;
+        border-bottom: 1px solid #443933;
+    }
+
+    
+    .gift-guide2 .gift-guide2-content a:hover {
+        {% comment %} text-decoration: underline; {% endcomment %}
+        border-bottom: 1px solid #fff;
+    }
+
+    .gift-guide2 .gift-guide2-content p {
+        margin: 0;
+    }
+
+    @media screen and (max-width: 1007px) {
+        [id^="shopify-section-template-"][id*="gift_guide2"] {
+            position: sticky !important;
+            top: 87px !important;
+            z-index: 500 !important;
+        }
+
+        .gift-guide2 .gift-guide2-content {
+            gap: 25px;
+        }
+
+        .gift-guide2 .gift-guide2-content a {
+            font-size: 12px;
+            height: 19px;
+        }
+    }
+</style>
+<div class="gift-guide2">
+    <div class="gift-guide2-container">
+        <nav class="gift-guide2-content">
+            {% for block in section.blocks %}
+            {% comment %} <p>{{ block.settings.desc | escape }}</p> {% endcomment %}
+            <a class="scroll-link" href="{{ block.settings.desc | escape }}">{{ block.settings.desc | escape }}</a>
+            {% endfor %}
+        </nav>
+    </div>
+</div>
+
+<script>
+    {% comment %} 锚点添加平滑效果 {% endcomment %}
+    // 获取所有滚动链接元素
+    const scrollLinks = document.querySelectorAll('.scroll-link');
+
+    // 添加点击事件监听器
+    scrollLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // 获取目标元素
+            const targetId = this.getAttribute('href');
+            const targetElement = document.getElementById(targetId);
+            
+            if (targetElement) {
+                // 平滑滚动到目标位置
+                window.scrollTo({
+                    top: targetElement.offsetTop - 130,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+
+{% schema %}
+{
+    "name": "gift-guide2",
+    "settings": [
+        {
+            "type": "header",
+            "content": "布局设置"
+        },
+    ],
+    "blocks": [
+        {
+            "type": "text",
+            "name": "text",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "desc",
+                    "label": "文本"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "gift-guide2"
+        }
+    ],
+    "disabled_on": {
+        "templates": ["collection"],
+        "groups": ["header", "footer"]
+    }
+}
+{% endschema %}

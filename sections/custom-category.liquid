@@ -1,0 +1,167 @@
+{% assign current_url = request.path %}
+{% assign main_menu = linklists['main-menu'] %}
+{% assign current_link = nil %}
+{% assign parent_menu_title = nil %}
+
+{% assign title = section.settings.title %} <!-- 获取 schema 中配置的动态标题 -->
+  
+{% assign urban_link = linklists['main-menu'].links | where: "title", title | first %}
+
+<div class="custom-category">
+ <div class="wrap"> 
+  <h2>{{ title }}</h2>
+	{% comment %} 
+{% for link in main_menu.links %}
+  {% if link.url == current_url %}
+    <!-- 如果当前链接是一级菜单，直接显示菜单名称 -->
+    <h2 title="{{ link.title }}">{{ link.title }}</h2>
+    {% assign current_link = link %}
+    {% break %}
+  {% elsif link.links %}
+    <!-- 检查当前链接是否是二级菜单项，循环查找二级菜单 -->
+    {% for sublink in link.links %}
+      {% if sublink.url == current_url %}
+        <h2 title="{{ sublink.title }}">{{ sublink.title }}</h2>  <!-- 显示二级菜单的名称 -->
+        {% assign current_link = sublink %}
+        {% assign parent_menu_title = link.title %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+<!-- 如果是二级菜单，显示其父级菜单名称 -->
+<!-- {% if current_link and parent_menu_title %}
+  <p>父级菜单：{{ parent_menu_title }}</p>
+{% endif %} -->
+ {% endcomment %}
+<div class="line"></div>
+
+
+
+<div class="custom-two-category">
+
+  {% if urban_link %}
+    <!-- Display the menu title directly here -->
+    <!-- <h2>{{ urban_link.title }}</h2> -->
+
+    {% if urban_link.links != empty %}
+      <ul class="">
+        {% for sublink in urban_link.links %}
+           <li class="{% if sublink.url == current_url %}at{% endif %}">
+            <a href="{{ sublink.url }}" title="{{ sublink.title }}">{{ sublink.title }}</a>
+
+            {% if sublink.links != empty %}
+              <ul class="">
+                {% for subsub in sublink.links %}
+                  <li class="{% if subsub.url == current_url %}at{% endif %}">
+                    <a href="{{ subsub.url }}" title="{{ subsub.title }}">{{ subsub.title }}</a>
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endif %}
+</div>
+
+  </div>
+</div> <!--custom-category end -->
+
+<style>
+.custom-category{
+  width:100%;
+  padding:0 5%;
+  font-family: var(--header-font-stack);
+  margin:20px 0 0 0;
+      box-sizing: border-box;
+}  
+
+
+.custom-category .wrap{
+  padding:0 10px;
+      box-sizing: border-box;
+}  
+.custom-category h2{
+  width:100%;
+  font-size:18px;
+  -webkit-text-stroke: 0.3px;
+  text-transform: uppercase;
+  /* display:none; */
+} 
+.custom-category .line{
+  width:100%;
+  margin:10px 0 0;
+  background: #ccc;
+  height:1px;
+}
+.custom-two-category ol, .custom-two-category ul{
+      list-style: none;
+}    
+.custom-two-category ul{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+  margin:0;
+}  
+.custom-two-category  ul li{
+  margin:10px 35px 10px 0;
+ padding: 0 0 2px 0;
+  font-size:14px;
+  color:#000;
+  font-family: var(--navigation-font-stack);
+}  
+.custom-two-category  ul li.at{
+  border-bottom:1px solid #000;
+   -webkit-text-stroke: 0.3px;
+
+}  
+@media only screen and (max-width: 750px) {
+  .custom-category{
+  padding: 0 25px
+}
+.custom-category .wrap{
+  padding:0 6px;
+}  
+  .custom-category h2{
+    font-size:16px;
+  }
+  .custom-two-category  ul li{
+    font-size:12px;
+  }
+}
+  
+</style>
+
+{% schema %}
+  {
+  "name": "custom-category",
+
+    "settings": [
+       {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Heading",
+          "default": "Text details"
+        },
+    ],
+
+
+      "presets": [
+    {
+      "name": "custom-category"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+    
+  }
+{% endschema %}

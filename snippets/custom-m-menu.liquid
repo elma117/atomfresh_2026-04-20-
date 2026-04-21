@@ -1,0 +1,529 @@
+{% assign menu = linklists[section.settings.main_linklist] %}
+{% comment %} {% liquid 
+  assign block = mega-menu
+%} {% endcomment %}
+{% for link in menu.links %}
+  {% liquid
+    assign link-title = link.title | strip | downcase
+    assign is-mega-menu = false
+
+    assign show_first_promo_image = false
+    assign show_second_promo_image = false
+
+    for block in section.blocks
+      if block.settings.show_promo_1_in_mobile_drawer == true and block.settings.mega_image_1
+        assign show_first_promo_image = true
+      endif
+
+      if block.settings.show_promo_2_in_mobile_drawer == true and block.settings.mega_image_2
+        assign show_second_promo_image = true
+      endif
+
+      assign block-title = block.settings['mega-menu'] | strip | downcase
+      if block-title == link-title
+        if show_first_promo_image == true or show_second_promo_image == true
+          assign is-mega-menu = true
+        endif
+      endif
+    endfor
+  %}
+{% endfor %}
+{% comment %} leon 2025-11-12 {% endcomment %}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+{% comment %} <script src="https://code.jquery.com/jquery-3.6.0.min.js"</script> {% endcomment %}
+
+{% comment %} leon 2025-11-12 {% endcomment %}
+<style>
+   .mega-menu-wrapper .mega-menu-block:not(.no--content){
+     padding:0;
+   }
+  .mega-menu-wrapper .mega-menu-block .mega-menu--links{
+    gap:0 !important;
+    border-right:.5px solid #000;
+    padding-top: 50px;
+   }
+
+   li.mega-menu-promo-card .mega-menu-promo-wrapper .mega-menu-promo-image{
+     padding:24px 0;
+   }
+  .site-header .site-header__wrapper{
+      height:75px;
+    overflow: hidden;
+  }
+  header.site-header{
+    height:75px;
+    overflow: hidden;
+    /* display: flex;
+    align-items: center;  */
+  }
+  .menu-toggle{
+    background: none;
+    border: none;
+    font-size:20px;
+  }
+  .menu-bg{
+    position: fixed;
+    top: 0;
+    left:-100%;
+    width:100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.7);
+    z-index:1;
+
+  }
+  .menu-bg.at{
+    left:0;
+  }
+      .nav-container {
+              position: fixed;
+              top: 0;
+              left: -100%;
+              width:90%;
+              height: 100vh;
+              background: #fff;
+              color: #000;
+              padding:60px 30px;
+              overflow: hidden;
+              transition: left 0.3s ease-in-out;
+              z-index:1000;
+          }
+      .nav-container.active {
+              left: 0;
+          }
+          .menu, .submenu {
+              list-style: none;
+              padding: 0;
+              margin: 0;
+          }
+          .menu li {
+              /* border-bottom: 1px solid #555; */
+              cursor: pointer;
+              text-align: left;
+              padding:9px 0 9px 0;
+              font-size: 20px;
+             line-height: 24px;
+              margin:0;
+              position: relative;
+              font-family: var(--header-font-stack);
+            text-transform: uppercase;
+            color:#000;
+          }
+
+    .submenu li {
+
+    cursor: pointer;
+    text-align: left;
+    padding: 4px 0 4px 0;
+    font-size: 20px;
+    line-height: 24px;
+    margin:0;
+    position: relative;
+    font-family: var(--header-font-stack);
+    text-transform: capitalize;
+    color:#000;
+    }
+    .drawer#NavDrawer a{
+    color:#000;
+    }
+    .submenu li a{
+    color:#000;
+    }
+
+    .submenu-container .tag {
+      color: #fff;
+      font-size: 9px;
+      {% comment %} font-weight: bold !important; {% endcomment %}
+      {% comment %} line-height: 1.5; {% endcomment %}
+      height: 15px;
+      line-height: 15px;
+      margin-left: 8px;
+      padding: 1px 5px;
+      border-radius: 0px;
+      background: #ae1e24;
+      font-family: Poppins, sans-serif;
+    }
+
+    .submenu-container .black-tag {
+      color: #fff;
+      font-size: 9px;
+      font-weight: 600;
+      height: 15px;
+      line-height: 15px;
+      margin-left: 8px;
+      padding: 1px 5px;
+      border-radius: 0px;
+      background: #000000;
+      font-family: Poppins, sans-serif;
+    }
+
+    .submenu-container .new-tag {
+      position: absolute;
+      top: 13px;
+      right: 13px;
+      left: auto;
+      font-size: 8px !important;
+      font-weight: 600 !important;
+      color: #fff;
+      height: 14px;
+      line-height: 16px;
+      margin-left: 4px;
+      padding: 0 6px;
+      border-radius: 0px;
+      background: #ae1e24;
+      font-family: Poppins, sans-serif;
+    }
+          .menu li:hover, .submenu li:hover, .back-btn:hover, .close-btn:hover {
+
+          }
+          .submenu-container {
+              position: absolute;
+              top: 0;
+              left: -100%;
+              width: 100%;
+              height: 100%;
+              background: #fff;
+              display: flex;
+              flex-direction: column;
+              transition: left 0.3s ease-in-out;
+             padding: 5px 30px 50px;
+              box-sizing: border-box;
+          }
+          .submenu-container.active {
+              left: 0;
+          }
+          .submenu-title {
+              text-align: left;
+              font-size: 17px;
+              font-weight: 600;
+              padding: 0 0 12px 0;
+              background: #fff;
+              color:#000;
+            font-family: var(--header-font-stack);
+                text-transform: uppercase;
+          }
+          .back-btn {
+              padding:20px 0;
+              background: #fff;
+              text-align: left;
+              cursor: pointer;
+              color: #000;
+              /* border-bottom: 1px solid #ccc; */
+              display: flex;
+              align-items: center;
+              align-content: center;
+              justify-content: flex-start;
+              flex-wrap: nowrap;
+              font-size:15px;
+              font-family: var(--header-font-stack);
+              line-height: normal;
+          }
+        .menu-svg{
+              padding: 0 8px 0 0px;
+              margin-top:-1px;
+        }
+          .menu-close-btn {
+              position: absolute;
+              top: 15px;
+              right: 20px;
+              font-size: 20px;
+              background: none;
+              border: none;
+              color: #000;
+              cursor: pointer;
+              z-index:1000;
+            font-weight: 100;
+            font-family: "Poppins Medium", serif;
+          }
+      #submenu1 .levels3 {
+        border-bottom: none;
+      }
+
+      #submenu1 li:last-of-type {
+        margin: 10px 0 0;
+        padding-top: 10px;
+        padding-bottom: 0;
+        border-top: .5px solid #000;
+      }
+      .levels3{
+      display: flex;
+      flex-wrap: wrap;
+      line-height: 28px;
+      margin: 10px 0 0 0;
+      border-bottom: .5px solid #000;
+      padding: 0 0 16px 0;
+      }
+      .levels3 a{
+      width:100%;
+      padding:1px 0px 0px 0px;
+      display:block;
+      font-size: 13px;
+      font-weight: 400;
+      color:	#000000 !important;
+      text-transform: capitalize;
+      }
+    .levels3 a.levels3-bg1{
+
+    }
+    .levels3 a.levels3-bg2{
+
+    }
+   .sub_link_line{
+     margin:12px 0 9px 0;
+     width:100%;
+     height:1px;
+     background: #ccc;
+     display:none;
+   }
+  /* phone */
+  @media only screen and (max-width: 750px) {
+
+   .mobile-nav-bar-wrapper .mobile-grid--table .grid__item{
+     margin:0;
+   }
+      .menu li, .submenu li{
+          font-size:18px;
+          font-weight: 600;
+        }
+        .menu li:last-of-type a {
+          {% comment %} color: #f6310f !important; {% endcomment %}
+        }
+  /* 图标 */
+  .has-search-icon .site-nav--mobile .js-drawer-open-right-link, .has-search-icon .site-nav--mobile .search-button{
+    display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+  .standalone-icon--wrapper:not(.icon-no-padding){
+    display: flex;
+          align-items: center;
+       margin: 0 5px 0 0px;
+  }
+
+  }
+</style>
+
+<div class="menu-bg">
+  <div class="nav-container">
+    <button class="menu-close-btn">X</button>
+    <ul class="menu">
+      {% for link in menu.links %}
+        {% if link.levels > 0 %}
+          <li data-target="submenu{{ forloop.index }}">
+            {{ link.title }}
+          </li>
+        {% else %}
+          <li>
+            <a href="{{ link.url }}" class="">{{ link.title }}</a>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+
+    {% comment %}
+      二级、三级菜单栏
+    {% endcomment %}
+    {% for link in menu.links %}
+      {% if link.levels > 0 %}
+        <div class="submenu-container" id="submenu{{ forloop.index }}">
+          <div class="back-btn">
+            <div class="menu-svg">
+              <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="1.24779" height="8.49127" transform="matrix(0.707087 -0.707126 0.707087 0.707126 0.289062 5.99609)" fill="black"></rect><rect width="1.24779" height="8.44974" transform="matrix(0.707087 0.707126 -0.707087 0.707126 6.29395 0)" fill="black"></rect>
+              </svg>
+            </div>
+            <span> BACK </span>
+          </div>
+          {% if forloop.first %}
+          <div class="submenu-title">{{ link.title }}</div>
+          {% elsif link.title=='Sets' %}
+          <div class="submenu-title">{{ link.title }}</div>
+          <a href="{{ link.url }}" class="submenu-title" style="padding: 4px 0 4px 0;text-transform: capitalize;font-size: 18px;">All Set</a>
+          {% else %}
+          <div class="submenu-title">{{ link.title }}</div>
+          <a href="{{ link.url }}" class="submenu-title" style="padding: 4px 0 4px 0;text-transform: capitalize;font-size: 18px;">Shop All</a>
+          {% endif %}
+          <ul class="submenu" style="flex: 1;">
+            {% for sub_link in link.links %}
+              {% if sub_link.levels > 0 %}
+                <div class="sub_link_line"></div>
+                <li style="{% if forloop.index==1 or forloop.index==2 %}margin-bottom: 4px;{% endif %}">
+                  {{ sub_link.title }}
+                  <div class="levels3" style="{% if forloop.last %}padding-bottom: 30px;{% endif %}">
+                    {% for sub_sub_link in sub_link.links %}
+                      <a href="{{ sub_sub_link.url }}" style="display: flex;align-items: center;">
+                        <span>{{ sub_sub_link.title }}</span>{% if sub_sub_link.title=='Sweet Jam Jasmine' %}<span class="black-tag">HOT</span>{% endif %}
+                      </a>
+                    {% endfor %}
+                    <!-- <a href="">Iris</a> -->
+                  </div>
+                </li>
+
+              {% else %}
+                <li style="display: flex;align-items: center;">
+                  <a href="{{ sub_link.url }}"> {{ sub_link.title }} </a>
+                  {% if sub_link.title=='Spring Guide' %}
+                    <span class="tag">LIMITED</span>
+                  {% endif %}
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+          {% comment %} 2025-11-14 Yanice {% endcomment %}
+           {% comment %} {{show_first_promo_image}}-block.settings.mega_image_1={{section.blocks[0].settings.mega_image_1 }} {% endcomment %}
+          {%- liquid
+            assign current_index = forloop.index | minus: 1
+            assign phone_width = 828
+            
+            if section.blocks[current_index].settings.mega_image_phone
+                assign phone_height = phone_width | divided_by: section.blocks[current_index].settings.mega_image_phone.aspect_ratio | round
+            else
+                assign phone_height = 657
+            endif
+          -%}
+          {% if section.blocks[current_index].settings.mega_image_phone %}
+          {% comment %} Leon 2025-12-9 {% endcomment %}
+          <a href="{{ section.blocks[current_index].settings.mega_image_link }}" aria-label="Shop {{ link.title }}" style="position: relative;">
+            <picture>
+              <source media="(max-width: 1500px)" 
+                srcset="{{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 828 }} 828w,
+                        {{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 640 }} 640w"
+                width="{{ phone_width }}"
+                height="{{ phone_height }}"
+              >
+              
+              <img src="{{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 572 }}" 
+                  alt=""
+                  width="{{ phone_width }}"
+                  height="{{ phone_height }}"
+                  style="max-width: 444px;"
+                  loading="lazy"
+                >
+            </picture>
+            {% if forloop.first %}
+              <span class="new-tag">NEW</span>
+            {% endif %}
+          </a>
+          {% comment %} Leon 2025-12-9 {% endcomment %}
+
+          {% comment %} <a href="{{ section.blocks[current_index].settings.mega_image_link }}">
+            <picture>
+              <source media="(max-width: 1500px)" 
+                srcset="{{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 828 }} 828w,
+                        {{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 640 }} 640w"
+                width="{{ phone_width }}"
+                height="{{ phone_height }}">
+              
+              <img src="{{ section.blocks[current_index].settings.mega_image_phone | image_url: width: 572 }}" 
+                  alt="{{ section.blocks[current_index].settings.title | escape }}" 
+                  width="{{ phone_width }}"
+                  height="{{ phone_height }}"
+                  style="max-width: 444px;">
+            </picture>
+          </a> {% endcomment %}
+          {% endif %}
+          {% comment %} 2025-11-14 Yanice {% endcomment %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <!-- nav-container end -->
+</div>
+<!-- menu end -->
+
+{% comment %} leon 2025-11-12 {% endcomment %}
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    {% comment %} console.log('menu OK'); {% endcomment %}
+    const menuToggle = document.querySelector('.menu-toggle');
+    if (menuToggle) {
+      menuToggle.addEventListener('click', function() {
+        document.querySelector('.nav-container').classList.add('active');
+        document.querySelector('.menu-bg').classList.add('at');
+
+        disableScroll();
+      });
+    }
+
+    // 禁止页面滚动
+    function disableScroll() {
+      document.body.style.overflow = 'hidden';
+      
+      // 对于移动端，还可以防止触摸滚动
+      document.addEventListener('touchmove', preventTouchScroll, { passive: false });
+    }
+
+    // 恢复页面滚动
+    function enableScroll() {
+      document.body.style.overflow = '';
+      
+      // 移除触摸滚动阻止
+      document.removeEventListener('touchmove', preventTouchScroll);
+    }
+
+    // 阻止触摸滚动
+    function preventTouchScroll(e) {
+        e.preventDefault();
+    }
+
+    const menuCloseBtn = document.querySelector('.menu-close-btn');
+    if (menuCloseBtn) {
+      menuCloseBtn.addEventListener('click', function() {
+        document.querySelector('.nav-container').classList.remove('active');
+        const submenus = document.querySelectorAll('.submenu-container');
+        submenus.forEach(submenu => submenu.classList.remove('active'));
+        document.querySelector('.menu-bg').classList.remove('at');
+
+        enableScroll();
+      });
+    }
+
+    const menuItems = document.querySelectorAll('.menu li');
+    menuItems.forEach(function(item) {
+      item.addEventListener('click', function() {
+        const target = this.getAttribute('data-target');
+        if (target) {
+          document.getElementById(target).classList.add('active');
+        }
+      });
+    });
+
+    const backBtns = document.querySelectorAll('.back-btn');
+    backBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        this.closest('.submenu-container').classList.remove('active');
+      });
+    });
+  });
+</script>
+
+{% comment %} 原本手机菜单script并且依赖于jq，jq不可延迟加载 {% endcomment %}
+{% comment %}
+  <script>
+      $(document).ready(function(){
+        {% comment %} console.log('menu OK'); {% endcomment %}
+       $('.menu-toggle').click(function(){
+              $('.nav-container').addClass('active');
+             $('.menu-bg').addClass('at');
+          });
+
+          $('.menu-close-btn').click(function(){
+              $('.nav-container').removeClass('active');
+              $('.submenu-container').removeClass('active');
+              $('.menu-bg').removeClass('at');
+          });
+
+          $('.menu li').click(function(){
+              var target = $(this).data('target');
+              $('#' + target).addClass('active');
+          });
+
+          $('.back-btn').click(function(){
+              $(this).closest('.submenu-container').removeClass('active');
+          });
+      });
+  </script>
+{% endcomment %}
+
+{% comment %} leon 2025-11-12 {% endcomment %}

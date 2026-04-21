@@ -1,0 +1,220 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "full-width"
+      }
+    },
+    "custom_product_img_jmMBqN": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/brand-banner-3.jpg",
+        "image-phone": "shopify://shop_images/brand-m-3.jpg",
+        "link": "",
+        "alt": "AtomFresh Brand",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_VGGymD": {
+      "type": "custom-product-img",
+      "blocks": {
+        "text_EC6wPp": {
+          "type": "text",
+          "settings": {
+            "title": "Text details",
+            "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_EC6wPp"
+      ],
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20250925-173837.jpg",
+        "image-phone": "shopify://shop_images/20250925-173825.jpg",
+        "link": "",
+        "alt": "AtomFresh Life",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_brand_swiper1_xEGTJb": {
+      "type": "custom-brandday-swiper1",
+      "blocks": {
+        "image_picker_MwHG8Q": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-17.jpg",
+            "image-phone": "shopify://shop_images/brand-m-4.jpg"
+          }
+        },
+        "image_picker_gUVKEV": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-16.jpg",
+            "image-phone": "shopify://shop_images/brand-m-8.jpg"
+          }
+        },
+        "image_picker_JqMjYB": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-14.jpg",
+            "image-phone": "shopify://shop_images/brand-m-6.jpg"
+          }
+        },
+        "image_picker_T3rXeQ": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-15.jpg",
+            "image-phone": "shopify://shop_images/brand-m-5.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_MwHG8Q",
+        "image_picker_gUVKEV",
+        "image_picker_JqMjYB",
+        "image_picker_T3rXeQ"
+      ],
+      "name": "custom-brand-swiper1",
+      "settings": {
+        "title": "",
+        "link": "shopify://products/natural-deodorant-balm",
+        "alt": "AtomFresh Deodorant"
+      }
+    },
+    "custom_product_img_KCLtJq": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/brand-banner-5.jpg",
+        "image-phone": "shopify://shop_images/brand-m-9.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "10px 0px 10px 0px"
+      }
+    },
+    "custom_brandday_swiper2_7Wqd4D": {
+      "type": "custom-brandday-swiper2",
+      "blocks": {
+        "image_picker_gmyGgV": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-7.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-7.jpg"
+          }
+        },
+        "image_picker_rYL7E3": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-8.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-8.jpg"
+          }
+        },
+        "image_picker_raVjgY": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-9.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-9.jpg"
+          }
+        },
+        "image_picker_HKBAqX": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-10.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-10.jpg"
+          }
+        },
+        "image_picker_PPmJCR": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-11.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-11.jpg"
+          }
+        },
+        "image_picker_cEWPUe": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Deodorant",
+            "link": "",
+            "image-pc": "shopify://shop_images/brand-banner-13.jpg",
+            "image-phone": "shopify://shop_images/brand-banner-13.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_gmyGgV",
+        "image_picker_rYL7E3",
+        "image_picker_raVjgY",
+        "image_picker_HKBAqX",
+        "image_picker_PPmJCR",
+        "image_picker_cEWPUe"
+      ],
+      "name": "custom-brand-swiper2",
+      "settings": {
+        "title": "AtomFresh Deodorant",
+        "link": "",
+        "alt": "AtomFresh Deodorant"
+      }
+    },
+    "custom_product_img_KfRJzB": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/brand-banner-6.jpg",
+        "image-phone": "shopify://shop_images/brand-m-10.jpg",
+        "link": "shopify://products/shower-care-deodorant-set",
+        "alt": "AtomFresh COMPLETE CARE",
+        "margin": "80px 0px 80px 0px",
+        "margin-m": "50px 0px 50px 0px"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_product_img_jmMBqN",
+    "custom_product_img_VGGymD",
+    "custom_brand_swiper1_xEGTJb",
+    "custom_product_img_KCLtJq",
+    "custom_brandday_swiper2_7Wqd4D",
+    "custom_product_img_KfRJzB"
+  ]
+}

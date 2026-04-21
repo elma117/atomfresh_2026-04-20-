@@ -1,0 +1,296 @@
+<style>
+    .custom-detail-module_7 {
+        width: 90%;
+        margin: 40px auto 100px;
+    }
+
+    .custom-detail-module_7 h2 {
+        color: #515151;
+        font-size: 55px;
+        {% comment %} font-weight: 600; {% endcomment %}
+        font-style: oblique;
+        margin-bottom: 100px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_7 .container {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .custom-detail-module_7 .item {
+        width: 28%;
+        display: flex;
+        align-items: center;
+        max-width: 500px;
+    }
+
+    .custom-detail-module_7 .item .img-wrap {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        min-height: 55px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background-color: #f2f2f2;
+    }
+
+    .custom-detail-module_7 .item img {
+        width: auto;
+        height: 100%;
+        display: block;
+        max-width: none;
+    }
+
+    .custom-detail-module_7 .item .content {
+        color: #515151;
+        margin-left: 16px;
+    }
+
+    .custom-detail-module_7 .item-title {
+        font-size: 20px;
+        font-style: oblique;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_7 .item-desc {
+        margin-top: 6px;
+        font-size: 14px;
+        letter-spacing: .12px;
+        line-height: 18px;
+    }
+
+    @media screen and (max-width: 2150px) {
+        .custom-detail-module_7 .item-desc {
+            {% comment %} width: 65%; {% endcomment %}
+        }
+    }
+
+    @media screen and (max-width: 2000px) {
+        .custom-detail-module_7 h2 {
+            font-size: 40px;
+        }
+    }
+
+    @media screen and (max-width: 1750px) {
+        .custom-detail-module_7 h2 {
+            font-size: 30px;
+            margin-bottom: 60px;
+        }
+
+        .custom-detail-module_7 .item .img-wrap {
+            width: 80px;
+            height: 80px;
+            min-width: 80px;
+            min-height: 80px;
+        }
+
+        .custom-detail-module_7 .item .content {
+            margin-left: 14px;
+        }
+
+        .custom-detail-module_7 .item-title {
+            font-size: 22px;
+        }
+
+        .custom-detail-module_7 .item-desc {
+            font-size: 12px;
+            margin-top: 6px;
+        }
+    }
+
+    @media screen and (max-width: 1650px) {
+        .custom-detail-module_7 {
+            width: 90%;
+        }
+
+        .custom-detail-module_7 h2 {
+        font-size: 26px;
+        }
+
+        .custom-detail-module_7 .item .img-wrap {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            min-height: 40px;
+            padding: 0;
+        }
+
+        .custom-detail-module_7 .item .content {
+            margin-left: 12px;
+        }
+
+        .custom-detail-module_7 .item-title {
+            font-size: 20px;
+        }
+
+        .custom-detail-module_7 .item-desc {
+            font-size: 8px;
+            margin-top: 4px;
+            max-width: 260px;
+        }
+    }
+
+    @media screen and (max-width: 1300px) and (min-width: 1200px) {
+        .custom-detail-module_7 h2 {
+        font-size: 24px;
+        }
+
+        .custom-detail-module_7 .item-title {
+            font-size: 16px;
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+        .custom-detail-module_7 {
+            width: 90%;
+        }
+
+        .custom-detail-module_7 h2 {
+            font-size: 22px;
+        }
+
+        .custom-detail-module_7 .item-title {
+            font-size: 16px;
+        }
+
+        .custom-detail-module_7 .item-desc {
+            font-size: 8px;
+        }
+    }
+
+    @media screen and (max-width: 1080px) {
+        .custom-detail-module_7 {
+            width: 85%;
+            margin: 40px auto;
+        }
+
+        .custom-detail-module_7 h2 {
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .custom-detail-module_7 .container {
+            flex-direction: column;
+        }
+
+        .custom-detail-module_7 .item {
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .custom-detail-module_7 .item .content {
+            margin-left: 16px;
+        }
+
+        .custom-detail-module_7 .item .img-wrap {
+            width: 45px;
+            height: 45px;
+            min-width: 45px;
+            min-height: 45px;
+            padding: 0;
+        }
+
+        .custom-detail-module_7 .item-title {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_7 .item-desc {
+            font-size: 9px;
+        }
+    }
+</style>
+
+<div class="custom-detail-module_7">
+    <h2>{{ section.settings.title }}</h2>
+    <div class="container">
+        {% for block in section.blocks %}
+        <div class="item">
+            <div class="img-wrap">
+                <img
+                    src="{{ block.settings.image | img_url: '500x' }}"
+                    srcset="
+                    {{ block.settings.image | img_url: '100x' }} 100w,
+                    {{ block.settings.image | img_url: '200x' }} 200w
+                    "
+                    sizes="
+                    (max-width: 767px) 10vw,
+                    (max-width: 1500px) 10vw,
+                    10vw
+                    "
+                    loading="lazy"
+                    alt="{{ block.settings.title }}"
+                    width="100%"
+                    height="100%"
+                >
+            </div>
+            <div class="content">
+                <div class="item-title">{{ block.settings.item_title }}</div>
+                <div class="item-desc">
+                    <span>{{ block.settings.item_txt }}</span>
+                    {% if block.settings.item_txt_strong != blank %}
+                        <strong>- {{ block.settings.item_txt_strong }}</strong>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "custom-detail-module_7",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "标题",
+      "default": "Complimentary"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "item_title",
+          "label": "Heading",
+          "default": "Text details",
+          "info": "主标题"
+        },
+        {
+          "type": "textarea",
+          "id": "item_txt",
+          "label": "文本",
+        },
+        {
+          "type": "textarea",
+          "id": "item_txt_strong",
+          "label": "加粗文本",
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-detail-module_7"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

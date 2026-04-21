@@ -1,0 +1,395 @@
+<style>
+  .custom-btn-mod{
+  width:85%;
+  padding:0px 0 30px;
+  margin:0 auto;
+    overflow: hidden;
+  }
+    .custom-btn-mod h2{
+    font-size: 42px;
+    color: #000;
+    margin: 0 auto 38px;
+    text-align:left;
+    text-transform: capitalize;
+    font-weight: 600;
+    }
+     .custom-btn-mod .list {
+        /* display: flex;
+        justify-content: space-between;
+        align-items: center; */
+      }
+
+      .custom-btn-mod  .list .item {
+        /* width: 22%; */
+        position: relative;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background: #ccc;
+      }
+
+      .custom-btn-mod  .img img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .custom-btn-mod .list .item-box,
+      .custom-btn-mod .list .item-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        transition: all 0.3s ease;
+      }
+
+      .custom-btn-mod .list  .item-box {
+        background: transparent;
+        z-index: 2;
+
+      }
+
+      .custom-btn-mod .list .item-box .tt{
+      font-size: 44px;
+      color: #fff;
+      text-align: center;
+      text-transform: uppercase;
+      font-weight: 600;
+           line-height: 50px;
+      }
+      .custom-btn-mod .list .item-box .more {
+        color: #fff;
+        position: absolute;
+        bottom:8%;
+        font-size:18px;
+            border-bottom: 1px solid #fff;
+
+      }
+      .custom-btn-mod .list .item-bg {
+        background: rgba(0, 0, 0, 0.4);
+        color: white;
+        z-index: 1;
+        display: none;
+        text-align: center;
+         padding: 0 28px;
+        box-sizing: border-box;
+        overflow: hidden;
+      }
+
+
+
+  .custom-btn-mod .list .item .item-bg h4{
+    margin:0 0 25px 0;
+    padding:0;
+    font-size:16px;
+     color:#fff;
+  }
+  .custom-btn-mod .list .item .item-bg  .txt {
+      font-size: 14px;
+      width: 100%;
+      overflow: hidden;
+        letter-spacing:0px;
+      }
+  .custom-btn-mod .list .item .item-bg .txt p{
+    margin:0;
+    padding:0;
+      }
+
+   .swiper-container-{{ section.id }}{
+         position: relative;
+   }
+
+    .custom-btn-mod  .swiper-pagination-bullet {
+    background: #000;
+  }
+
+   /* 设置滚动条的样式 */
+  .custom-btn-mod  .swiper-scrollbar{
+    width:100px;
+    margin:0 auto;
+    position: relative;
+      bottom: -14px;
+    left: 0;
+    right: 0;
+    height:1px;  /* 滚动条高度 */
+    background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+  }
+
+  /* 自定义滚动条的样式 */
+  .custom-btn-mod  .swiper-scrollbar-drag {
+    background-color: #000;  /* 滚动条的拖动部分的颜色 */
+    border-radius: 4px;  /* 滚动条的圆角 */
+    width:30% !important;
+     opacity: 1;
+  }
+
+  @media only screen and (max-width: 2380px) {
+    .custom-btn-mod .list .item-box .tt{
+      font-size: 36px;
+      line-height: 40px;
+    }
+  }
+
+  @media only screen and (max-width: 1650px) {
+    .custom-btn-mod .list .item-box .tt{
+      font-size: 30px;
+    }
+  }
+
+  @media only screen and (max-width: 1350px) {
+    .custom-btn-mod .list .item-box .tt{
+      font-size: 24px;
+    }
+  }
+
+  @media only screen and (max-width: 750px) {
+     .custom-btn-mod{
+      padding:0px 15px 20px;
+      width:100%;
+  }
+     .custom-btn-mod .list{
+    width:100%;
+  }
+     .custom-btn-mod h2{
+    font-size: 22px;
+    margin: 0 0 30px 0;
+  }
+    .accordion-wrap .img{
+      width:100%;
+    }
+    .accordion-wrap .accordion-list{
+      width:100%;
+    }
+   .custom-btn-mod .list .item-box .tt{
+     font-size:18px;
+      padding: 0 10px;
+      line-height: 22px;
+   }
+   .custom-btn-mod .list .item .item-bg h4{
+     font-size:14px;
+   }
+    .custom-btn-mod .list .item .item-bg .txt{
+      font-size:12px;
+     letter-spacing: 0px;
+    }
+   .custom-btn-mod .list .item-box .more{
+     font-size:12px;
+   }
+  }
+</style>
+
+<div class="custom-btn-mod">
+  <h2>{{ section.settings.title }}</h2>
+  {% comment %}
+    <div class="pc-img">
+
+      <a {% if section.settings.link %} href="{{ section.settings.link }}" {% endif %}>
+      <!-- pc -->
+      <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}">
+     </a>
+
+    {% for block in section.blocks %}
+    <div class="item">
+    <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">
+
+    </div>
+    {% endfor %}
+    </div>
+  {% endcomment %}
+
+  <div class="list">
+    <div class="swiper-container-{{ section.id }}">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide">
+            <div class="item">
+              <div class="img" style="width: 100%;">
+                {% comment %} <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}"> {% endcomment %}
+                <img
+                  src="{{ block.settings.image | img_url: '500x' }}"
+                  srcset="
+                    {{ block.settings.image | img_url: '400x' }} 400w,
+                    {{ block.settings.image | img_url: '600x' }} 600w,
+                    {{ block.settings.image | img_url: '800x' }} 800w,
+                    {{ block.settings.image | img_url: '1200x' }} 1200w,
+                    {{ block.settings.image | img_url: '1600x' }} 1600w,
+                    {{ block.settings.image | img_url: '2100x' }} 2100w,
+                    {{ block.settings.image | img_url: '2500x' }} 2500w
+                  "
+                  sizes="
+                    (max-width: 479px) 10vw,
+                    (max-width: 767px) 10vw,
+                    (max-width: 1199px) 10vw,
+                    (max-width: 1500px) 10vw,
+                    (max-width: 2100px) 10vw,
+                    10vw
+                  "
+                  loading="lazy"
+                  alt="{{ block.settings.title }}"
+                  width="100%"
+                  height="100%"
+                >
+              </div>
+              <div class="item-box">
+                <div class="tt">{{ block.settings.title }}</div>
+                <div class="more">LEARN MORE</div>
+              </div>
+              <div class="item-bg">
+                {% if block.settings.title2 != blank %}
+                  <h4>{{ block.settings.title2 }}</h4>
+                {% endif %}
+                <div class="txt">{{ block.settings.txt }}</div>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <!-- Scrollbar -->
+      <div class="swiper-scrollbar"></div>
+    </div>
+  </div>
+</div>
+<!-- btn mod end -->
+
+{% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js" defer></script> {% endcomment %}
+<script async src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+<script>
+  const items = document.querySelectorAll('.item');
+
+  items.forEach((item) => {
+    item.addEventListener('click', () => {
+      const box = item.querySelector('.item-box');
+      const bg = item.querySelector('.item-bg');
+
+      const isBoxVisible = window.getComputedStyle(box).display !== 'none';
+
+      if (isBoxVisible) {
+        box.style.display = 'none';
+        bg.style.display = 'flex';
+      } else {
+        box.style.display = 'flex';
+        bg.style.display = 'none';
+      }
+    });
+  });
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    console.log('pro-btn-mod Swiper ready');
+    // 初始化 Swiper
+    var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+      slidesPerView: 1.5, // 每次显示1.5个商品
+      spaceBetween: 20, // 每个商品之间的间距（可根据需要调整）
+      loop: false, // 循环滑动
+      scrollbar: {
+        el: '.swiper-scrollbar', // 指定滚动条容器
+        hide: false, // 禁止隐藏滚动条
+        draggable: true, // 启用拖动滚动条
+        dragSize: 'auto', // 自动计算拖动块的大小
+        dragRatio: 0.5, // 设置拖动块的比例，防止超出
+      },
+      breakpoints: {
+        // 适配不同屏幕尺寸
+        1024: {
+          slidesPerView: 4, // 在较大屏幕上显示3个商品
+        },
+        // 768: {
+        //   slidesPerView: 2,  // 在中等屏幕上显示2个商品
+        // },
+        480: {
+          slidesPerView: 1.5, // 在小屏幕上显示1个商品
+        },
+      },
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "custom-button-module",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Text details"
+    },
+    {
+      "type": "image_picker",
+      "id": "image-pc",
+      "label": "Image",
+      "info": "电脑端图片"
+    },
+
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Optional"
+    },
+
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "alt keyword",
+      "info": "关键词"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_picker",
+      "name": "image",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text details",
+          "info": "主标题"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "Heading",
+
+          "info": "副标题"
+        },
+        {
+          "type": "richtext",
+          "id": "txt",
+          "label": "txt"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-button-module"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,1124 @@
+{% comment %}
+  自定义产品详情区块
+  支持 PC 和移动端不同图片，文字可自定义
+{% endcomment %}
+
+<style>
+  .custom-product-block-7 {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 40px;
+      background-color: {{ section.settings.bg_color }};
+  }
+
+  .custom-product-block-7__wrapper {
+      position: relative;
+      width: 100%;
+      margin: 0 auto;
+  }
+
+  .custom-product-block-7__image {
+      width: 100%;
+      height: auto;
+      display: block;
+  }
+
+  .custom-product-block-7__image--desktop {
+      display: block;
+  }
+
+  .custom-product-block-7__image--mobile {
+      display: none;
+  }
+
+  .custom-product-block-7__content {
+      position: absolute;
+      top: {{ section.settings.text_position_top }}%;
+      right: {{ section.settings.text_position_right }}%;
+  {% comment %} transform: translate(-50%, -50%); {% endcomment %}
+      text-align: {{ section.settings.text_align }};
+      {% comment %} max-width: 776px; {% endcomment %}
+      {% comment %} max-width: {{ section.settings.text_max_width }}px; {% endcomment %}
+      padding: 0 20px;
+    }
+
+  .custom-product-block-7__title {
+    display: flex;
+    align-items: center;
+        font-family: "Times New Roman", Times, serif;
+      font-size: {{ section.settings.title_size_desktop }}px;
+      font-weight: {{ section.settings.title_weight }};
+      line-height: 1.2;
+      margin: 0 0 {{ section.settings.title_margin }}px 0;
+      color: {{ section.settings.title_color }};
+      {% comment %} -webkit-text-stroke: .5px black; {% endcomment %}
+  }
+
+    .custom-product-block-7__title div:nth-of-type(2) {
+        margin: 0 10px;
+        text-transform: {{ section.settings.title_transform }};
+        letter-spacing: {{ section.settings.title_letter_spacing }}px;
+    }
+
+    .custom-product-block-7__title div:nth-of-type(3) {
+        font-style: oblique;
+    }
+
+  .custom-product-block-7__hr {
+      width: {{ section.settings.hr_width }}%;
+      height: {{ section.settings.hr_height }}px;
+      background-color: {{ section.settings.hr_color }};
+      border: none;
+      margin: {{ section.settings.hr_margin_top }}px auto {{ section.settings.hr_margin_bottom }}px;
+      opacity: {{ section.settings.hr_opacity | times: 0.01 }};
+  {% if section.settings.text_align == 'left' %}
+      margin-left: 0;
+      margin-right: auto;
+  {% elsif section.settings.text_align == 'right' %}
+      margin-left: auto;
+      margin-right: 0;
+  {% endif %}
+  }
+
+  .custom-product-block-7__description {
+      font-size: {{ section.settings.desc_size_desktop }}px;
+      font-weight: {{ section.settings.desc_weight }};
+      color: {{ section.settings.desc_color }};
+      line-height: 1.6;
+      margin: 0;
+      opacity: {{ section.settings.desc_opacity | times: 0.01 }};
+  }
+
+  @media screen and (max-width: 2000px) {
+      .custom-product-block-7__title {
+          font-size: 40px;
+      }
+
+      .custom-product-block-7__description {
+          font-size: 19px;
+      }
+  }
+
+  @media screen and (max-width: 1500px) {
+      .custom-product-block-7__title {
+          font-size: 22px;
+      }
+
+      .custom-product-block-7__description {
+          font-size: 16px;
+      }
+  }
+
+  @media screen and (max-width: 1300px) {
+    .custom-product-block-7__title {
+        font-size: 20px;
+    }
+
+    .custom-product-block-7__description {
+        font-size: 14px;
+    }
+
+    .custom-product-block-7__content {
+      max-width: 550px;
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+      .custom-product-block-7__title {
+          font-size: 20px;
+      }
+
+      .custom-product-block-7__description {
+          font-size: 12px;
+      }
+  }
+
+  @media screen and (max-width: 768px) {
+      .custom-product-block-7__image--desktop {
+          display: none;
+      }
+
+      .custom-product-block-7__image--mobile {
+          display: block;
+      }
+
+      .custom-product-block-7__content {
+          top: {{ section.settings.text_position_top_mobile }}%;
+          left: {{ section.settings.text_position_right_mobile }}%;
+          width: 100%;
+      }
+
+      .custom-product-block-7__title div:nth-of-type(2) {
+        margin: 0 2px 0 4px;
+      }
+
+      .custom-product-block-7__title {
+          font-size: {{ section.settings.title_size_mobile }}px;
+          margin-bottom: {{ section.settings.title_margin_mobile }}px;
+          letter-spacing: 0;
+      }
+
+      .custom-product-block-7__hr {
+          width: {{ section.settings.hr_width_mobile }}%;
+          height: .5px;
+          margin: {{ section.settings.hr_margin_top_mobile }}px auto {{ section.settings.hr_margin_bottom_mobile }}px;
+      {% if section.settings.text_align == 'left' %}
+          margin-left: 0;
+          margin-right: auto;
+      {% elsif section.settings.text_align == 'right' %}
+          margin-left: auto;
+          margin-right: 0;
+      {% endif %}
+      }
+
+      .custom-product-block-7__description {
+          font-size: 10px;
+      }
+  }
+</style>
+
+<div class="custom-product-block-7">
+  <div class="custom-product-block-7__wrapper">
+    {% if section.settings.image_desktop_1 != blank %}
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--desktop"
+        src="{{ section.settings.image_desktop_1 | image_url: width: 2900 }}"
+        alt="{{ section.settings.title_1 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_desktop_1.width }}"
+        height="{{ section.settings.image_desktop_1.height }}"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--desktop"
+        src="{{ section.settings.image_desktop_2 | image_url: width: 2900 }}"
+        alt="{{ section.settings.title_2 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_desktop_2.width }}"
+        height="{{ section.settings.image_desktop_2.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--desktop"
+        src="{{ section.settings.image_desktop_3 | image_url: width: 2900 }}"
+        alt="{{ section.settings.title_3 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_desktop_3.width }}"
+        height="{{ section.settings.image_desktop_3.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--desktop"
+        src="{{ section.settings.image_desktop_4 | image_url: width: 2900 }}"
+        alt="{{ section.settings.title_4 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_desktop_4.width }}"
+        height="{{ section.settings.image_desktop_4.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--desktop"
+        src="{{ section.settings.image_desktop_5 | image_url: width: 2900 }}"
+        alt="{{ section.settings.title_5 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_desktop_5.width }}"
+        height="{{ section.settings.image_desktop_5.height }}"
+        style="display: none;"
+      >
+    {% endif %}
+
+    {% if section.settings.image_mobile_1 != blank %}
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--mobile"
+        src="{{ section.settings.image_mobile_1 | image_url: width: 960 }}"
+        alt="{{ section.settings.title_1 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_mobile_1.width }}"
+        height="{{ section.settings.image_mobile_1.height }}"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--mobile"
+        src="{{ section.settings.image_mobile_2 | image_url: width: 960 }}"
+        alt="{{ section.settings.title_2 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_mobile_2.width }}"
+        height="{{ section.settings.image_mobile_2.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--mobile"
+        src="{{ section.settings.image_mobile_3 | image_url: width: 960 }}"
+        alt="{{ section.settings.title_3 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_mobile_3.width }}"
+        height="{{ section.settings.image_mobile_3.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--mobile"
+        src="{{ section.settings.image_mobile_4 | image_url: width: 960 }}"
+        alt="{{ section.settings.title_4 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_mobile_4.width }}"
+        height="{{ section.settings.image_mobile_4.height }}"
+        style="display: none;"
+      >
+      <img
+        class="custom-product-block-7__image custom-product-block-7__image--mobile"
+        src="{{ section.settings.image_mobile_5 | image_url: width: 960 }}"
+        alt="{{ section.settings.title_5 | escape }}"
+        loading="lazy"
+        width="{{ section.settings.image_mobile_5.width }}"
+        height="{{ section.settings.image_mobile_5.height }}"
+        style="display: none;"
+      >
+    {% endif %}
+
+    {% if section.settings.title_1 != blank or section.settings.description_1 != blank %}
+      <div class="custom-product-block-7__content">
+        {% if section.settings.title_1 != blank %}
+          <h2 class="custom-product-block-7__title">
+            <div>{{ section.settings.scent_1 }}</div>
+            <div>|</div>
+            <div>{{ section.settings.title_1 }}</div>
+          </h2>
+        {% endif %}
+
+        {% if section.settings.show_hr %}
+          <hr class="custom-product-block-7__hr">
+        {% endif %}
+
+        {% if section.settings.description_1 != blank %}
+          <p class="custom-product-block-7__description">
+            {{ section.settings.description_1 }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.title_2 != blank or section.settings.description_2 != blank %}
+      <div class="custom-product-block-7__content" style="display: none;">
+        {% if section.settings.title_2 != blank %}
+          <h2 class="custom-product-block-7__title">
+            <div>{{ section.settings.scent_2 }}</div>
+            <div>|</div>
+            <div>{{ section.settings.title_2 }}</div>
+          </h2>
+        {% endif %}
+
+        {% if section.settings.show_hr %}
+          <hr class="custom-product-block-7__hr">
+        {% endif %}
+
+        {% if section.settings.description_2 != blank %}
+          <p class="custom-product-block-7__description">
+            {{ section.settings.description_2 }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.title_3 != blank or section.settings.description_3 != blank %}
+      <div class="custom-product-block-7__content" style="display: none;">
+        {% if section.settings.title_3 != blank %}
+          <h2 class="custom-product-block-7__title">
+            <div>{{ section.settings.scent_3 }}</div>
+            <div>|</div>
+            <div>{{ section.settings.title_3 }}</div>
+          </h2>
+        {% endif %}
+
+        {% if section.settings.show_hr %}
+          <hr class="custom-product-block-7__hr">
+        {% endif %}
+
+        {% if section.settings.description_3 != blank %}
+          <p class="custom-product-block-7__description">
+            {{ section.settings.description_3 }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.title_4 != blank or section.settings.description_4 != blank %}
+      <div class="custom-product-block-7__content" style="display: none;">
+        {% if section.settings.title_4 != blank %}
+          <h2 class="custom-product-block-7__title">
+            <div>{{ section.settings.scent_4 }}</div>
+            <div>|</div>
+            <div>{{ section.settings.title_4 }}</div>
+          </h2>
+        {% endif %}
+
+        {% if section.settings.show_hr %}
+          <hr class="custom-product-block-7__hr">
+        {% endif %}
+
+        {% if section.settings.description_4 != blank %}
+          <p class="custom-product-block-7__description">
+            {{ section.settings.description_4 }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.title_5 != blank or section.settings.description_5 != blank %}
+      <div class="custom-product-block-7__content" style="display: none;">
+        {% if section.settings.title_5 != blank %}
+          <h2 class="custom-product-block-7__title">
+            <div>{{ section.settings.scent_5 }}</div>
+            <div>|</div>
+            <div>{{ section.settings.title_5 }}</div>
+          </h2>
+        {% endif %}
+
+        {% if section.settings.show_hr %}
+          <hr class="custom-product-block-7__hr">
+        {% endif %}
+
+        {% if section.settings.description_5 != blank %}
+          <p class="custom-product-block-7__description">
+            {{ section.settings.description_5 }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+<script>
+  class ActiveSwatchObserver {
+  constructor() {
+    this.observer = null;
+    this.activeLabel = null;
+    this.imgList = null; // 存储图片列表
+    this.init();
+  }
+
+  init() {
+    // 初始获取图片列表
+    this.updateImageList();
+    
+    // 初始获取当前label
+    this.updateActiveLabel();
+
+    // 初始执行图片切换逻辑
+    if (this.activeLabel) {
+      this.handleLabelChange(this.activeLabel);
+    }
+
+    // 设置监听器
+    this.setupObserver();
+  }
+
+  updateImageList() {
+    this.imgList = Array.from(document.querySelectorAll('.custom-product-block-7__wrapper img'));
+  }
+
+  updateActiveLabel() {
+    const activeElement = document.querySelector('.swatch-element.active');
+    if (activeElement) {
+      const label = activeElement.querySelector('label');
+      this.activeLabel = label ? label.textContent.trim() : null;
+    } else {
+      this.activeLabel = null;
+    }
+  }
+
+  setupObserver() {
+    // 监听整个文档中class的变化
+    this.observer = new MutationObserver((mutations) => {
+      let shouldUpdate = false;
+
+      mutations.forEach((mutation) => {
+        if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+          // 检查是否是swatch元素的class变化
+          if (mutation.target.classList.contains('swatch-element')) {
+            const wasActive = mutation.oldValue && mutation.oldValue.includes('active');
+            const isNowActive = mutation.target.classList.contains('active');
+
+            if (wasActive !== isNowActive) {
+              shouldUpdate = true;
+            }
+          }
+        }
+
+        // 如果是子节点变化（label内容变化）
+        if (mutation.type === 'childList' || mutation.type === 'characterData') {
+          // 检查变化是否发生在active swatch内
+          const activeSwatch = document.querySelector('.swatch-element.active');
+          if (activeSwatch && activeSwatch.contains(mutation.target)) {
+            shouldUpdate = true;
+          }
+        }
+      });
+
+      if (shouldUpdate) {
+        const oldLabel = this.activeLabel;
+        this.updateActiveLabel();
+
+        if (oldLabel !== this.activeLabel) {
+          this.onLabelChange(oldLabel, this.activeLabel);
+        }
+      }
+    });
+
+    // 开始观察
+    this.observer.observe(document.body, {
+      attributes: true,
+      attributeOldValue: true,
+      attributeFilter: ['class'],
+      childList: true,
+      subtree: true,
+      characterData: true,
+    });
+  }
+
+  onLabelChange(oldLabel, newLabel) {
+    // 触发自定义事件
+    this.dispatchChangeEvent({
+      oldLabel,
+      newLabel,
+      timestamp: Date.now(),
+      element: document.querySelector('.swatch-element.active'),
+    });
+
+    // 执行你的业务逻辑
+    this.handleLabelChange(newLabel);
+  }
+
+  handleLabelChange(labelText) {
+    // 确保图片列表是最新的
+    if (!this.imgList || this.imgList.length === 0) {
+      this.updateImageList();
+    }
+
+    // 隐藏所有图片
+    this.imgList?.forEach(img => {
+      img.style.display = 'none';
+    });
+
+    let targetIndex = -1;
+    
+    if (labelText === 'Sweet Jam Jasmine') {
+      targetIndex = 1;
+    } else if (labelText === 'Rose Freesia Oud') {
+      targetIndex = 2;
+    } else if (labelText === 'Ocean Breeze') {
+      targetIndex = 3;
+    } else if (labelText === 'Comfy Woody') {
+      targetIndex = 4;
+    } else if (labelText === 'Zesty Citrus Sage') {
+      targetIndex = 0;
+    }
+
+    // 根据label显示对应的文案
+    const contentList = Array.from(document.querySelectorAll('.custom-product-block-7__content'));
+    contentList?.forEach(content => {
+      content.style.display = 'none';
+    });
+    if (targetIndex >= 0 && contentList && contentList[targetIndex]) {
+      const ideaContent = contentList[targetIndex];
+      ideaContent.style.display = 'block';
+    }
+
+    // 根据label显示对应的图片
+    if(document.documentElement.clientWidth<901) {
+        targetIndex += 5;
+        {% comment %} console.error('targetIndex',targetIndex); {% endcomment %}
+        if(targetIndex==4) {
+            document.getElementsByClassName('custom-product-block-7')[0].style.display='none';
+        }else {
+            document.getElementsByClassName('custom-product-block-7')[0].style.display='block';
+        }
+    }else {
+        document.getElementsByClassName('custom-product-block-7')[0].style.display='block';
+    }
+
+    if (targetIndex >= 0 && this.imgList && this.imgList[targetIndex]) {
+        const ideaImg = this.imgList[targetIndex];
+        ideaImg.style.display = 'block';
+
+        if(document.documentElement.clientWidth>=901) {
+          const ideaContent = contentList[targetIndex];
+          if(targetIndex==1 || targetIndex==4) {
+              ideaContent.style.left = 'auto';
+              ideaContent.style.right = {{ section.settings.text_position_right }}+'%';
+          }else {
+              ideaContent.style.right = 'auto';
+              ideaContent.style.left = {{ section.settings.text_position_right }}+'%';
+          }
+        }
+    } else {
+      {% comment %} console.warn(`未找到对应 "${labelText}" 的图片，或图片列表为空`); {% endcomment %}
+    }
+    
+  }
+
+  dispatchChangeEvent(detail) {
+    const event = new CustomEvent('activeswatch:label:changed', {
+      bubbles: true,
+      detail: detail,
+    });
+    document.dispatchEvent(event);
+  }
+
+  destroy() {
+    if (this.observer) {
+      this.observer.disconnect();
+      {% comment %} console.log('监听器已停止'); {% endcomment %}
+    }
+  }
+}
+
+// 使用示例
+const swatchObserver = new ActiveSwatchObserver();
+
+// 如果需要，你仍然可以监听自定义事件
+{% comment %} document.addEventListener('activeswatch:label:changed', (e) => {
+  console.log('收到active swatch变化事件:', e.detail);
+}); {% endcomment %}
+</script>
+
+{% schema %}
+{
+  "name": "custom-detail-module_6",
+  "settings": [
+    {
+      "type": "header",
+      "content": "图片设置"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop_1",
+      "label": "PC端背景图片-01"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile_1",
+      "label": "移动端背景图片-01"
+    },
+    {
+      "type": "header",
+      "content": "文字内容1"
+    },
+    {
+      "type": "text",
+      "id": "scent_1",
+      "label": "香味1",
+      "default": "ZESTY"
+    },
+    {
+      "type": "text",
+      "id": "title_1",
+      "label": "标题1",
+      "default": "Your Verdant Ritual of Care"
+    },
+    {
+      "type": "textarea",
+      "id": "description_1",
+      "label": "描述文字1",
+      "default": "Lush. Fresh. Invigorating.<br>Experience the uplifting greenery of a serene ritual.<br>The green duo that cleanses and leaves skin vibrant, refreshed, and subtly fragrant."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop_2",
+      "label": "PC端背景图片-02"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile_2",
+      "label": "移动端背景图片-02"
+    },
+    {
+      "type": "header",
+      "content": "文字内容2"
+    },
+    {
+      "type": "text",
+      "id": "scent_2",
+      "label": "香味2",
+      "default": "SWEET"
+    },
+    {
+      "type": "text",
+      "id": "title_2",
+      "label": "标题2",
+      "default": "Your Golden Ritual of Care"
+    },
+    {
+      "type": "textarea",
+      "id": "description_2",
+      "label": "描述文字2",
+      "default": "Golden. Luxurious. Tender.<br>Indulge in golden notes that glow with elegance.<br>The golden duo that cleanses and leaves skin soft, radiant, and luxuriously scented."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop_3",
+      "label": "PC端背景图片-03"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile_3",
+      "label": "移动端背景图片-03"
+    },
+    {
+      "type": "header",
+      "content": "文字内容3"
+    },
+    {
+      "type": "text",
+      "id": "scent_3",
+      "label": "香味3",
+      "default": "ROSE"
+    },
+    {
+      "type": "text",
+      "id": "title_3",
+      "label": "标题3",
+      "default": "Your Romantic Ritual of Care"
+    },
+    {
+      "type": "textarea",
+      "id": "description_3",
+      "label": "描述文字3",
+      "default": "Blooming. Elegant. Delicate.<br>Transform your shower into a rose-scented escape.<br>The floral duo that cleanses and leaves skin soft, radiant, and elegant."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop_4",
+      "label": "PC端背景图片-04"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile_4",
+      "label": "移动端背景图片-04"
+    },
+    {
+      "type": "header",
+      "content": "文字内容4"
+    },
+    {
+      "type": "text",
+      "id": "scent_4",
+      "label": "香味4",
+      "default": "OCEAN"
+    },
+    {
+      "type": "text",
+      "id": "title_4",
+      "label": "标题4",
+      "default": "Your Coastal Ritual of Care"
+    },
+    {
+      "type": "textarea",
+      "id": "description_4",
+      "label": "描述文字4",
+      "default": "Breezy. Light. Refreshing.<br>Feel the gentle ocean breeze in a soothing ritual.<br>The breezy duo that cleanses and leaves skin airy, clean, and rejuvenated."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop_5",
+      "label": "PC端背景图片-05"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile_5",
+      "label": "移动端背景图片-05"
+    },
+    {
+      "type": "header",
+      "content": "文字内容5"
+    },
+    {
+      "type": "text",
+      "id": "scent_5",
+      "label": "香味5",
+      "default": "WOODY"
+    },
+    {
+      "type": "text",
+      "id": "title_5",
+      "label": "标题5",
+      "default": "Your Cozy Ritual of Care"
+    },
+    {
+      "type": "textarea",
+      "id": "description_5",
+      "label": "描述文字5",
+      "default": "Calm. Rich. Comforting.<br>Immerse in subtle woods that soothe the senses.<br>The woody duo that cleanses and leaves skin grounded, soothed, and luxuriously calm."
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "header",
+      "content": "横线设置"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_hr",
+      "label": "显示横线",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "hr_color",
+      "label": "横线颜色",
+      "default": "#c2c2c2ab"
+    },
+    {
+      "type": "range",
+      "id": "hr_width",
+      "label": "横线宽度 (PC)",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "hr_width_mobile",
+      "label": "横线宽度 (移动)",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "hr_height",
+      "label": "横线粗细 (PC)",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 1,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_height_mobile",
+      "label": "横线粗细 (移动)",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 1,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_margin_top",
+      "label": "横线上间距 (PC)",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_margin_bottom",
+      "label": "横线下间距 (PC)",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_margin_top_mobile",
+      "label": "横线上间距 (移动)",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "default": 3,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_margin_bottom_mobile",
+      "label": "横线下间距 (移动)",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "default": 3,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hr_opacity",
+      "label": "横线透明度",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": "文字样式 - PC端"
+    },
+    {
+      "type": "range",
+      "id": "title_size_desktop",
+      "label": "标题字号",
+      "min": 16,
+      "max": 60,
+      "step": 1,
+      "default": 28,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "desc_size_desktop",
+      "label": "描述字号",
+      "min": 12,
+      "max": 32,
+      "step": 1,
+      "default": 21,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "文字样式 - 移动端"
+    },
+    {
+      "type": "range",
+      "id": "title_size_mobile",
+      "label": "标题字号",
+      "min": 13,
+      "max": 40,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "desc_size_mobile",
+      "label": "描述字号",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "default": 11,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "文字位置 - PC端"
+    },
+    {
+      "type": "range",
+      "id": "text_position_top",
+      "label": "垂直位置",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 14,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "text_position_right",
+      "label": "水平位置",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 4,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": "文字位置 - 移动端"
+    },
+    {
+      "type": "range",
+      "id": "text_position_top_mobile",
+      "label": "垂直位置",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 6,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "text_position_right_mobile",
+      "label": "水平位置",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": "高级文字设置"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "标题颜色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "描述颜色",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "select",
+      "id": "text_align",
+      "label": "文字对齐",
+      "options": [
+        {
+          "value": "left",
+          "label": "左对齐"
+        },
+        {
+          "value": "center",
+          "label": "居中"
+        },
+        {
+          "value": "right",
+          "label": "右对齐"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "text_max_width",
+      "label": "文字最大宽度",
+      "min": 200,
+      "max": 1000,
+      "step": 10,
+      "default": 800,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "title_weight",
+      "label": "标题字重",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi Bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "select",
+      "id": "desc_weight",
+      "label": "描述字重",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        }
+      ],
+      "default": "300"
+    },
+    {
+      "type": "select",
+      "id": "title_transform",
+      "label": "标题大小写",
+      "options": [
+        {
+          "value": "none",
+          "label": "默认"
+        },
+        {
+          "value": "uppercase",
+          "label": "全大写"
+        },
+        {
+          "value": "lowercase",
+          "label": "全小写"
+        },
+        {
+          "value": "capitalize",
+          "label": "首字母大写"
+        }
+      ],
+      "default": "uppercase"
+    },
+    {
+      "type": "range",
+      "id": "title_letter_spacing",
+      "label": "标题字间距",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "title_margin",
+      "label": "标题下间距 (PC)",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "title_margin_mobile",
+      "label": "标题下间距 (移动)",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "default": 0,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "desc_opacity",
+      "label": "描述透明度",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "default": 90,
+      "unit": "%"
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom-detail-module_6"
+    }
+  ]
+}
+{% endschema %}

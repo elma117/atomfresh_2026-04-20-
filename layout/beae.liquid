@@ -1,0 +1,407 @@
+{%comment%}Beae V2.0{%endcomment%}
+{%- comment -%}
+  Default Beae theme
+{%- endcomment -%}
+<!doctype html>
+<html class="no-js" lang="{{ shop.locale }}">
+<head>
+ <!-- START THEME HEADER --> 
+
+<!-- BEAE-GLOBAL-FONT --> 
+{% capture the_snippet_global_font %}{% include 'beae-global-font' %}{% endcapture %} {% unless the_snippet_global_font contains 'Liquid error' %} {{ the_snippet_global_font }} {% endunless %} 
+ <!-- END BEAE-GLOBAL-FONT -->
+<!-- BEAE-HEADER --> 
+{%- render 'beae_header' -%}
+<!-- END BEAE-HEADER -->
+	{% render 'pandectes-rules' %}
+	
+	
+	{% comment %}  {% endcomment %}
+  {%render 'opt' %}
+
+
+
+  
+
+  
+  <!-- Basic page needs ================================================== -->
+  
+  {%- comment -%}DemoStoreRequirements{%- endcomment -%}
+  
+
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  {%- unless settings.type_header_font.system? -%}
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+  {%- endunless -%}
+   <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/playfair_display/playfairdisplay_n4.9cf7fc4f6a5a48eb27738cad395f0eba18922755.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=33454ba63e4bd4b61477c66a8e7d6bd7261f942fcc75166d0a343c9c654cdc23" type="font/woff2" crossorigin>
+
+      <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.e2fdd168541a5add2d1a8d6f2b89b09c9c9e690d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c03bbee83e02620fae5a0532947cdc36d5451b0ee47f577118f7881ee9ce0c5a" type="font/woff2" crossorigin>
+    
+    <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.934accbf9f5987aa89334210e6c1e9151f37d3b6.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=cc9c659ac81d9a07de1eaf1c3608861ad42c3c1654e53bf68f7465db4582f0d0" type="font/woff2" crossorigin>
+ 
+
+    <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d" type="font/woff2" crossorigin>
+    
+
+  <!-- font  -->
+<style>
+
+  
+  
+  
+  @font-face {
+  font-family: "PoppinsL";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i4.a7e8d886e15d5fb9bc964a53b3278effbf270e9c.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=e3484fabae430ed8a5445ea8afba4b7451c7edb13e071f3023821fada6bdbf02") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i4.e87de252199e27825a41bf81646996685d86452d.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=0b270ff686e9e38e1f246bdc228a866129ae8062dc26d1a099851cb5132afca6") format("woff");
+}
+
+    @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.934accbf9f5987aa89334210e6c1e9151f37d3b6.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=cc9c659ac81d9a07de1eaf1c3608861ad42c3c1654e53bf68f7465db4582f0d0") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.ee28d4489eaf5de9cf6e17e696991b5e9148c716.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=f9981d6c40aa9b0ef44edbc56485395e7eb4aaa2cf6a784f1b1404d9ebbc785e") format("woff");
+}
+
+  
+@font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.e2fdd168541a5add2d1a8d6f2b89b09c9c9e690d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c03bbee83e02620fae5a0532947cdc36d5451b0ee47f577118f7881ee9ce0c5a") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.6d62d2d0f11a9ff578d200ad2154f9860db165c1.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=6ca6263d034cea03b764c3d7aeeb4d705678e5f2ed8daefa258517d6a5ad0968") format("woff");
+}
+
+
+  @font-face {
+  font-family: "PoppinsL";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.4f85a5d51a1aecf426eea47ac4570ef7341bfdc1.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=ac514e3cfdfb8789d2f9d91a2158be3ed31616049f8a34f7d257d3a233f02b3e") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.aff3a08a92d1c136586c611b9fc43d357dfbbefe.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c0e744f19a47c6c84b025243b7d371b7ab2c42566baea9b679428dd5df5e8cf1") format("woff");
+}
+  
+  @font-face {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+}
+
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n9.ab53309b7e3c2539cb1143634ba608d71386523c.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=1ea7be6b0ce4661de96e5fb95a36ad48622331ac02027508095c91d84685c0ce") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n9.078941d662fb73e03e458f69933d3c3f76d0907f.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=140020f4c204b85dd24348d9defacc34bee558121af2add728c2e95ba606a65f") format("woff");
+}
+
+
+/*  Poppins n5 font */
+@font-face {
+  font-family: "Poppins Medium";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.fc8eae64d8f1b5d2b8c42b45ddc0749aff4750a6.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=88492a0549b13650b1c3a5f4a6d5f93781daa6a6d544ae89ca8ea14df4e2e2cb") format("woff");
+}
+
+@font-face {
+  font-family: "Poppins Medium";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.fc8eae64d8f1b5d2b8c42b45ddc0749aff4750a6.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=88492a0549b13650b1c3a5f4a6d5f93781daa6a6d544ae89ca8ea14df4e2e2cb") format("woff");
+}
+
+  @font-face {
+  font-family: "Poppins Medium";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+}
+
+  @font-face {
+  font-family: "Poppins Medium";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+}
+
+  @font-face {
+  font-family: "Poppins Medium";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i5.7a2d84979134c226101806900bea600c71eeb63d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=529c3ecf876276caedcd8eb4e877a1e1633666dce3293baff28effb6d77ccc6c") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i5.8671d7a1ea0c17aae512b84c1f6f06c5ca63dd49.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=238845e1e294fb15be0e5a379df372d417d132d3b0cfd9c3674412da7be8a0ff") format("woff");
+}
+
+
+  @font-face {
+  font-family: "Poppins Medium";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.4f85a5d51a1aecf426eea47ac4570ef7341bfdc1.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=ac514e3cfdfb8789d2f9d91a2158be3ed31616049f8a34f7d257d3a233f02b3e") format("woff2"),
+       url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.aff3a08a92d1c136586c611b9fc43d357dfbbefe.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c0e744f19a47c6c84b025243b7d371b7ab2c42566baea9b679428dd5df5e8cf1") format("woff");
+}
+
+
+
+
+  
+</style>  
+
+  
+  {{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {{ 'photoswipe.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {{ 'theme.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {{ 'custom.css' | asset_url | stylesheet_tag: preload: true }}
+
+  {% if settings.animations_enabled %}
+    {{ 'animate.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% endif %}
+
+  {% if settings.popup--enable %}
+    {{ 'fancybox.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% endif %}
+
+  {% if settings.favicon != blank %}
+    <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}">
+    <link rel="apple-touch-icon-precomposed" sizes="180x180" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ settings.favicon | image_url: width: 32, height: 32, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="194x194" href="{{ settings.favicon | image_url: width: 194, height: 194, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ settings.favicon | image_url: width: 192, height: 192, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ settings.favicon | image_url: width: 16, height: 16, crop: 'center' }}">
+  {% endif %}
+
+  {%- unless settings.type_header_font.system? -%}
+    {% # theme-check-disable AssetPreload %}
+    <link rel="preload" as="font" href="{{ settings.type_header_font | font_url }}" type="font/woff2" crossorigin>
+    {% # theme-check-enable AssetPreload %}
+  {%- endunless -%}
+  {%- unless settings.type_base_font.system? -%}
+    {% # theme-check-disable AssetPreload %}
+    <link rel="preload" as="font" href="{{ settings.type_base_font | font_url }}" type="font/woff2" crossorigin>
+    {% # theme-check-enable AssetPreload %}
+  {%- endunless -%}
+
+  <!-- Title and description ================================================== -->
+  
+
+  {% if page_description %}
+    
+  {% endif %}
+
+  <!-- Helpers ================================================== -->
+  {% render 'social-meta-tags' %}
+  <link rel="canonical" href="{{ canonical_url }}"/>
+  <!--  -->
+  
+  
+
+  <!-- CSS ================================================== -->
+  {% render 'css-variables' %}
+  {% style %}
+    *,
+    *::before,
+    *::after {
+      box-sizing: inherit;
+    }
+
+    html {
+      box-sizing: border-box;
+      background-color: var(--body-color);
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background-color: var(--body-color);
+      min-height: 100%;
+      margin: 0;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      grid-template-columns: 100%;
+      overflow-x: hidden;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    .sr-only-focusable:active, .sr-only-focusable:focus {
+      position: static;
+      width: auto;
+      height: auto;
+      margin: 0;
+      overflow: visible;
+      clip: auto;
+    }
+
+    .no-js .disclaimer{
+      display:none !important;
+    }
+
+    header.site-header{
+      /* min-height:104px; */
+    } 
+    @media screen and (max-width: 989px) {
+      header.site-header{
+        /* min-height: 92px; */
+    } 
+    }
+  {% endstyle %}
+
+  <!-- Header hook for plugins ================================================== -->
+  {% comment %} {%- if tinyscript -%}{{ content_for_header }}{%- else -%}{% render 'tiny-script-control' %}{%- endif -%} {% endcomment %}
+  {% render 'content_for_header' %}
+
+  
+
+  {% if template contains 'customers' %}
+    {% # theme-check-disable ParserBlockingScriptTag %}
+    {{ 'shopify_common.js' | shopify_asset_url | script_tag }}
+    {% # theme-check-enable ParserBlockingScriptTag %}
+  {% endif %}
+
+  {% if template.name == 'article' %}
+    
+  {% endif %}
+
+  
+  {% comment %} Modify the pop-up loading time, do not delete it {% endcomment %}
+
+  {% capture boostersnippet %}{% include "booster-apps-common" %}{% endcapture %}{% unless boostersnippet contains "Liquid error" %}{{ boostersnippet }}{% endunless %}
+
+{% include 'dadao_reviews_core.liquid' %}
+
+{% include 'pagefly-app-header' %}<script src="{{ 'global.js' | asset_url }}" defer="defer"></script> 
+ <!-- END THEME HEADER --> 
+
+  
+
+  
+
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- if settings.favicon != blank -%}
+    <link rel="shortcut icon" href="{{ settings.favicon | img_url: '32x32' }}" type="image/png">
+  {%- endif -%}
+
+  {%- capture seo_title -%}
+    {%- if template == 'search' and search.performed == true -%}
+      {{ 'general.search.heading' | t: count: search.results_count }}: {{ 'general.search.results_with_count' | t: terms: search.terms, count: search.results_count }}
+    {%- else -%}
+      {{ page_title }}
+    {%- endif -%}
+    
+    {%- if current_tags -%}
+      {%- assign meta_tags = current_tags | join: ', ' -%} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags -}}
+    {%- endif -%}
+    {%- if current_page != 1 -%}
+      &ndash; {{ 'general.meta.page' | t: page: current_page }}
+    {%- endif -%}
+    {%- assign escaped_page_title = page_title | escape -%}
+    {%- unless escaped_page_title contains shop.name -%}
+      &ndash; {{ shop.name }}
+    {%- endunless -%}
+  {%- endcapture -%}
+  <title>{{ seo_title | strip }}</title>
+ 
+  {%- if page_description -%}
+    <meta name="description" content="{{ page_description | escape }}">
+  {%- endif -%}
+
+  {%- assign og_title = page_title -%}
+  {%- assign og_url = canonical_url -%}
+  {%- assign og_type = 'website' -%}
+  {%- assign og_description = page_description | default: shop.description | default: shop.name -%}
+
+
+  {% comment %} Template specific overides {% endcomment %}
+  {% if template.name == 'product' %}
+    {%- assign og_title = product.title | strip_html -%}
+    {%- assign og_type = 'product' -%}
+    {% if product.images.size > 0 %}
+      {%- capture og_image_tags -%}{% for image in product.images limit:3 -%}<meta property="og:image" content="http:{{ image.src | product_img_url: '1200x1200' }}">{% endfor -%}{% endcapture -%}
+      {%- capture og_image_secure_url_tags -%}{% for image in product.images limit:3 -%}<meta property="og:image:secure_url" content="https:{{ image.src | product_img_url: '1200x1200' }}">{% endfor -%}{% endcapture -%}
+    {% endif %}
+
+  {% elsif template.name == 'article' %}
+    {%- assign og_title = article.title | strip_html -%}
+    {%- assign og_type = 'article' -%}
+    {%- assign og_description = article.excerpt_or_content | strip_html -%}
+    {% if article.image %}
+      {%- capture og_image_tags -%}<meta property="og:image" content="http:{{ article.image | img_url: '1200x1200' }}">{%- endcapture -%}
+      {%- capture og_image_secure_url_tags -%}<meta property="og:image:secure_url" content="https:{{ article.image | img_url: '1200x1200' }}">{%- endcapture -%}
+    {% endif %}
+
+  {% elsif template.name == 'collection' %}
+    {%- assign og_title = collection.title | strip_html -%}
+    {%- assign og_type = 'product.group' -%}
+    {% if collection.image %}
+      {%- capture og_image_tags -%}<meta property="og:image" content="http:{{ collection.image | img_url: '1200x1200' }}">{%- endcapture -%}
+      {%- capture og_image_secure_url_tags -%}<meta property="og:image:secure_url" content="https:{{ collection.image | img_url: '1200x1200' }}">{%- endcapture -%}
+    {% endif %} 
+
+  {% elsif template.name == 'password' %}
+    {%- assign og_title = shop.name -%}
+    {%- assign og_url = shop.url -%}
+    {%- assign og_description = shop.description | default: shop.name -%}
+  {% endif %}
+
+  <meta property="og:site_name" content="{{ shop.name }}">
+  <meta property="og:url" content="{{ og_url }}">
+  <meta property="og:title" content="{{ og_title }}">
+  <meta property="og:type" content="{{ og_type }}">
+  <meta property="og:description" content="{{ og_description }}">
+  {% if template.name == 'product' %}
+    <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html }}">
+    <meta property="og:price:currency" content="{{ cart.currency.iso_code }}">
+  {% endif %}
+  {{ og_image_tags }}
+  {{ og_image_secure_url_tags }}
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title }}">
+  <meta name="twitter:description" content="{{ og_description }}">
+  {%- render 'beae_header', BEAE_THEME: true -%}
+   {{ content_for_header }}
+  
+</head>
+
+<body class="template-{{ template | split: '.' | first }}">
+  {%- render 'beae_ab_snippet' -%}
+  <div class="Beae-theme">
+    {{ content_for_layout }}
+  </div>
+</body>
+</html>

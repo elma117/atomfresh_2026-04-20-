@@ -1,0 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_574760289371686117": {
+      "settings": {
+        "checksum": "c3f4908c579023afc84e0509661a33aa6055754bbfbc09e5ab92f8dd100cec13_1_1_0_0__1",
+        "gg5Dr-Kiv4w_text": "<p><span style=\"color:#B2B2B2;\">PRODUCTS&nbsp;</span></p>",
+        "ggEHdIhNJ9y_text": "ORDERS",
+        "ggGA7aKXbGN_text": "<p>A: Atom Fresh is committed to your satisfaction. If you are not happy with your products, we offer a full refund or exchange within 30 days of purchase. Please email us at info@atomfresh.com with your order number and details about the products you'd like to return or exchange. We stand behind our happiness guarantee.</p>",
+        "ggGqSvpePD2_text": "<p>Q: Where do you ship?</p>",
+        "ggHPjbAgA2E_childItem_0": "<p><a href=\"https://www.atomfresh.com/pages/faq-deodorant?_ab=0&amp;key=1752114265163\" class=\"ck-link_selected\" draggable=\"false\"><span style=\"color:#B3B3B3;\">Deodorant</span></a></p>",
+        "ggHPjbAgA2E_childItem_1": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995233456\"><span style=\"color:#B3B3B3;\">Body Lotion</span></a></p>",
+        "ggHPjbAgA2E_childItem_2": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\" class=\"ck-link_selected\" draggable=\"false\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggLWdTdYMmV_text": "<p>A: We apologize for any inconvenience caused by receiving the wrong product. Please email us at info@atomfresh.com with your order number, and we'll ensure you receive the right item.</p>",
+        "ggMBDWQTKTz_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-shipping?_ab=0&amp;key=1752113746505\"><span style=\"color:#B2B2B2;\">SHIPPING</span></a></p>",
+        "ggNfrDd7wp-_text": "<p>Q: What is your return policy?</p>",
+        "ggNvvxyETGq_text": "<p>Q: If I purchased Atomfresh through other channels, can I return it online?</p>",
+        "ggT-speNpAI_text": "<p>Q: How can I update my order?</p>",
+        "ggYjBSCtcsn_text": "<p>A: If you want to cancel or make changes to your order, please reach out to us at info@atomfresh.com as quickly as you can. We will do our best to accommodate your request.</p>",
+        "ggluNVuBFeh_text": "<p>A: If your order has not yet received a shipping confirmation email with tracking information, you can change your address within a 30-minute window after placing your order with AtomFresh.<br>Please verify your shipping address carefully once you have placed your order. If you need to make changes after this time, contact us immediately at info@atomfresh.com with your order number and the correct address.<br>If your order has already been shipped and you've received a tracking email, we're unable to redirect it. You may contact the carrier directly to see if an address change is possible.</p>",
+        "ggtZcirYZCl_text": "<p><span style=\"color:#000000;\">ORDERS</span></p>",
+        "ggwRd7yjGQ-_text": "<p>Q: What should I do if I receive the wrong product?</p>",
+        "ggwUIlBIInM_text": "<p>A: For Atomfresh products purchased through channels other than our official website, you will need to contact the specific retailer or location where you made the purchase for their return policy. At this time, we cannot process returns or exchanges for items bought outside of the Atom Fresh website. We appreciate your understanding and encourage you to reach out to the original point of sale for assistance with your return.</p>"
+      },
+      "type": "gp-section-574760289371686117"
+    },
+    "gp_section_574760289371751653": {
+      "settings": {
+        "checksum": "59f452cf47141d718ebf9158af48c8afae85df6cf20729ecc11a9e6764d9e39a_1_1_0_0__1",
+        "ggJq2H5lyZc_text": "FAQ",
+        "section_preload": "true"
+      },
+      "type": "gp-section-574760289371751653"
+    },
+    "gp_section_575509038033273682": {
+      "settings": {
+        "checksum": "3e213b105deefa11920c16892b8d9fee86f7ce2bdf357c8d19df9b86f56d811e_1_1_0_0__1",
+        "ggK_T9TECkg_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-lotion?_ab=0&amp;key=1754995050749\"><span style=\"color:#B3B3B3;\">Body Lotion</span></a></p>",
+        "ggNX8BxO5Fm_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-body-wash?_ab=0&amp;key=1752113872906\"><span style=\"color:#B3B3B3;\">Body Wash</span></a></p>",
+        "ggQ3W0g496p_childItem_0": "<p><span style=\"color:#B2B2B2;\">PRODUCTS</span></p>",
+        "ggQ3W0g496p_childItem_1": "<p><span style=\"color:#B2B2B2;\">SHIPPING</span></p>",
+        "ggQ3W0g496p_childItem_2": "<p><span style=\"color:#000000;\">ORDERS</span></p>",
+        "gg_PRY0Kyg3_text": "<p><a href=\"https://www.atomfresh.com/pages/faq-deodorant?_ab=0&amp;key=1752488542978\"><span style=\"color:#B3B3B3;\">Deodorant</span></a></p>"
+      },
+      "type": "gp-section-575509038033273682"
+    }
+  },
+  "order": [
+    "gp_section_574760289371751653",
+    "gp_section_575509038033273682",
+    "gp_section_574760289371686117"
+  ]
+}

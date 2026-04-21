@@ -1,0 +1,456 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_category_YQJKek": {
+      "type": "custom-category",
+      "name": "custom-category",
+      "settings": {
+        "title": "Shop"
+      }
+    },
+    "text_rich_text_KED4D9": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_VMFBXK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Effortless Care, Naturally Elevated"
+          }
+        },
+        "richtext_Hj3kcd": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>From deep cleansing to all-day freshness, Atomfresh unites nature’s finest ingredients with science-backed formulas. Designed for sensitive skin and modern living, each set hydrates, protects, and refines—wrapped in elegant scents that linger softly, never loudly.</p>",
+            "text_size": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_VMFBXK",
+        "richtext_Hj3kcd"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "custom_class_product_QHdCnW": {
+      "type": "custom-class-product",
+      "name": "custom-class-product",
+      "settings": {
+        "title": "",
+        "richtext": "",
+        "image-pc": "shopify://shop_images/shop-pc-20251120_3.jpg",
+        "image-phone": "shopify://shop_images/shop-mb-20251120_3.jpg",
+        "link": "",
+        "collection": "all"
+      }
+    },
+    "image_slideshow_tdEWWn": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_MtM7Y6": {
+          "type": "image",
+          "settings": {
+            "title": "Shop All",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/Set_PC.jpg",
+            "desktop-caption-heading-size": 50,
+            "desktop-caption-body-text-size": 28,
+            "text_position": "center",
+            "mobile_image": "shopify://shop_images/atom_-26_1_1e11b940-13c7-4b1f-8974-801882789cd9.jpg",
+            "mobile-caption-heading-size": 20,
+            "mobile-caption-body-text-size": 12,
+            "mobile_text_position": "center",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 15,
+            "caption-text": "#ffffff",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_MtM7Y6"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_jYJnbJ": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_YaTd8d": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/all",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/atom_-03_37accf1c-b455-4df7-a0ae-d82bdea46954.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_YaTd8d"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "collection-header": {
+      "type": "template--collection--header",
+      "blocks": {
+        "collection-image": {
+          "type": "collection_image",
+          "settings": {
+            "collection-image-size": "20vh"
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "collection-image",
+        "title"
+      ],
+      "settings": {}
+    },
+    "text_text_adverts_aMyMV3": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_PKqcAt": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA",
+            "link": ""
+          }
+        },
+        "text_cHRjkY": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "VEGAN | CRUELTY FREE｜NO PARABEN",
+            "link": ""
+          }
+        },
+        "text_R3YBKJ": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_PKqcAt",
+        "text_cHRjkY",
+        "text_R3YBKJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "text_text_adverts_8xT4af": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_M4Khgm": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "NO ALUMINUM | NO BAKING SODA",
+            "link": ""
+          }
+        },
+        "text_Gc3cWz": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "VEGAN    |   CRUELTY FREE｜NO PARABEN",
+            "link": ""
+          }
+        },
+        "text_33YNP7": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "RESPONSIBLE & ETHICAL SOURCING",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_M4Khgm",
+        "text_Gc3cWz",
+        "text_33YNP7"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "custom_page_product_item_pRhrTw": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "New Arrivals",
+        "richtext": "",
+        "link": "",
+        "collection": "new-arrivals"
+      }
+    },
+    "custom_page_product_item_m9iCWG": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "richtext": "",
+        "link": "",
+        "collection": "active-style"
+      }
+    },
+    "product-grid": {
+      "type": "template--collection",
+      "disabled": true,
+      "settings": {
+        "products-per-page": 4,
+        "desktop-products-per-row": 4,
+        "mobile-products-per-row": "2",
+        "pagination_options": "pagination_infinite_scrolling",
+        "desktop_position": "topbar",
+        "enable_collection_title": false,
+        "enable_collection_description": false,
+        "enable_filtering": false,
+        "show_swatch_filter_labels": false,
+        "enable_sorting": false
+      }
+    },
+    "custom_page_product_item_NHCGYN": {
+      "type": "custom-page-product-item",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "richtext": "",
+        "link": "",
+        "collection": "urban-style"
+      }
+    },
+    "accordion_myGfKR": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_eWEtRP": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is Atomfresh safe for sensitive skin?",
+            "text": "<p>A: Yes, our entire collection is made with gentle, skin-loving ingredients—no aluminum, no parabens, no harsh alcohols. We use plant-derived actives and soothing botanicals like chamomile extract, oat amino acids, and coconut oil to help calm irritation, making it ideal for sensitive or freshly shaved skin.</p>"
+          }
+        },
+        "tab_content_KzkJj8": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: First time here — what should I try?",
+            "text": "<p>A: Start with our Mini Deodorant Discovery Set — four travel-sized scents to help you find your perfect match.</p>"
+          }
+        },
+        "tab_content_A3hd63": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How is Atomfresh different from regular deodorants?",
+            "text": "<p>A: We’re <strong>not masking odor—we’re neutralizing it</strong>. Instead of heavy fragrance or aluminum salts, we use ingredients like <strong>zinc oxide, kaolin clay, triethyl citrate, and natural prebiotics</strong> to reduce odor at the source, while supporting skin health. It’s <strong>true body care</strong>, not just coverage.</p>"
+          }
+        },
+        "tab_content_gjpg7c": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Do these products help with body odor beyond the underarms?",
+            "text": "<p>A: Yes! Our balm and cream are designed for full-body use—inner thighs, under the chest, feet, folds—anywhere odor shows up. Plus, our body wash and lotion work together to keep skin clean, balanced, and lightly scented all over.</p>"
+          }
+        },
+        "tab_content_CtpeLH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Do you use synthetic fragrance?",
+            "text": "<p>A: No. We believe in clean scenting using carefully selected natural and safe synthetic aroma components—no phthalates, no allergens, no heavy perfumes. Just soft, elevated scent profiles that fade into your skin.</p>"
+          }
+        },
+        "tab_content_rrkzrn": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use these products if I'm pregnant or breastfeeding?",
+            "text": "<p>A: Yes, but we always recommend checking with your doctor. Atomfresh products are free of synthetic fragrance, aluminum, and common endocrine disruptors, and many expectant moms use them with confidence. However, every body is different—so please consult your healthcare provider for peace of mind.</p>"
+          }
+        },
+        "tab_content_fbiWJT": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: What’s unique about Atomfresh’s fragrance?",
+            "text": "<p>A: We use fine-fragrance compositions — layered top, middle, and base notes — so your shower leaves a subtle, lasting scent without being overpowering.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_eWEtRP",
+        "tab_content_KzkJj8",
+        "tab_content_A3hd63",
+        "tab_content_gjpg7c",
+        "tab_content_CtpeLH",
+        "tab_content_rrkzrn",
+        "tab_content_fbiWJT"
+      ],
+      "name": "t:sections.accordion.presets.name",
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "159499053747727383": {
+      "type": "apps",
+      "blocks": {
+        "fc0bbaac-07b9-4af8-a564-33dba6892308": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fc0bbaac-07b9-4af8-a564-33dba6892308"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "text_testimonials_GBr4Fw": {
+      "type": "text--testimonials",
+      "blocks": {
+        "text_rT7jXB": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2095_99076def-0792-460b-98f3-b03b522b6c5f.jpg",
+            "testimonial_text": "<p>\"Smells great and keeps me fresh, even through intense workouts and lots of perspiration. It does not stain my clothing like others do. It slides on easily and feels comfortable on. I reapply it throughout the day. \"</p>",
+            "customer_name": "Emily Conley",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_T3JihA": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5418.jpg",
+            "testimonial_text": "<p>\"I am very impressed with this product for being natural and aluminum-free. The smell is a little different than I imagined, not bad, just different. I like the light scent. It easy glides on doesn't flake off. I like using it, very easy to use and light on my skin.\"</p>",
+            "customer_name": "Asiye Karakus",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_YzVfir": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4726.jpg",
+            "testimonial_text": "<p>\"I absolutely love ATOMFRESH's deodorant! All other deodorants irritate my skin big time to the point where it's not even worth using it, this is the only one I can use. I am a customer for life!\"</p>",
+            "customer_name": "Vanessa McLaughlin",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_WrfTcf": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/20240708-114627.jpg",
+            "testimonial_text": "<p>\"I don't sweat a ton or have bad bo, unless it's extremely hot or I do a strenuous workout, but I wear deodorant just incase. Even after working out, I still feel dry and not stinky with this. I'm not sure if I think it fully smells like roses and amber, but I does have a fresh floral smell. I like it.\"</p>",
+            "customer_name": "Sokes",
+            "link": "",
+            "stars": 5
+          }
+        }
+      },
+      "block_order": [
+        "text_rT7jXB",
+        "text_T3JihA",
+        "text_YzVfir",
+        "text_WrfTcf"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "circle_images": true,
+        "title": "From Our Customers"
+      }
+    },
+    "custom_product_img_UaXDJb": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/pc-20251128.webp",
+        "image-phone": "shopify://shop_images/mb-20251128.webp",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "custom_category_YQJKek",
+    "text_rich_text_KED4D9",
+    "custom_class_product_QHdCnW",
+    "image_slideshow_tdEWWn",
+    "image_slideshow_jYJnbJ",
+    "collection-header",
+    "text_text_adverts_aMyMV3",
+    "text_text_adverts_8xT4af",
+    "custom_page_product_item_pRhrTw",
+    "custom_page_product_item_m9iCWG",
+    "product-grid",
+    "custom_page_product_item_NHCGYN",
+    "accordion_myGfKR",
+    "159499053747727383",
+    "text_testimonials_GBr4Fw",
+    "custom_product_img_UaXDJb"
+  ]
+}

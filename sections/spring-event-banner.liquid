@@ -1,0 +1,261 @@
+<style>
+    .spring-banner {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .spring-banner-content-wrap {
+      position: absolute;
+      top: calc(40%);
+      z-index: 1;
+      width: 100%;
+      color: #FFFFFF;
+      padding: 0 calc(16%);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .spring-banner .spring-banner-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* 移动端版本 */
+    .spring-banner .mobile-banner {
+        display: none;
+        text-align: center;
+    }
+
+    /* PC端版本 */
+    .spring-banner .pc-banner {
+        display: block;
+        display: flex;
+        align-items: center;
+    }
+
+    .spring-banner .pc-text {
+        width: 40%;
+    }
+
+    .spring-banner .title {
+        font-size: 36px;
+        {% comment %} font-weight: bold; {% endcomment %}
+        margin-bottom: 20px;
+        line-height: 1.1;
+        font-style: oblique;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .spring-banner .subtitle {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .spring-banner p {
+        margin: 0;
+    }
+    
+    .spring-banner .rightView-desc {
+        width: 300px;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+    
+    @media (max-width: 1600px) {
+        .spring-banner .title {
+            font-size: 32px;
+        }
+
+        .spring-banner .subtitle {
+            font-size: 14px;
+        }
+
+        .spring-banner .rightView {
+            font-size: 14px;
+        }
+
+        .spring-banner .rightView-desc {
+            font-size: 10px;
+        }
+    }
+    
+    @media (max-width: 1400px) {
+        .spring-banner .title {
+            font-size: 26px;
+        }
+
+        .spring-banner .subtitle {
+            font-size: 10px;
+        }
+
+        .spring-banner .rightView {
+            font-size: 10px;
+            text-align: start;
+        }
+
+        .spring-banner .rightView-desc {
+            width: 200px;
+            font-size: 7px;
+            text-align: start;
+        }
+    }
+
+    /* 响应式设计 */
+    @media (max-width: 821px) {
+        .spring-banner .mobile-banner {
+            display: block;
+        }
+        .spring-banner .pc-banner {
+            display: none;
+        }
+
+        .spring-banner .spring-banner-content-wrap {
+            top: 5%;
+            height: 90%;
+            padding: 0 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: space-between;
+            padding-left: calc(10%);
+        }
+
+        .spring-banner .spring-banner-content {
+          height: 100%;
+          display: flex;
+          justify-content: space-between;
+        }
+
+        .spring-banner .leftView,.spring-banner .rightView {
+            font-size: 12px;
+            text-align: start;
+        }
+
+        .spring-banner .title {
+            font-size: 22px;
+            {% comment %} font-weight: bold; {% endcomment %}
+            margin-bottom: 10px;
+            line-height: 1.2;
+            text-align: start;
+        }
+
+        .spring-banner .subtitle {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    
+        .spring-banner .rightView-desc {
+            {% comment %} width: auto; {% endcomment %}
+            width: 300px;
+            font-size: 14px;
+            margin-top: 15px;
+            text-align: start;
+        }
+
+        .spring-banner p {
+          text-align: start;
+        }
+    }
+
+    @media (min-width: 822px) {
+        .spring-banner .mobile-banner {
+            display: none;
+        }
+        .spring-banner .pc-banner {
+            display: flex;
+        }
+
+        .spring-banner .spring-banner-content {
+            display: flex;
+        }
+    }
+</style>
+<div class="spring-banner">
+    <div class="img">
+        <img src="{{ section.settings.image-pc | img_url: '1200x' }}" srcset="
+            {{ section.settings.image-pc | img_url: '400x' }} 400w,
+            {{ section.settings.image-pc | img_url: '600x' }} 600w,
+            {{ section.settings.image-pc | img_url: '800x' }} 800w,
+            {{ section.settings.image-pc | img_url: '1200x' }} 1200w,
+            {{ section.settings.image-pc | img_url: '1600x' }} 1600w,
+            {{ section.settings.image-pc | img_url: '2100x' }} 2100w,
+            {{ section.settings.image-pc | img_url: '2500x' }} 2500w,
+            {{ section.settings.image-pc | img_url: '3000x' }} 3000w
+            " sizes="
+            (max-width: 479px) 85vw,
+            (max-width: 767px) 85vw,
+            (max-width: 1199px) 85vw,
+            (max-width: 1500px) 85vw,
+            (max-width: 2100px) 100vw,
+            100vw
+            " alt="AtomFresh Spring" width="100%" height="100%" fetchpriority="high" class="pc-banner">
+
+        <img src="{{ section.settings.image-phone | img_url: '600x' }}" srcset="
+            {{ section.settings.image-phone | img_url: '400x' }} 400w,
+            {{ section.settings.image-phone | img_url: '500x' }} 500w,
+            {{ section.settings.image-phone | img_url: '600x' }} 600w,
+            {{ section.settings.image-phone | img_url: '760x' }} 760w,
+            {{ section.settings.image-phone | img_url: '900x' }} 900w,
+            {{ section.settings.image-phone | img_url: '1000x' }} 1000w,
+            " sizes="
+            (max-width: 400px) 100vw,
+            (max-width: 500px) 100vw,
+            (max-width: 600px) 100vw,
+            (max-width: 760px) 100vw,
+            100vw
+            " width="100%" height="100%" fetchpriority="high" class="mobile-banner" alt="AtomFresh Spring">
+    </div>
+    <div class="spring-banner-content-wrap">
+      <div class="spring-banner-content">
+        <div class="leftView">
+            <div class="title">Choose Your Spring</div>
+            <div class="subtitle">
+                <p>Winter may linger,</p>
+                <p>but the feeling of spring is already here.</p>
+            </div>
+        </div>
+        <div class="rightView">
+            {% comment %} <p>This Spring, Don't Choose Products.</p>
+            <p>Choose A Feeling.</p>
+            <p>This Season, Begin With How You Feel.</p> {% endcomment %}
+            <div class="rightView-desc">Embrace the season with our natural, aluminum-free deodorants, soothing body washes and nourishing body lotions designed for sensitive skin.</div>
+        </div>
+      </div>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "spring-event-banner",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "AtomFresh"
+    },
+    {
+        "type": "image_picker",
+        "id": "image-pc",
+        "label": "Image",
+        "info": "电脑端图片"
+    },
+    {
+        "type": "image_picker",
+        "id": "image-phone",
+        "label": "Image",
+        "info": "手机端图片"
+    },
+  ],
+  "presets": [
+    {
+      "name": "spring-event-banner"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

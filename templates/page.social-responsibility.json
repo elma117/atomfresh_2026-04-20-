@@ -1,0 +1,157 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image-with-text-overlay": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image_height": "30vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": false,
+        "title": "Share your story",
+        "text": "Add a large image with text overlay to give focus to your chosen product, collection, or blog post",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 34,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#262428"
+      }
+    },
+    "image_image_with_text_overlay_tXpFzf": {
+      "type": "image--image-with-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/2024-02-05_10.33.09.png",
+        "image_height": "30vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": true,
+        "title": "Our Social Responsibility",
+        "text": "",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#262428"
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "blocks": {
+        "image_picker_bTgd9w": {
+          "type": "image_picker",
+          "settings": {
+            "sidebar_image": "shopify://shop_images/20240201-183711_copy.jpg",
+            "image_title": "",
+            "image_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_bTgd9w"
+      ],
+      "settings": {
+        "page_title_enabled": false,
+        "page_width": "full-width"
+      }
+    },
+    "collage_builder_yfDeDp": {
+      "type": "collage-builder",
+      "blocks": {
+        "image_fA4fPJ": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/20240201-180638_copy.jpg",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-top md-min-justify-left",
+            "mobile_position": "md-max-align-top md-max-justify-left",
+            "text_color": "#262428",
+            "button_color": "#e6e5e7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        },
+        "image_CUFRKq": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/20240201-183731.png",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-bottom md-min-justify-right",
+            "mobile_position": "md-max-align-bottom md-max-justify-right",
+            "text_color": "#262428",
+            "button_color": "#e6e5e7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        },
+        "image_fWJ6pb": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/20240201-183725.png",
+            "heading": "",
+            "heading_size": 30,
+            "button_label": "",
+            "url": "",
+            "desktop_position": "md-min-align-bottom md-min-justify-right",
+            "mobile_position": "md-max-align-bottom md-max-justify-right",
+            "text_color": "#262428",
+            "button_color": "#e6e5e7",
+            "button_background_color": "#262428",
+            "overlay_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "image_fA4fPJ",
+        "image_CUFRKq",
+        "image_fWJ6pb"
+      ],
+      "settings": {
+        "color_scheme": "white",
+        "title": "",
+        "description": "",
+        "remove_spacing": false,
+        "section_width": "content",
+        "width_1": "3",
+        "height_1": "3",
+        "width_2": "3",
+        "height_2": "3",
+        "width_3": "3",
+        "height_3": "3",
+        "width_4": "2",
+        "height_4": "2",
+        "width_5": "2",
+        "height_5": "2",
+        "width_6": "1",
+        "height_6": "6",
+        "block_alignment": "center"
+      }
+    }
+  },
+  "order": [
+    "image-with-text-overlay",
+    "image_image_with_text_overlay_tXpFzf",
+    "main",
+    "collage_builder_yfDeDp"
+  ]
+}

@@ -1,0 +1,729 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Pure, Gentle, Effective Freshness",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "custom_liquid_qWHEbg": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ef8491\">Buy 1 Get <strong>20% OFF</strong>, Buy 3 Get <strong>30% OFF</strong></p>",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 0
+          }
+        },
+        "seal_subscriptions_subscription_widget_tnYeVi": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_7mGFR8": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/22.png",
+            "text": "",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Discovery sets",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Body Wash</strong> — Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Lauryl Hydroxysultaine, Sorbitol, Sapindus Mukorossi Fruit Extract, Caprylyl/Capryl Glucoside, Glyceryl Oleate, Coco Glucoside, Fragrance, Sodium Chloride, Sodium Lauroyl Oat Amino Acids, Propanediol, Maltooligosyl Glucoside, Citric Acid, Hydrogenated Starch Hydrolysate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tocopherol, Hydrogenated Palm Glycerides Citrate.</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p>Glucoside & Glutamate – 100% natural and readily biodegradable cleanser suitable for sensitive skins<br/><br/>Sapindus Mukorossi Fruit Extract – 100% natural antioxidant-rich Soapberry extract cleanses, soothes and protects the skin barrier from water loss, dryness or irritation.</p><p>Oat Amino Acids – A purified natural oat protein and amino acid complex with skin-softening properties that reinforces skin’s collagen and defends against signs of aging.</p><p>Antioxidant & Anti-Inflammation – Tocopherol and Starch Hydrolysate fortifying your skin barrier against the damage of free radicals and irritants.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Lather, massage onto wet body, then rinse thoroughly.</p><p>WARNINGS: For external use only. Do not use on broken skin. Stop using if rash or irritation occurs. Keep out of reach of children. We recommend performing a patch test on a small, healthy area of skin before applying the product to a larger area.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_L6jpWA": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save With Set",
+            "cross_sell_product_1": "deluxe-body-duo",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_Ujd9Hr": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 10
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon2_BFtaTL": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_6KErhb": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_wc6caj": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_E8yjAG": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "custom_liquid_qWHEbg",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_tnYeVi",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_7mGFR8",
+        "text_with_icon_4GYaMW",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "cross_sells_L6jpWA",
+        "text_with_icon_Ujd9Hr",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "text_with_icon2_BFtaTL",
+        "text_with_icon2_6KErhb",
+        "text_with_icon2_wc6caj",
+        "text_with_icon2_E8yjAG"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0,
+        "icon_image_1": "shopify://shop_images/Cloud-Like_Foam_Refined_Scent.png",
+        "desc_1": "Scented Cloud Foam",
+        "icon_image_2": "shopify://shop_images/GentleSoapberryCleanse_NeverStripping.png",
+        "desc_2": "Gentle Cleanse",
+        "icon_image_3": "shopify://shop_images/Barrier_Repair.png",
+        "desc_3": "Barrier Care",
+        "icon_image_4": "shopify://shop_images/NoSulfates.png",
+        "desc_4": "Sulfate/CAPB-Free"
+      }
+    },
+    "video_video_product_XeKiqm": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 沐浴露 压缩版.mp4",
+        "video": "shopify://files/videos/AF III SHORT 沐浴露2 ACO压缩版_4e83ded0-c6dc-4d9c-86fa-312c66652e59.mp4",
+        "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom_product_img_CYUTdV": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025.4.27_pc-bodywash.jpg",
+        "image-phone": "shopify://shop_images/2025.4.27mobile-bodywash.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_detail_block_2_xjpCRm": {
+      "type": "custom-detail-block-2",
+      "blocks": {
+        "list_item_MXqAXg": {
+          "type": "list_item",
+          "settings": {
+            "title": "DEEP HYDRATION WITHOUT GREASE",
+            "description": "Lush bubbles from natural surfactants-amino acids, glucosides, and soapberry-gently cleanse and deeply hydrate for clean, radiant skin without the grease."
+          }
+        },
+        "list_item_Ja9p9p": {
+          "type": "list_item",
+          "settings": {
+            "title": "SKIN-FRIENDLY & PLANET-SAFE",
+            "description": "With 95%+ natural-origin, biodegradable ingredients and a mildly acidic pH, it's gentle on skin, effective at odor control, and kind to the planet."
+          }
+        },
+        "list_item_dP6Jw9": {
+          "type": "list_item",
+          "settings": {
+            "title": "GENTLE CLEANSING NO HARSH CHEMICALS",
+            "description": "Free from Sulfates, Paraben, CAPB, PEG, PPG<br>Cleansing without disrupting your skin's natural barrier."
+          }
+        },
+        "list_item_tUHn8x": {
+          "type": "list_item",
+          "settings": {
+            "title": "ICONIC SCENTS, EVERYDAY CONFIDENCE",
+            "description": "Lather up with luxurious lather and designer-inspired scents that linger-leaving your skin fresh, subtly perfumed, and confidence-ready all day."
+          }
+        }
+      },
+      "block_order": [
+        "list_item_MXqAXg",
+        "list_item_Ja9p9p",
+        "list_item_dP6Jw9",
+        "list_item_tUHn8x"
+      ],
+      "name": "custom-detail-block-2",
+      "settings": {
+        "container_width": 100,
+        "gap_desktop": 140,
+        "gap_mobile": 40,
+        "section_padding_top": 120,
+        "section_padding_bottom": 120,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 0,
+        "bg_color": "#ffffff",
+        "image_pc": "shopify://shop_images/cream02-pc-20260207.jpg",
+        "image_desktop": "shopify://shop_images/cream02-20260207-193614.jpg",
+        "image_border_radius": 0,
+        "main_title": "Product Details",
+        "main_title_color": "#2a1f1d",
+        "main_title_size": 62,
+        "main_title_size_mobile": 32,
+        "main_title_weight": "600",
+        "main_title_margin": 70,
+        "main_title_margin_mobile": 30,
+        "item_title_color": "#181212",
+        "item_title_size": 18,
+        "item_title_size_mobile": 16,
+        "item_title_weight": "600",
+        "item_title_transform": "uppercase",
+        "item_title_margin": 8,
+        "item_title_margin_mobile": 5,
+        "item_desc_color": "#231819",
+        "item_desc_size": 16,
+        "item_desc_size_mobile": 14,
+        "item_desc_weight": "400",
+        "item_desc_opacity": 100,
+        "bullet_color": "#000000",
+        "bullet_size": 15,
+        "bullet_size_mobile": 8,
+        "bullet_radius": 0,
+        "bullet_gap": 35,
+        "bullet_gap_mobile": 15,
+        "list_item_spacing": 35,
+        "list_item_spacing_mobile": 30,
+        "text_color": "#000000"
+      }
+    },
+    "custom_button_module_Qz8TMY": {
+      "type": "custom-button-module",
+      "blocks": {
+        "image_picker_DedtdJ": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Soapberry Extract",
+            "title2": "From Sapindus Mukorossi Fruit",
+            "txt": "<p>Gentle yet effective cleanse. Naturally foaming and rich in antioxidants, it purifies without drying or disrupting the skin barrier.</p>",
+            "link": "",
+            "image": "shopify://shop_images/45.jpg"
+          }
+        },
+        "image_picker_PNzgTV": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Oat Amino Acids",
+            "title2": "From Whole Grain Oats",
+            "txt": "<p>Softens, protects, and hydrates. Provides gentle conditioning for smoother skin and long-lasting moisture.</p>",
+            "link": "",
+            "image": "shopify://shop_images/46.jpg"
+          }
+        },
+        "image_picker_G7htPq": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Tocopherol",
+            "title2": "Vitamin E",
+            "txt": "<p>Antioxidant protection with a skin glow boost. Helps combat dullness and signs of stress from pollution or dryness. </p>",
+            "link": "",
+            "image": "shopify://shop_images/20250417-25.jpg"
+          }
+        },
+        "image_picker_3kRhBi": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Coconut &<br>Sugar-Based",
+            "title2": "Coconut + Sugar Cleansers",
+            "txt": "<p>Non-stripping, sulfate-free lather. Mild cleansing agents from sugar and amino acids that clean without irritation—great for sensitive skin</p>",
+            "link": "",
+            "image": "shopify://shop_images/20250417-28.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_DedtdJ",
+        "image_picker_PNzgTV",
+        "image_picker_G7htPq",
+        "image_picker_3kRhBi"
+      ],
+      "settings": {
+        "title": "Foams Naturally. Cleans Deeply.",
+        "link": "",
+        "alt": ""
+      }
+    },
+    "custom_product_img_cCdGRP": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20250424_pc-07.jpg",
+        "image-phone": "shopify://shop_images/2025.4.27mobile-bodywash-1.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_detail_block_3_RwjxKa": {
+      "type": "custom-detail-block-3",
+      "blocks": {
+        "text_RCjnkp": {
+          "type": "text",
+          "settings": {
+            "data": "90%",
+            "txt": "<p>Said they felt fresh long after the shower.</p>"
+          }
+        },
+        "text_Th4mme": {
+          "type": "text",
+          "settings": {
+            "data": "99%",
+            "txt": "<p>Said it rinsed away sweat and odor with ease.</p>"
+          }
+        },
+        "text_7qpegU": {
+          "type": "text",
+          "settings": {
+            "data": "95%",
+            "txt": "<p>Said their skin felt hydrated, smooth, and refreshed.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_RCjnkp",
+        "text_Th4mme",
+        "text_7qpegU"
+      ],
+      "name": "custom-detail-block-3",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-wash-pc.webp",
+        "image_desktop": "shopify://shop_images/body-wash-phone.webp",
+        "title": "Deep Cleanse",
+        "subTitle": "Barrier-Friendly Formula",
+        "tip": "Based on a consumer study of 232 people after 1 week of use"
+      }
+    },
+    "image_slideshow_JNNbHQ": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_e6VLFe": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/20241126-143045.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/20241126-143051.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_e6VLFe"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_product_img_NDn3Fe": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/1__1_6.jpg",
+        "image-phone": "shopify://shop_images/1-04.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_8rBUBJ": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_11.25-21.jpg",
+        "image-phone": "shopify://shop_images/ATOM_11.25__1_9.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_TcDFU8": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241126-104632.jpg",
+        "image-phone": "shopify://shop_images/20241126-104627.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this body wash safe for sensitive skin?",
+            "text": "<p>A: Yes, our formula is designed specifically for sensitive skin. It uses gentle, amino acid and glucoside-based surfactants, leaving out harsh sulfates like SLS and CAPB, which are common skin irritants.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are there any synthetic ingredients in this body wash?",
+            "text": "<p>A: Our body wash is made with over 95% natural ingredients. Such as coconut oil, coconut oil, lemon, etc. All components are biodegradable within 28 days, meaning it’s not only gentle on your skin but also kind to the planet.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How does this body wash help with body odor?",
+            "text": "<p>A: This body wash is pH-balanced to support your skin’s natural acidity, which plays a role in maintaining freshness and comfort. Ingredients like glyceryl caprylate help nourish and hydrate the skin, reducing dryness and promoting a healthy skin barrier.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does this product contain any harmful chemicals?",
+            "text": "<p>A: No, our body wash is free from harmful chemicals like PEGs, which can contain carcinogenic impurities. We’ve prioritized a clean, safe formula that offers peace of mind and cares for your skin.</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can this body wash dry out my skin?",
+            "text": "<p>A: No, our body wash is free of sulfates, which are known to strip moisture. The formula provides a gentle cleanse without drying, making it perfect for maintaining soft and hydrated skin.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_ghazyH"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_jUrRmd": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_LxwtCX": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_LxwtCX"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "video_video_product_XeKiqm",
+    "custom_product_img_CYUTdV",
+    "custom_detail_block_2_xjpCRm",
+    "custom_button_module_Qz8TMY",
+    "custom_product_img_cCdGRP",
+    "custom_detail_block_3_RwjxKa",
+    "image_slideshow_JNNbHQ",
+    "custom_product_img_NDn3Fe",
+    "custom_product_img_8rBUBJ",
+    "custom_product_img_TcDFU8",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_jUrRmd"
+  ]
+}

@@ -1,0 +1,374 @@
+<style>
+
+.{{ section.id }}{
+    margin:60px 0 80px;
+  width:100%;
+  overflow: hidden;
+}  
+.{{ section.id }} h2{
+    font-size:58px;
+    text-align: center;
+    margin:0 0 60px;
+    font-family: "Playfair Display", serif;
+}
+.{{ section.id }} .line{
+  width:100%;
+  height:1px;
+  background: #ccc;
+  margin:0px 0 60px;
+}
+.index-custom-img{
+    padding:0 5%;
+    box-sizing: border-box;
+  }
+  .index-custom-img .list{
+    display: flex;
+    justify-content: space-around;
+       align-items: stretch;
+    flex-wrap: nowrap;
+  }
+  .index-custom-img .list .item{
+    width:30%;
+    height: auto;
+    background-color:#000;
+    min-height:750px;
+    padding:30px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .index-custom-img .list .item h3{
+    font-size:84px;
+    color:#fff;
+    text-align: center;
+    letter-spacing:4px;
+  }
+  .index-custom-img .list .item .img{
+    /* width:450px; */
+    /* height:600px; */
+    width:100%;
+    height:auto;
+    overflow: hidden;
+    text-align: center;
+    margin:10px auto;
+  }
+  .index-custom-img .list .item .img img{
+    width:80%;
+    height:auto;
+    text-align: center;
+    margin:10px auto;
+  }
+  .index-custom-img .list .item .xtt{
+    font-size:40px;
+    color:#fff;
+  }
+  .index-custom-img .list .item .line{
+    width:100%;
+    height:1px;
+    display: block;
+    margin:5px 0 20px;
+    background:#fff;
+  }
+   .index-custom-img .list .item .txt{
+     font-size:14px;
+     color:#fff;
+   } 
+  .index-custom-img .list .item .index-btn{
+    padding:7px 18px;
+    border:1px solid #fff;
+    text-align: center;
+    color:#fff;
+    margin:10px 0;
+    font-size:30px;
+    text-decoration: auto;
+    
+  }
+
+  /*  phone swipwer */
+.about-swiper-m{
+  position: relative;
+  overflow: hidden;
+  padding: 0 0 30px 0;
+  box-sizing: border-box;
+   display: none;
+}  
+.about-swiper-m .swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+.about-swiper-m .swiper-wrapper {
+  display: flex;
+}
+
+.about-swiper-m .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 50%;  /* 每次显示2个项目，所以每个项目占50%宽度 */ */
+}
+
+
+.about-swiper-m .item {
+    width:100%;
+    min-height:670px;
+    background-color:#000;
+    padding:15px;
+    box-sizing: border-box;
+    overflow: hidden;
+  position: relative;
+}
+
+.about-swiper-m .img img {
+  width: 100%;
+  height: auto;
+  margin:0 auto;
+  
+}
+
+.about-swiper-m .line {
+  margin-top: 10px;
+  border-top: 2px solid #ccc;
+}
+
+.about-swiper-m .txt {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #fff;
+}
+
+ .swiper-container-{{ section.id }} .swiper-scrollbar{
+  width:100px;
+  margin:0 auto;
+  position: relative;
+    bottom: -30px;
+  left: 0;
+  right: 0;
+  height:1px;  /* 滚动条高度 */
+  background-color: rgba(0, 0, 0, 0.1);  /* 背景色 */
+}
+
+/* 自定义滚动条的样式 */
+ .swiper-container-{{ section.id }} .swiper-scrollbar-drag {
+  background-color: #000;  /* 滚动条的拖动部分的颜色 */
+  border-radius: 4px;  /* 滚动条的圆角 */
+  width:30% !important;
+   opacity: 1;
+}
+
+
+  
+@media only screen and (max-width: 1000px) {
+  .index-custom-img{
+    padding:10px;
+  }
+    .index-custom-img .list{
+         flex-wrap: wrap;
+    }
+    .index-custom-img .list .item{
+       width:45%;
+       margin:0 0 15px 0;
+      min-height:auto;
+      padding:16px;
+     }
+    .index-custom-img .list .item h3{
+      /* font-size:26px; */
+      font-size:20px;
+       letter-spacing:0px;
+    }
+    .index-custom-img .list .item .img{
+      width:100%;
+      height:auto;
+    }
+    .index-custom-img .list .item .xtt{
+      /* font-size:36px; */
+      font-size:16px;
+    }
+    .index-custom-img .list .item .index-btn{
+      /* font-size:26px; */
+      font-size:16px;
+    }
+}
+
+  @media only screen and (max-width: 760px) {
+    
+.{{ section.id }}{
+    margin:40px 0 50px;
+}  
+
+
+.about-swiper-m  .line{
+  margin:20px 0;
+}
+
+
+      
+    
+ .{{ section.id }}   h2{
+      font-size:28px;
+      margin:0px 0 40px 0;
+    }
+    .index-custom-img{
+          display: none;
+    }
+    .about-swiper-m{
+        display: block;
+    }
+  }
+  
+</style>
+<div class="{{ section.id }}">
+  <h2>BRAND VALUE</h2>
+  
+  <!-- <div class="line"></div> -->
+
+<div class="index-custom-img">
+  
+  <div class="list">
+  {% for block in section.blocks %}
+    <div class="item">
+      <!-- <h3>{{ block.settings.title }}</h3> -->
+        <img src="{{ block.settings.image2 | img_url: 'master' }}" alt="{{ block.settings.title }}">
+      <div class="img">
+    <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">
+      </div>
+      <div class="line"></div>
+      <div class="txt">{{ block.settings.richtext }}</div>
+      <!-- {% if block.settings.link %}
+        <a href="{{ block.settings.link }}" class="index-btn">Discover</a>
+      {% endif %} -->
+    </div>
+  
+  {% endfor %}
+</div>
+</div>  <!-- index-custom-img end -->
+
+
+<div class="about-swiper-m">
+  <div class="swiper-container-{{ section.id }}">
+    <div class="swiper-wrapper">
+      {% for block in section.blocks %}
+      <div class="swiper-slide">
+        <div class="item">
+          <img src="{{ block.settings.image2 | img_url: 'master' }}" alt="{{ block.settings.title }}">
+          <div class="img">
+            <img src="{{ block.settings.image | img_url: 'master' }}" alt="{{ block.settings.title }}">
+          </div>
+          <div class="line"></div>
+          <div class="txt">{{ block.settings.richtext }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <!-- Scrollbar -->
+    <div class="swiper-scrollbar"></div>
+  </div>
+</div>
+  
+</div>  <!-- seciton id end  -->
+
+<!-- <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">-->
+{% comment %} <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>  {% endcomment %}
+<script async src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+
+<script>
+// 初始化Swiper并启用滚动条
+  var swiper = new Swiper('.swiper-container-{{ section.id }}', {
+  slidesPerView: 1.2,  // 每次显示2个项目
+  spaceBetween: 20,   // 每个项目之间的间距
+  // loop: true,         // 循环播放
+  scrollbar: {
+    el: '.swiper-scrollbar',  // 指定滚动条容器
+    hide: false,              // 禁止隐藏滚动条
+    draggable: true,          // 启用拖动滚动条
+    dragSize: 'auto',         // 自动计算拖动块的大小
+    dragRatio: 0.5,           // 设置拖动块的比例，防止超出
+  },
+    breakpoints: {
+      // 适配不同屏幕尺寸
+      1024: {
+        slidesPerView: 3,  // 在较大屏幕上显示3个商品
+      },
+      640: {
+        slidesPerView: 1.2,  // 在中等屏幕上显示2个商品
+      },
+
+    }
+});
+
+</script>
+
+{% schema %}
+  {
+  "name": "custom-about-img",
+  "class": "section test",
+    "settings": [],
+      "blocks": [
+    {
+      "type": "text",
+      "name": "t:all.Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Heading",
+          "default": "Text details"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "t:all.Text",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        }
+      ]
+    },
+
+
+
+    {
+      "type": "image",
+      "name": "t:all.Image",
+      "settings": [
+         {
+          "type": "image_picker",
+          "id": "image2",
+          "label": "t:all.Image",
+           "info": "标题图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:all.Image"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:all.Link",
+          "info": "t:all.Optional"
+        },
+        
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:all.Title",
+          "info": "大标题"
+          
+        },
+         {
+          "type": "text",
+          "id": "title2",
+          "label": "t:all.Title",
+           "info": "小标题"
+        },
+          {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "t:all.Text",
+           "info": "文本",
+          "default": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+        }
+      ]
+    },
+
+  ]
+  }
+{% endschema %}

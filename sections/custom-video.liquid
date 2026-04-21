@@ -1,0 +1,139 @@
+
+
+<style>
+html {
+  touch-action: manipulation;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+}
+/* Video container takes full screen */
+.custom-video .video-container {
+    position: relative;
+    width: 100%;
+    height: 77vh;  /* Full height of the viewport */
+    overflow: hidden;
+}
+
+/* The video takes full width and height */
+.custom-video .video-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Ensures the video covers the container without distortion */
+}
+
+
+
+
+
+  
+.custom-video-pc{
+  display:block;
+}
+.custom-video-phone{
+  display:none;
+}
+
+
+  
+@media only screen and (max-width: 1000px) {
+.custom-video-pc{
+  display:none;
+}
+.custom-video-phone{
+  display:block;
+}
+  
+.custom-video .video-container{
+  height:80vh;
+}
+  
+  
+  
+}  
+</style>
+
+<div class="custom-video">
+<div class="video-container">
+   
+
+             
+           {{ section.settings.video-pc | video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'video-background custom-video-pc' }} 
+
+
+  
+          {{ section.settings.video-phone| video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'video-background custom-video-phone' }}
+
+
+
+</div>
+
+</div>
+
+  
+
+
+
+
+{% schema %}
+{
+  "name": "custom-video",
+  "class": "custom-video",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Video"
+    },
+
+    {
+      "type": "video",
+      "id": "video-pc",
+      "label": "Video",
+      "info": "电脑端视频"
+    },
+    {
+      "type": "video",
+      "id": "video-phone",
+      "label": "Video",
+       "info": "手机端视频"
+    },
+
+
+    {
+      "type": "text",
+      "id": "txt",
+      "label": "txt",
+      "info": "文本内容",
+    },
+
+    
+ 
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+
+    {
+      "type": "color",
+      "id": "textColor",
+      "label": "Text_color",
+      "default": "#262428"
+    },
+
+
+  ],
+  "presets": [
+    {
+      "name":" custom-video"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

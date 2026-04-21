@@ -1,0 +1,374 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "advanced_layout_hero_PGGttg": {
+      "type": "advanced-layout--hero",
+      "disabled": true,
+      "settings": {
+        "homepage-hero-featured-content": "homepage-hero-image-selection",
+        "home-page-hero-image": "shopify://shop_images/20240131-172903.jpg",
+        "image_overlay_opacity": 0,
+        "homepage-hero-image-heading": "",
+        "homepage-hero-image-description": "",
+        "text-color": "#ffffff",
+        "homepage-hero-image-button-label": "",
+        "homepage-hero-image-link": "",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "homepage-hero-video-autoplay": true,
+        "homepage-hero-video-loop": true,
+        "homepage-hero-video-mute": false,
+        "button_text_color": "#ffffff",
+        "button_background_color": "#242424"
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "full-width"
+      }
+    },
+    "image_image_with_text_overlay_WrxeaM": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/123.jpg",
+        "image_height": "50vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": true,
+        "title": "",
+        "text": "",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "1749639107be0b437e": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_referrals_GENNqN": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/referrals/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_referrals_GENNqN"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "gift_shop_demo_NGxBNd": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "right",
+        "gift_bg_color": "#e95050"
+      }
+    },
+    "gift_shop_demo_UV7PV6": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "left",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "gift_shop_demo_xcMTJK": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "left",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "gift_shop_demo_xwUhXi": {
+      "type": "gift-shop-demo",
+      "disabled": true,
+      "name": " gift-shop-demo",
+      "settings": {
+        "title": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "urban-style",
+        "image-banner": "shopify://shop_images/20250923-101110.png",
+        "link": "",
+        "banner-placement": "right",
+        "gift_bg_color": "#d0c1bc"
+      }
+    },
+    "custom_product_img_erBrCD": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/bf-pc-20251128.jpg",
+        "image-phone": "shopify://shop_images/bf-mb-20251128.jpg",
+        "link": "",
+        "alt": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_G8gjEK": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/blackfriday-date-pc-20251105.jpg",
+        "image-phone": "shopify://shop_images/blackfriday-date-phone-20251105.jpg",
+        "link": "",
+        "alt": "AtomFresh",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_swiper_RadE66": {
+      "type": "custom-product-img-swiper",
+      "name": "custom-product-img-swiper",
+      "settings": {
+        "title": "THE COLLECTION",
+        "collection": "bestsellers",
+        "link": "shopify://collections/only-product"
+      }
+    },
+    "custom_paking_box_U9DPaG": {
+      "type": "custom-paking-box",
+      "blocks": {
+        "image_picker_998Wdh": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Pink Box Show",
+            "link": "shopify://products/mini-deodorant-deluxe-set",
+            "image-pc": "shopify://shop_images/blackfriday-pinkbox-show-20251105.jpg",
+            "image-phone": "shopify://shop_images/blackfriday-pinkbox-20251105-phone.jpg"
+          }
+        },
+        "image_picker_WXgX7k": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Pink Box",
+            "link": "shopify://products/mini-deodorant-deluxe-set",
+            "image-pc": "shopify://shop_images/blackfriday-pinkbox-20251105.jpg",
+            "image-phone": "shopify://shop_images/blackfriday-pinkbox-show-phone-20251105.jpg"
+          }
+        },
+        "image_picker_JdFzkE": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Black Box",
+            "link": "shopify://products/luxe-glow-gift-box",
+            "image-pc": "shopify://shop_images/blackfriday-blackbox-20251105.jpg",
+            "image-phone": "shopify://shop_images/blackfriday-blackbox-20251105-phone.jpg"
+          }
+        },
+        "image_picker_6VmwAc": {
+          "type": "image_picker",
+          "settings": {
+            "title": "AtomFresh Gift Box",
+            "link": "",
+            "image-pc": "shopify://shop_images/blackfriday-giftbox-20251105.jpg",
+            "image-phone": "shopify://shop_images/blackfriday-giftbox-phone-20251105.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_998Wdh",
+        "image_picker_WXgX7k",
+        "image_picker_JdFzkE",
+        "image_picker_6VmwAc"
+      ],
+      "name": "custom-paking-box",
+      "settings": {
+        "title": "AtomFresh",
+        "link": "",
+        "alt": "AtomFresh"
+      }
+    },
+    "custom_product_img_GFtA3a": {
+      "type": "custom-product-img",
+      "name": "custom-product-img",
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/blackfriday-new-scent-pc-20251105.jpg",
+        "image-phone": "shopify://shop_images/blackfriday-new-scent-phone-20251105.jpg",
+        "link": "shopify://products/shop-by-zesty",
+        "alt": "",
+        "margin": "40px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "gift_guide1_yQdBpa": {
+      "type": "gift-guide1",
+      "disabled": true,
+      "name": "gift-guide1",
+      "settings": {
+        "image_pc": "shopify://shop_images/gift_guide_20251212-pc.jpg",
+        "image_desktop": "shopify://shop_images/gift_guide_20251212-mobile.jpg",
+        "alt": "Gift Guide 2025",
+        "title1": "GIFT GUIDE",
+        "desc1": "2025",
+        "title2": "GIFTS THAT SPARKLE & DELIGHT"
+      }
+    },
+    "gift_guide2_HyQTHx": {
+      "type": "gift-guide2",
+      "blocks": {
+        "text_KbcqWU": {
+          "type": "text",
+          "settings": {
+            "desc": "GIFT SETS"
+          }
+        },
+        "text_ErTLCX": {
+          "type": "text",
+          "settings": {
+            "desc": "BODY CARE"
+          }
+        },
+        "text_npBN7x": {
+          "type": "text",
+          "settings": {
+            "desc": "DEODORANT"
+          }
+        }
+      },
+      "block_order": [
+        "text_KbcqWU",
+        "text_ErTLCX",
+        "text_npBN7x"
+      ],
+      "disabled": true,
+      "name": "gift-guide2",
+      "settings": {}
+    },
+    "gift_guide3_pYqQQr": {
+      "type": "gift-guide3",
+      "disabled": true,
+      "name": "gift-guide3",
+      "settings": {
+        "image_pc": "shopify://shop_images/gift_set_pc-04.jpg",
+        "image_desktop": "shopify://shop_images/gift_set_mobile_-08.jpg",
+        "title": "GIFT SETS",
+        "subTitle": "Gifted Rituals",
+        "desc": "Thoughtful scents and bodycare essentials crafted to inspire pleasure, sophistication, and refined daily routines.",
+        "block_id": "GIFT SETS",
+        "collection": "gift-sets"
+      }
+    },
+    "gift_guide3_iNYFbr": {
+      "type": "gift-guide3",
+      "disabled": true,
+      "name": "gift-guide3",
+      "settings": {
+        "image_pc": "shopify://shop_images/gift_set_pc-05.jpg",
+        "image_desktop": "shopify://shop_images/gift_set_mobile_-09.jpg",
+        "title": "BODY CARE",
+        "subTitle": "Modern Retreat",
+        "desc": "Nourishing shower and lotion ritual to refresh her skin, recharge energy, and uplift her mood.",
+        "block_id": "BODY CARE",
+        "collection": "body-care"
+      }
+    },
+    "gift_guide3_3XA8mB": {
+      "type": "gift-guide3",
+      "disabled": true,
+      "name": "gift-guide3",
+      "settings": {
+        "image_pc": "shopify://shop_images/20251212-135414.jpg",
+        "image_desktop": "shopify://shop_images/gift_set_mobile_-10.jpg",
+        "title": "DEODORANT",
+        "subTitle": "The daily mover",
+        "desc": "Thoughtful scents and bodycare essentials crafted to inspire pleasure, sophistication, and refined daily routines.",
+        "block_id": "DEODORANT",
+        "collection": "deodorants"
+      }
+    },
+    "gift_guide4_MYQzqr": {
+      "type": "gift-guide4",
+      "blocks": {
+        "txt_item_pc_ytN3nN": {
+          "type": "txt_item_pc",
+          "settings": {
+            "desc-pc": "Have questions or need assistance? Email us at info@atomfresh.com and our team will respond as promptly as possible on weekdays (9 a.m. – 5 p.m. ET). No bots, no<br>auto-replies—just real humans ready to help.If you want to stay up to date on new launches and special offers, please subscribe to our email. Additionally, as a first-time subscriber,<br>you will receive a 25% off promo code."
+          }
+        },
+        "txt_item_mobile_V4eUBi": {
+          "type": "txt_item_mobile",
+          "settings": {
+            "desc-mobile": "Have questions or need assistance? Email us at info@atomfresh.com and<br>our team will respond as promptly as possible on weekdays (9 a.m. – 5<br>p.m. ET). No bots, no auto-replies—just real humans ready to help.If you<br>want to stay up to date on new launches and special offers, please<br>subscribe to our email. Additionally, as a first-time subscriber, you will<br>receive a 25% off promo code."
+          }
+        }
+      },
+      "block_order": [
+        "txt_item_pc_ytN3nN",
+        "txt_item_mobile_V4eUBi"
+      ],
+      "disabled": true,
+      "name": "gift-guide4",
+      "settings": {}
+    }
+  },
+  "order": [
+    "advanced_layout_hero_PGGttg",
+    "main",
+    "image_image_with_text_overlay_WrxeaM",
+    "1749639107be0b437e",
+    "gift_shop_demo_NGxBNd",
+    "gift_shop_demo_UV7PV6",
+    "gift_shop_demo_xcMTJK",
+    "gift_shop_demo_xwUhXi",
+    "custom_product_img_erBrCD",
+    "custom_product_img_G8gjEK",
+    "custom_product_img_swiper_RadE66",
+    "custom_paking_box_U9DPaG",
+    "custom_product_img_GFtA3a",
+    "gift_guide1_yQdBpa",
+    "gift_guide2_HyQTHx",
+    "gift_guide3_pYqQQr",
+    "gift_guide3_iNYFbr",
+    "gift_guide3_3XA8mB",
+    "gift_guide4_MYQzqr"
+  ]
+}

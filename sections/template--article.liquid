@@ -1,0 +1,335 @@
+<!-- /templates/article.liquid -->
+{% comment %}
+
+  Comments will not appear right after they are submitted, either to be checked for spam
+  or to await moderation. When a comment is submitted, the browser is redirected to a page
+  that includes the new comment id in its URL.
+    Example: http://shopname.myshopify.com/blogs/news/2022072-my-post?comment=3721372
+
+  More information:
+    - http://docs.shopify.com/themes/liquid-variables/comment
+
+{% endcomment %}
+
+{% assign number_of_comments = article.comments_count %}
+
+{% comment %}
+  If a comment was just submitted and it has no blank fields, we have an extra comment to count.
+{% endcomment %}
+{% if comment and comment.created_at %}
+  {% assign number_of_comments = article.comments_count | plus: 1 %}
+{% endif %}
+
+
+
+
+<style>
+
+em{
+  font-style: normal;
+}
+  
+.blog-detail{
+  width:100%;
+  overflow: hidden;
+  margin:0 0 80px 0;
+} 
+.blog-detail .top{
+  background: #000;
+  text-align: center;
+   padding:58px 0 40px;
+    overflow: hidden;
+    box-sizing: border-box;  
+} 
+.blog-detail .top h1{
+  font-size: 32px;
+  text-align: center; 
+  margin:0;
+  padding:0;
+  color:#fff;
+} 
+.blog-detail .top .time{
+    margin:10px 0 0 0;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: nowrap;
+}
+.blog-detail .top .time span{
+    color:#fff;
+  font-size:14px;
+}
+.blog-detail .top .time  .ico {
+    font-size: 8px;
+    padding: 0 8px;
+    transform: rotate(10deg);
+   color:#fff;
+}
+ 
+
+.blog-detail  .table{
+  width: 100%;
+  overflow-x: auto;              
+  -webkit-overflow-scrolling: touch; 
+  scrollbar-width: thin;        
+  -ms-overflow-style: -ms-autohiding-scrollbar; 
+}
+
+  
+.blog-detail .blog-content{
+        width:50%;
+     padding:40px 0px;
+      overflow: hidden;
+    box-sizing: border-box; 
+  margin:0 auto;
+}  
+.blog-detail .blog-content a{
+      text-decoration: underline;
+}  
+.blog-detail .blog-content h2{
+      margin: 0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 16px;
+}  
+.blog-detail .blog-content h3{
+
+      margin: 0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 14px;
+}  
+.blog-detail .blog-content h4{
+      margin: 0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 13px;
+}  
+.blog-detail .blog-content p{
+    font-size: 12px;
+    text-align: left;
+    margin: 0px 0 3px 0;
+    padding:0;
+  line-height:20px;
+}  
+.blog-detail .blog-content ul{
+  margin:0;
+  padding:0;
+}
+.blog-detail .blog-content ul li{
+    font-size: 12px;
+    text-align: left;
+    margin: 0 0 3px 0;
+   padding: 0;
+  line-height:20px;
+  }
+.blog-detail .blog-content img{
+  width:75%;
+  height:auto;
+  vertical-align: middle;
+  object-fit: cover; 
+}
+  
+.blog-detail .blog-content td,.blog-detail .blog-content th {
+  border-top:1px solid #ccc;
+  border-bottom:1px solid #ccc;
+  vertical-align: text-bottom;
+  text-align: center;
+}  
+.blog-detail .blog-content td p,.blog-detail .blog-content th p{
+  padding:10px 0;
+  margin:0;
+}   
+.blog-detail .bottom{
+       width:50%;
+     padding:40px 0px;
+      overflow: hidden;
+    box-sizing: border-box;  
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-items: center;
+  margin:0 auto;
+}  
+.blog-detail .bottom .item{
+  padding:10px 0;
+  width:190px;
+  text-align: center;
+  border: 1px solid #cccc;
+  font-size:16px;
+}  
+
+@media only screen and (max-width: 750px) {
+ .blog-detail{
+   margin:0 0 40px 0;
+ } 
+ .blog-detail .top{
+ padding: 29px 10px 10px;
+ } 
+
+.blog-detail .blog-content{
+  width:100%;
+  padding:20px;
+}
+.blog-detail .top h1{
+  font-size:14px;
+}
+.blog-detail .top .time{
+  margin:1px 0 0 0;
+}
+  .blog-detail .top .time span{
+    font-size:10px;
+  }
+  .blog-detail .bottom{
+    width:100%;
+    padding:20px;
+  }
+ .blog-detail .bottom .item{
+   width:auto;
+    padding: 4px 16px;
+   font-size:12px;
+ } 
+ .blog-detail .blog-content img{
+  width:100%;
+  height:auto;
+}
+
+.blog-detail .blog-content h2{
+      margin: 0 0 7px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 14px;
+}  
+.blog-detail .blog-content h3{
+
+      margin: 0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 14px;
+}  
+.blog-detail .blog-content h4{
+      margin: 0 0 10px 0;
+    font-weight: 600;
+    text-align: left;
+    font-size: 13px;
+}  
+.blog-detail .blog-content p{
+    font-size: 12px;
+    text-align: left;
+    margin: 0px 0 0px 0;
+    padding:0;
+ line-height: 22px; 
+} 
+.blog-detail .blog-content ul li{
+
+  line-height:22px;
+  }  
+}
+  
+</style>
+
+<div class="blog-detail">
+  
+  <div class="top">
+    <h1>{{ article.title }} </h1>
+  <div class="time"> <div class="ico">/</div>  <span>   {{ article.published_at | time_tag: format: 'date' }} </span>  <div class="ico">/</div> </div>
+  </div> <!-- top end -->
+
+  <div class="blog-content">
+       {{ article.content }}
+  </div> <!--blog-content end  -->
+  
+
+
+<div class="bottom">
+  {% if blog.previous_article %}
+  <div class="pre item"><a href="{{ blog.previous_article }}" title="{{ blog.previous_article.title }}"> < Previous Post</a> </div>
+  {% endif %}
+  {% if blog.next_article %}
+  <div class="next item"> <a  href="{{ blog.next_article }}" title="{{ blog.next_article.title }}">Next Post > </a></div>
+   {% endif %}
+</div>
+  
+
+</div> <!--blog-detial end  -->
+
+
+{% comment %} blog结构化数据 {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ shop.url }}{{ article.url }}"
+  },
+  "headline": {{ article.title | json }},
+  "description": {{ article.excerpt_or_content | strip_html | truncate: 160 | json }},
+  "image": [
+    {% if article.image %}
+      "{{ article.image | img_url: 'master' | prepend: 'https:' }}"
+    {% else %}
+      "{{ shop.brand.logo | img_url: 'master' | prepend: 'https:' }}"
+    {% endif %}
+  ],
+  "author": {
+    "@type": "Person",
+    "name": {{ article.author | json }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ shop.name | json }},
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ shop.brand.logo | img_url: '200x200' | prepend: 'https:' }}"
+    }
+  },
+  "datePublished": "{{ article.published_at | date: "%Y-%m-%dT%H:%M:%SZ" }}",
+  "dateModified": "{{ article.updated_at | date: "%Y-%m-%dT%H:%M:%SZ" }}"
+}
+</script>
+
+
+
+
+{% schema %}
+{
+  "name": "t:sections.template--article.name",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "blog-sidebar-image",
+      "label": "t:all.Image"
+    },
+    {
+      "type": "richtext",
+      "id": "article-sidebar-description",
+      "label": "t:all.Description"
+    },
+    {
+      "type": "url",
+      "id": "blog-sidebar-link",
+      "label": "t:all.Link"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_blog_tags",
+      "label": "t:all.Show_tags",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_recent_posts",
+      "label": "t:sections.template--article.settings.show_recent_posts.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_date",
+      "label": "t:sections.template--article.settings.blog_show_date.label",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

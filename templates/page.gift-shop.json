@@ -1,0 +1,395 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_category_9Dbaic": {
+      "type": "custom-category",
+      "settings": {
+        "title": "Sets"
+      }
+    },
+    "text_rich_text_xpfLMV": {
+      "type": "text--rich-text",
+      "blocks": {
+        "richtext_GticpQ": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "text": "",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "richtext_GticpQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "text_text_adverts_tQYm4Q": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_9m6djK": {
+          "type": "text",
+          "settings": {
+            "heading": "Clinically proven, 72hr odor control",
+            "subheading": "",
+            "link": ""
+          }
+        },
+        "text_cHEfGP": {
+          "type": "text",
+          "settings": {
+            "heading": "Natural formula, pH 6 balance",
+            "subheading": "",
+            "link": ""
+          }
+        },
+        "text_x6AqyF": {
+          "type": "text",
+          "settings": {
+            "heading": "Developed & dermatologist-tested",
+            "subheading": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_9m6djK",
+        "text_cHEfGP",
+        "text_x6AqyF"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white"
+      }
+    },
+    "countdown_timer_WMHzrE": {
+      "type": "countdown-timer",
+      "blocks": {
+        "timer_complete_message_nrXhCT": {
+          "type": "timer_complete_message",
+          "disabled": true,
+          "settings": {
+            "text": "You've just missed this offer"
+          }
+        },
+        "heading_3mX44h": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "11.21-12.06"
+          }
+        },
+        "countdown_timer_xkfCih": {
+          "type": "countdown_timer",
+          "disabled": true,
+          "settings": {
+            "end_date": "12-06-2024",
+            "end_time": "",
+            "hide_when_complete": true,
+            "time_labels": true
+          }
+        },
+        "subheading_CMK7Xg": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Black Friday & Cyber Monday Sale"
+          }
+        }
+      },
+      "block_order": [
+        "timer_complete_message_nrXhCT",
+        "heading_3mX44h",
+        "countdown_timer_xkfCih",
+        "subheading_CMK7Xg"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_alignment": "center",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "button_text_color": "#ffffff",
+        "button_background_color": "#242424",
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 0
+      }
+    },
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": false,
+        "page_width": "full-width"
+      }
+    },
+    "image_image_with_text_overlay_WrxeaM": {
+      "type": "image--image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/123.jpg",
+        "image_height": "50vw",
+        "bg_image_overlay_opacity": 0,
+        "parallax": true,
+        "title": "",
+        "text": "",
+        "colors": "dark",
+        "textPosition": "center",
+        "textAlignment": "center",
+        "heading--text-size": 26,
+        "text--text-size": 18,
+        "link": "",
+        "button_label": "",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "collection_featured_collection_TnAxrR": {
+      "type": "collection--featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "SAVE WITH SETS",
+        "richtext": "",
+        "collection": "multi-flavor-set",
+        "show_view_all": false,
+        "layout_style": "grid",
+        "products_to_show": 12,
+        "grid-desktop": 4,
+        "grid-mobile": "2",
+        "colors": "white"
+      }
+    },
+    "accordion_R4rNWL": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_8Ywg38": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Why Atom Fresh is perfect for active women?",
+            "text": "<p>A: Best choice for women's outdoor sports with protection against odor, heat, sweat and chafing. It is so skin friendly that can be used on women's private parts.</p>"
+          }
+        },
+        "tab_content_GpRxGn": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the deodorant stain clothes? How should it be cleaned?",
+            "text": "<p>A: If you use an excessive amount, it may stain the clothes under the armpits. Rub gently with water and soap, and it will be washed off very easily. To achieve an even and uniform application of the product, you may also massage gently with your fingertips to create a smoother coating after applying the deodorant.</p>"
+          }
+        },
+        "tab_content_HHNCqF": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is Atom Fresh deodorant clinically-proven and dermatologically-tested?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle. <a href=\"https://cdn.shopify.com/s/files/1/0752/5036/8823/files/Skin_Test_Report.pdf\" title=\"Determination of Cutaneous Tolerance and Sensitization on Healthy Participants by Human Repeat Insult Patch Test (HRIPT)\"><strong>View the verification report.</strong></a></p>"
+          }
+        },
+        "tab_content_QfwHng": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your products suitable for sensitive skin?",
+            "text": "<p>A: Our aluminum-free, baking-soda free, paraben-free deodorants are gentle and suitable for all skin types. For hypersensitive skin, please check out our no fragrance option or consult a specialist. Please feel free to contact our team if you have any doubt.</p>"
+          }
+        },
+        "tab_content_RRGN8p": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on my whole body? Underarm, under breasts and private areas?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are gentle to apply anywhere externally.</p>"
+          }
+        },
+        "tab_content_9wtQ6E": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can Atom Fresh combat odor and chafing?",
+            "text": "<p>A: Yes! Atom Fresh deodorants are designed to get rid of odor and reduce chafing. Atom Fresh deodorant boasts a uniquely moisturizing texture that forms a delicate protective layer on the surface of your skin. This barrier significantly reduces the friction typically experienced during direct skin contact, especially during exercise or activities that may cause rubbing of body parts. Upon applying Atom Fresh deodorant, the initially tacky and moist feel gives way after a few minutes to a protective film that synergizes well with perspiration. This reduction in direct skin-on-skin friction not only minimizes the discomfort or risk of friction-related issues (such as abrasion or swelling) but also effectively neutralizes body odor for enduring freshness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_8Ywg38",
+        "tab_content_GpRxGn",
+        "tab_content_HHNCqF",
+        "tab_content_QfwHng",
+        "tab_content_RRGN8p",
+        "tab_content_9wtQ6E"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "text_testimonials_9xWUgf": {
+      "type": "text--testimonials",
+      "blocks": {
+        "text_UafQhc": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/61qIZ2mjr4L_b5a9720f-5ca2-47c0-91b8-cc028299090d.jpg",
+            "testimonial_text": "<p>This aluminum-free deodorant boasts a pleasant scent and effective odor control with natural ingredients, catering to those seeking a gentle option for sensitive skin. I'd recommend this product.</p>",
+            "customer_name": "",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_ykxgJL": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/715NUiI_fJL._SL1600.jpg",
+            "testimonial_text": "<p>Smell good. It doesn’t leave a buildup on my armpit’s. It last all day, it keeps me fresh and smelling good. I love that it’s free from chemicals and it’s vegan.</p>",
+            "customer_name": "",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_LgD3Ax": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/71UF8qemYoL._SL1600.jpg",
+            "testimonial_text": "<p>The gym smells so gross in the summer, makes me wanna stop going. This deodorant works well for your body odor and its good scent lasts to cover up the stink at the gym. The only thing your nose can pick up is a lovely, fresh rosy scent.</p>",
+            "customer_name": "",
+            "link": "",
+            "stars": 5
+          }
+        },
+        "text_UzGDH9": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/7178eSbTdmL._SL1600.jpg",
+            "testimonial_text": "<p>Small size deodorant perfect for putting on the go bag. Love the fact that it is paraben free and aluminum free compared to mainstream general deodorant.</p>",
+            "customer_name": "",
+            "link": "",
+            "stars": 5
+          }
+        }
+      },
+      "block_order": [
+        "text_UafQhc",
+        "text_ykxgJL",
+        "text_LgD3Ax",
+        "text_UzGDH9"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "circle_images": true,
+        "title": "Because It Works"
+      }
+    },
+    "image_slideshow_kbFgry": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_tVaWem": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/caring_service2.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/caring_service1.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_tVaWem"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "custom_variant_page_T9eV6D": {
+      "type": "custom-variant-page",
+      "settings": {
+        "img-right": true,
+        "image-pc": "shopify://shop_images/atom_-07_4f265c27-2a98-4394-9903-ef1df4400d80.jpg",
+        "alt": "atomfresh bodycare set",
+        "title": "",
+        "richtext": "",
+        "collection": "gift2"
+      }
+    },
+    "custom_variant_page_y8THmi": {
+      "type": "custom-variant-page",
+      "settings": {
+        "img-right": false,
+        "image-pc": "shopify://shop_images/atom_-03_83f0b00a-fc77-44c4-900a-5284f2a2505c.jpg",
+        "alt": "atom fresh deodorant stick",
+        "title": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "gift1"
+      }
+    },
+    "custom_variant_page_GyeqTa": {
+      "type": "custom-variant-page",
+      "settings": {
+        "img-right": false,
+        "image-pc": "shopify://shop_images/atom_-11_96fb0742-2969-4eff-8360-80cb660ad00c.jpg",
+        "alt": "atomfresh scents list",
+        "title": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "gift3"
+      }
+    },
+    "custom_variant_page_JyRyXx": {
+      "type": "custom-variant-page",
+      "settings": {
+        "img-right": true,
+        "image-pc": "shopify://shop_images/atom_-15_56e9cd3b-14bf-4dfd-a4ff-335efe4c12cf.jpg",
+        "alt": "atomfresh breezy deodorant",
+        "title": "Text details",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "collection": "gift4"
+      }
+    }
+  },
+  "order": [
+    "custom_category_9Dbaic",
+    "text_rich_text_xpfLMV",
+    "text_text_adverts_tQYm4Q",
+    "countdown_timer_WMHzrE",
+    "main",
+    "image_image_with_text_overlay_WrxeaM",
+    "collection_featured_collection_TnAxrR",
+    "accordion_R4rNWL",
+    "text_testimonials_9xWUgf",
+    "image_slideshow_kbFgry",
+    "custom_variant_page_T9eV6D",
+    "custom_variant_page_y8THmi",
+    "custom_variant_page_GyeqTa",
+    "custom_variant_page_JyRyXx"
+  ]
+}

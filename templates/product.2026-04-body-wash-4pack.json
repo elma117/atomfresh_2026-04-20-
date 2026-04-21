@@ -1,0 +1,692 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h1",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon3_9FWtbp": {
+          "type": "Text_with_icon3",
+          "settings": {
+            "label": "Pure, Polished Freshness",
+            "text_color": "#505050",
+            "text_size": 12,
+            "text_size_mobile": 8
+          }
+        },
+        "text_with_icon3_KTFLQk": {
+          "type": "Text_with_icon3",
+          "settings": {
+            "label": "Buy 4 Body Wash, GET A FREE HAND LOTION!",
+            "text_color": "#df213a",
+            "text_size": 12,
+            "text_size_mobile": 8
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Pure & effective freshness for all skin types",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "disabled": true,
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "seal_subscriptions_subscription_widget_6qnai9": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "disabled": true,
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "disabled": true,
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "SCENT NOTE",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "disabled": true,
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Turn your routine into a head-to-toe ritual.<br/>Start with the Natural Body Wash to cleanse, nourish, and leave skin soft and refreshed. Glide on the Natural Deodorant Balm for up to 72 hours of confident freshness. Finish with the Ultimate Age-Defying Hand Lotion for hydrated, smooth, and firm hands.<br/>Every use is a sensory ritual, keeping you fresh, cared-for, and confident from head to toe.</p><p><br/>WARNING: </p><p>For external use only. Avoid broken skin. Patch test recommended. Discontinue if irritation occurs.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Body Wash</strong><br/>Rose Fressia Oud - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Helianthus Annuus (Sunflower) Seed Oil, Lithospermum Erythrorhizon Extract, Lactobacillus Ferment Lysate, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Red No. 33</p><p>Ocean Breeze - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Guaiazulene</p><p>Comfy Woody - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Sweet Jam Jasmine - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Zesty Citrus Sage - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Persea Gratissima (Avocado) Oil, Butyrospermum Parkii (Shea) Butter Extract, Lactobacillus Ferment Lysate, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Green No. 5</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Body Wash：</strong><br/><strong>Soapberry Extract</strong> — Gently cleanses without stripping skin of moisture.<br/><strong>Argan Oil</strong> — Nourishes and softens to support smooth, supple skin.<br/><strong>Oat Extract </strong>— Helps soothe and comfort sensitive or stressed skin.<br/><strong>Vitamin E </strong>— Antioxidant that supports the skin barrier.<br/></p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_ArFmMk": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Complete Your Ritual",
+            "cross_sell_product_1": "deluxe-body-duo",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon2_PAkLEg": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_cbL8KE": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_jx449g": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_cQVQjx": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon3_9FWtbp",
+        "text_with_icon3_KTFLQk",
+        "text_with_icon_CFhbJn",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_6qnai9",
+        "quantity",
+        "text_with_icon_B7Ckxx",
+        "buy_buttons",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "collapsible_tab_cUgrQB",
+        "cross_sells_ArFmMk",
+        "text_with_icon_4GYaMW",
+        "text_with_icon2_PAkLEg",
+        "text_with_icon2_cbL8KE",
+        "text_with_icon2_jx449g",
+        "text_with_icon2_cQVQjx",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "below",
+        "enable_video_loop": false,
+        "star_and_title": true,
+        "main_image_radius": true,
+        "show_row": false,
+        "app_margin_bottom": 0,
+        "desc_1": ">95% Natural Origin",
+        "desc_2": "Sulphate & CAPB Free",
+        "desc_3": "Luxurious Scent",
+        "desc_4": "Barrier Care Formula"
+      }
+    },
+    "custom_detail_block_2_new_jNLHRb": {
+      "type": "custom-detail-block-2_new",
+      "blocks": {
+        "list_item_gNqNNb": {
+          "type": "list_item",
+          "settings": {
+            "title": "DEEP HYDRATION, ZERO RESIDUE",
+            "description": "Over 95% natural-origin ingredients cleanse gently while locking in moisture, leaving skin soft, smooth, and never greasy."
+          }
+        },
+        "list_item_8j3tE8": {
+          "type": "list_item",
+          "settings": {
+            "title": "SKIN-LOVING, EARTH-GENTLE",
+            "description": "Mildly acidic PH and biodegradable formulas support skin barrier health while caring for the planet."
+          }
+        },
+        "list_item_MeQJcd": {
+          "type": "list_item",
+          "settings": {
+            "title": "PURE CLEAN, NO COMPROMISE",
+            "description": "Free from sulfates, CAPB, and harsh detergents — cleanses effectively without irritation."
+          }
+        },
+        "list_item_N9pDQm": {
+          "type": "list_item",
+          "settings": {
+            "title": "ELEVATED SCENTS, EVERYDAY CONFIDENCE",
+            "description": "A subtle, elegant fragrance turns your daily shower into a spa-like ritual, leaving skin softly scented and refreshed."
+          }
+        }
+      },
+      "block_order": [
+        "list_item_gNqNNb",
+        "list_item_8j3tE8",
+        "list_item_MeQJcd",
+        "list_item_N9pDQm"
+      ],
+      "name": "custom-detail-block-2_new",
+      "settings": {
+        "container_width": 100,
+        "gap_mobile": 40,
+        "section_padding_top": 80,
+        "section_padding_bottom": 0,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 0,
+        "bg_color": "#ffffff",
+        "balm_image_pc": "shopify://shop_images/20260402_body-wash_1.jpg",
+        "balm_image_desktop": "shopify://shop_images/20260402_body-wash_1.jpg",
+        "Sweet_image_pc": "shopify://shop_images/20260402_body-wash_1.jpg",
+        "Sweet_image_desktop": "shopify://shop_images/20260402_body-wash_1.jpg",
+        "Zesty_image_pc": "shopify://shop_images/20260402_body-wash_3.jpg",
+        "Zesty_image_desktop": "shopify://shop_images/20260402_body-wash_3.jpg",
+        "Rose_image_pc": "shopify://shop_images/20260402_body-wash_4.jpg",
+        "Rose_image_desktop": "shopify://shop_images/20260402_body-wash_4.jpg",
+        "Ocean_image_pc": "shopify://shop_images/20260402_body-wash_2.jpg",
+        "Ocean_image_desktop": "shopify://shop_images/20260402_body-wash_2.jpg",
+        "Comfy_image_pc": "shopify://shop_images/20260402_body-wash_5.jpg",
+        "Comfy_image_desktop": "shopify://shop_images/20260402_body-wash_5.jpg",
+        "image_border_radius": 0,
+        "main_title": "Why You'll Love It",
+        "main_title_color": "#505050",
+        "main_title_size": 55,
+        "main_title_size_mobile": 32,
+        "main_title_weight": "600",
+        "main_title_margin": 150,
+        "main_title_margin_mobile": 30,
+        "item_title_color": "#505050",
+        "item_title_size": 18,
+        "item_title_size_mobile": 16,
+        "item_title_weight": "600",
+        "item_title_transform": "uppercase",
+        "item_title_margin": 8,
+        "item_title_margin_mobile": 5,
+        "item_desc_color": "#505050",
+        "item_desc_size": 16,
+        "item_desc_size_mobile": 14,
+        "item_desc_weight": "400",
+        "item_desc_opacity": 100,
+        "bullet_color": "#505050",
+        "bullet_size": 10,
+        "bullet_size_mobile": 8,
+        "bullet_radius": 10,
+        "bullet_gap": 30,
+        "bullet_gap_mobile": 15,
+        "list_item_spacing": 70,
+        "list_item_spacing_mobile": 30,
+        "text_color": "#000000"
+      }
+    },
+    "custom_detail_module_3_VPQtmb": {
+      "type": "custom-detail-module_3",
+      "blocks": {
+        "image_picker_RhLQzD": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Soapberry Extract",
+            "txt_pc": "- The Gentle Cleanser -<br>Gently cleanses without stripping, leaving skin feeling fresh and balanced.",
+            "txt_phone": "The Gentle Cleanser—Gently cleanses without stripping, leaving skin feeling fresh and balanced.",
+            "link": "",
+            "image": "shopify://shop_images/20260401-185900.jpg"
+          }
+        },
+        "image_picker_BQKKxb": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Argan Oil",
+            "txt_pc": "- The Nourisher -<br>Deeply nourishes and softens skin for a smooth, supple feel.",
+            "txt_phone": "The Nourisher—Deeply nourishes and softens skin for a smooth, supple feel.",
+            "link": "",
+            "image": "shopify://shop_images/20260401-185855.jpg"
+          }
+        },
+        "image_picker_ALqpyA": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Oat Extract",
+            "txt_pc": "- The Comfort Soother -<br>Helps calm and comfort stressed or sensitive skin.",
+            "txt_phone": "The Comfort Soother—Helps calm and comfort stressed or sensitive skin.",
+            "link": "",
+            "image": "shopify://shop_images/20260401-185851.jpg"
+          }
+        },
+        "image_picker_Q3anNB": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Vitamin E",
+            "txt_pc": "- The Antioxidant Shield -<br>Provides antioxidant protection while supporting a healthy skin barrier.",
+            "txt_phone": "The Antioxidant Shield—Provides antioxidant protection while supporting a healthy skin barrier.",
+            "link": "",
+            "image": "shopify://shop_images/20260401-185844.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_RhLQzD",
+        "image_picker_BQKKxb",
+        "image_picker_ALqpyA",
+        "image_picker_Q3anNB"
+      ],
+      "name": "custom-detail-module_3",
+      "settings": {
+        "title": "Skin-Loving Ingredients",
+        "link": "",
+        "alt": "",
+        "popupContent": "<p><strong>Body Wash</strong><br/>Rose Fressia Oud - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Helianthus Annuus (Sunflower) Seed Oil, Lithospermum Erythrorhizon Extract, Lactobacillus Ferment Lysate, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Red No. 33</p><p>Ocean Breeze - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Guaiazulene</p><p>Comfy Woody - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Sweet Jam Jasmine - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, Caramel</p><p>Zesty Citrus Sage - Water, Lauryl Glucoside, Disodium Cocoyl Glutamate, Caprylyl/Capryl Glucoside, Sorbitol, Lauryl Hydroxysultaine, Glycerin, Coco-Glucoside, Glyceryl Oleate, Sodium Lauroyl Oat Amino Acids, Sapindus Mukorossi Fruit Extract, Fragrance, Maltooligosyl Glucoside, Citric Acid, Sodium Chloride, Propanediol, Hydrogenated Starch Hydrolysate, Argan Oil Polyglyceryl-6 Esters, Persea Gratissima (Avocado) Oil, Butyrospermum Parkii (Shea) Butter Extract, Lactobacillus Ferment Lysate, Octyldodecanol, Diethylhexyl Syringylidenemalonate, Hydrogenated Palm Glycerides Citrate, Caprylhydroxamic Acid, Glyceryl Caprylate, Tetrasodium Glutamate Diacetate, Tocopherol, Caprylic/Capric Triglyceride, Dimethylmethoxy Chromanol, D&C Green No. 5</p>"
+      }
+    },
+    "custom_detail_module_2_xrfC6x": {
+      "type": "custom-detail-module_2",
+      "name": "custom-detail-module_2",
+      "settings": {
+        "title": "Deep Cleanse",
+        "desc": "Barrier-Friendly Formula",
+        "menu_1": "Real Results",
+        "menu_2": "",
+        "image_pc": "shopify://shop_images/2026-04-02_module2_1.jpg",
+        "image_phone": "shopify://shop_images/2026-04-02_module2_1.jpg",
+        "item_data_1": "90",
+        "item_content_1": "Said they felt fresh long after the shower.",
+        "item_data_2": "99",
+        "item_content_2": "Said it rinsed away sweat and odor with ease.",
+        "item_data_3": "95",
+        "item_content_3": "Said their skin felt hydrated, smooth, and refreshed.",
+        "tag": "Based on a consumer study of 232 people after 1 week of use",
+        "proof_label_1": "Clinically Proven",
+        "proof_value_1": "72-hour odor control*",
+        "proof_label_2": "Sensitive Skin Safe",
+        "proof_value_2": "Dermatologist-tested & hypoallergenic^",
+        "proof_label_3": "Invisible Application",
+        "proof_value_3": "No grit, no residue — effortless glide and cushioned comfort",
+        "proof_label_4": "Clean Ingredients",
+        "proof_value_4": "Vegan, cruelty-free, aluminum-free, baking soda-free",
+        "proof_tag_1": "in a 31-day blind clinical study (Study 24AD-0723).",
+        "proof_tag_2": "^in HRIPT (Study 24W-0708-02).",
+        "proof_tag_3": "*95%+ natural origin index (ISO 16128)"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Why AtomFresh is perfect for active women?",
+            "text": "<p>A: Best choice for women's outdoor sports with protection against odor, heat, sweat and chafing. It is so skin friendly that can be used on women's private parts.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the deodorant stain clothes? How should it be cleaned?",
+            "text": "<p>A: If you use an excessive amount, it may stain the clothes under the armpits. Rub gently with water and soap, and it will be washed off very easily. To achieve an even and uniform application of the product, you may also massage gently with your fingertips to create a smoother coating after applying the deodorant.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is AtomFresh deodorant clinically-proven and dermatologically-tested?",
+            "text": "<p>A: Yes! AtomFresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle. <a href=\"https://cdn.shopify.com/s/files/1/0752/5036/8823/files/Skin_Test_Report.pdf\" title=\"Determination of Cutaneous Tolerance and Sensitization on Healthy Participants by Human Repeat Insult Patch Test (HRIPT)\"><strong>View the verification report.</strong></a></p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Are your products suitable for sensitive skin?",
+            "text": "<p>A: Our aluminum-free, baking-soda free, paraben-free deodorants are gentle and suitable for all skin types. For hypersensitive skin, please check out our no fragrance option or consult a specialist. Please feel free to contact our team if you have any doubt.</p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use it on my whole body? Underarm, under breasts and private areas?",
+            "text": "<p>A: Think pits, underboobs, belly buttons, tummy folds, butt cracks, thigh creases, vulvas, balls, and feet!</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can AtomFresh combat odor and chafing?",
+            "text": "<p>A: Yes! AtomFresh deodorants are designed to get rid of odor and reduce chafing. Atom Fresh deodorant boasts a uniquely moisturizing texture that forms a delicate protective layer on the surface of your skin. This barrier significantly reduces the friction typically experienced during direct skin contact, especially during exercise or activities that may cause rubbing of body parts. Upon applying Atom Fresh deodorant, the initially tacky and moist feel gives way after a few minutes to a protective film that synergizes well with perspiration. This reduction in direct skin-on-skin friction not only minimizes the discomfort or risk of friction-related issues (such as abrasion or swelling) but also effectively neutralizes body odor for enduring freshness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "accordion_zJVAwb": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_8wC9rC": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does a sulfate-free natural body wash actually lather? ",
+            "text": "<p>A: Absolutely. Many clean cleansers fall flat, but our formula is engineered differently. We use a highly premium blend of amino acid surfactants and plant-based glucosides. Together, they generate a beautifully dense, rich, and bursting foam. You get the incredibly satisfying, luxurious lather you crave, without any of the harsh, stripping sulfates found in traditional soaps.</p>"
+          }
+        },
+        "tab_content_8tnkRV": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Why does my skin feel tight after showering, and how does this wash prevent it? ",
+            "text": "<p>A: That \"squeaky-clean\" tightness actually means your skin's protective moisture barrier has been compromised by aggressive cleansers. To prevent this, our body wash is infused with Natural Moisturizing Factors (NMF) and lipid-replenishing ingredients. This sophisticated mechanism actively draws water into the skin while you wash, repairing your natural lipid barrier so your skin feels deeply calmed and comforted the moment you step out of the water.</p>"
+          }
+        },
+        "tab_content_RmC4nn": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Is an amino acid body wash safe for highly sensitive skin? ",
+            "text": "<p>A: Yes, amino acid cleansers are the gold standard for sensitive skin. Instead of aggressive alkaline soaps that cause redness and irritation, our body wash is specifically designed to respect your skin's natural acid mantle. They gently lift away impurities while maintaining your skin's delicate pH balance, making this wash exceptionally safe, soothing, and effective for daily use.</p>"
+          }
+        },
+        "tab_content_THVaai": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I have sensitive skin and dyes usually make me itch. Are the colors safe?",
+            "text": "<p>A: We use high-safety, ultra-refined colorants (like Guaiazulene for Ocean Breeze or Caramel for Woody scents). These are used in minimal amounts and are rigorously tested to be non-irritating, even for sensitive types.</p>"
+          }
+        },
+        "tab_content_RYixcD": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How does a lipid-replenishing body wash improve my skin over time? ",
+            "text": "<p>A: It works by actively replacing what standard showers wash away. As the dense foam cleanses, the biomimetic lipids in our formula immediately go to work patching microscopic gaps in your skin's protective layer. With daily use, it continuously fortifies your moisture barrier, transforming rough, dry texture into beautifully smooth, resilient skin.</p>"
+          }
+        },
+        "tab_content_QHwHnj": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will the fragrance be too overpowering for a morning shower? ",
+            "text": "<p>A: Not at all. We design our scents to be an elegant, sophisticated presence that transforms your daily routine into a true sensory delight. The fragrance blooms beautifully in the warm steam of the shower to help you restore your best in every role, and then settles into a delicate, lingering aroma. For a beautifully sustained scent that lingers throughout the day, we recommend a layering ritual. Cleanse first with our body wash, then massage our body lotion into your skin while it is still slightly damp. Well-hydrated skin holds fragrance significantly longer than dry skin, allowing the elegant notes to gently unfold and stay with you.</p>"
+          }
+        },
+        "tab_content_LPfegg": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: The 'Natural Body Wash' I bought before smelled like cheap dish soap. Is yours different?",
+            "text": "<p>A: We treat our scents like fine fragrances. From Rose Freesia Oud to Comfy Woody, our scents are multi-dimensional. You’ll smell the top, heart, and base notes while you lather—it’s an olfactory escape, not a chore.</p>"
+          }
+        },
+        "tab_content_Hz7kGW": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this safe for the whole family, including my toddler?",
+            "text": "<p>A: Yes. The Oat Amino Acids and Sorbitol make it incredibly gentle. It’s a pH-balanced formula that respects the delicate skin of both children and adults.</p>"
+          }
+        },
+        "tab_content_mN7YfM": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this body wash biodegradable? I care about what goes into the water system.",
+            "text": "<p>A: Yes. Our primary surfactants are plant-derived and biodegradable. We care as much about the planet’s water as we do about your skin.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_8wC9rC",
+        "tab_content_8tnkRV",
+        "tab_content_RmC4nn",
+        "tab_content_THVaai",
+        "tab_content_RYixcD",
+        "tab_content_QHwHnj",
+        "tab_content_LPfegg",
+        "tab_content_Hz7kGW",
+        "tab_content_mN7YfM"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "205864159402012316": {
+      "type": "apps",
+      "blocks": {
+        "0925b439-75de-45ba-80d6-05c879f263a7": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0925b439-75de-45ba-80d6-05c879f263a7"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17579291059b575910": {
+      "type": "apps",
+      "blocks": {
+        "seal_subscriptions_subscription_widget_G9mURN": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "seal_subscriptions_subscription_widget_G9mURN"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_recommend_AyiLiA": {
+      "type": "custom-recommend",
+      "name": "custom-recommend",
+      "settings": {
+        "title": "You May Also Like",
+        "richtext": "",
+        "collection": "bestsellers"
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "custom_detail_block_2_new_jNLHRb",
+    "custom_detail_module_3_VPQtmb",
+    "custom_detail_module_2_xrfC6x",
+    "accordion_Qtxmfx",
+    "accordion_zJVAwb",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "205864159402012316",
+    "17579291059b575910",
+    "custom_recommend_AyiLiA"
+  ]
+}

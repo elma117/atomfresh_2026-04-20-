@@ -1,0 +1,124 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "template--404",
+      "settings": {}
+    },
+    "collection-list": {
+      "type": "collection--collection-list",
+      "blocks": {
+        "1646003943dd939117-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "subheading": "",
+            "overlay-btn-text": "Shop now",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "1646003943dd939117-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "subheading": "",
+            "overlay-btn-text": "Shop now",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "1646003943dd939117-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "",
+            "subheading": "",
+            "overlay-btn-text": "Shop now",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "1646003943dd939117-0",
+        "1646003943dd939117-1",
+        "1646003943dd939117-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Featured Collections",
+        "richtext": "",
+        "items-per-row": 3,
+        "fill-the-area": true,
+        "remove-spacing": false,
+        "section-width": "content",
+        "content-position": "overlay"
+      }
+    },
+    "image_slideshow_A4BYCG": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_eeEkM9": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/all",
+            "second_button_label": "Learn more",
+            "second_button_link": "shopify://products/10-scents-options",
+            "image": "shopify://shop_images/20240430-165717.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "bottom",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "bottom",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#8dc44a"
+          }
+        }
+      },
+      "block_order": [
+        "image_eeEkM9"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "full_screen",
+        "mobile_height": "extra_large",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "custom_product_item_36VTFT": {
+      "type": "custom-product-item",
+      "name": "custom-product-item",
+      "settings": {
+        "title": "Best Sellers",
+        "richtext": "",
+        "collection": "bestsellers"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection-list",
+    "image_slideshow_A4BYCG",
+    "custom_product_item_36VTFT"
+  ]
+}

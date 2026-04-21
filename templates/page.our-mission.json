@@ -1,0 +1,271 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "template--page",
+      "disabled": true,
+      "settings": {
+        "page_title_enabled": true,
+        "page_width": "narrow"
+      }
+    },
+    "image_slideshow_Fcqn8c": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_4PWLqX": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-11.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-02.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_4PWLqX"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_PBpqGT": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_rpe7VF": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-12.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-03.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_rpe7VF"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_ChzPpW": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_QYNBUx": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-15_30894216-e952-42c5-9bdc-7fe60aca82e3.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-13_3dff8bba-2780-47b1-8e9c-d17801b6004c.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_QYNBUx"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_PVH7MF": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_ed4bCp": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-16_6c55dfd2-c6ac-4b45-aa65-4094d5e61bc6.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-14_41b3217e-5c0e-4fbe-8315-c830940e95ed.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_ed4bCp"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "image_slideshow_YmffQM": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_GbJaeT": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-16.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-16.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_GbJaeT"
+      ],
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    },
+    "template_product_info_columns_FMD4Pn": {
+      "type": "template--product--info-columns",
+      "blocks": {
+        "image_and_text_rjgFzc": {
+          "type": "image_and_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-07.png",
+            "grid_image_size": "natural",
+            "heading": "",
+            "text": "",
+            "button_text": "",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "image_and_text_6UDmie": {
+          "type": "image_and_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20240617-180506_1.jpg",
+            "grid_image_size": "natural",
+            "heading": "",
+            "text": "",
+            "button_text": "",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "image_and_text_TJDtyE": {
+          "type": "image_and_text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/ATOM_Our_Impact_NEW-09.png",
+            "grid_image_size": "natural",
+            "heading": "",
+            "text": "",
+            "button_text": "",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "image_and_text_rjgFzc",
+        "image_and_text_6UDmie",
+        "image_and_text_TJDtyE"
+      ],
+      "settings": {
+        "colors": "white",
+        "heading": "",
+        "description": "<h1><strong>What has ATOM FRESH done?  <\/strong><\/h1>",
+        "columns_per_row": 3,
+        "text_alignment": "center",
+        "vertical_alignment": "top"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_slideshow_Fcqn8c",
+    "image_slideshow_PBpqGT",
+    "image_slideshow_ChzPpW",
+    "image_slideshow_PVH7MF",
+    "image_slideshow_YmffQM",
+    "template_product_info_columns_FMD4Pn"
+  ]
+}

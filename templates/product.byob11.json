@@ -1,0 +1,689 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "animated_text_yikXGz": {
+      "type": "animated-text",
+      "blocks": {
+        "text_static_Cw4C8J": {
+          "type": "text_static",
+          "settings": {
+            "text_static": "<p>Celebrate Earth Day With 20% off</p>",
+            "max_width_desktop": 100,
+            "max_width_mobile": 100,
+            "text_color": "rgba(0,0,0,0)"
+          }
+        },
+        "text_dynamic_4qEbHg": {
+          "type": "text_dynamic",
+          "settings": {
+            "text_dynamic": "",
+            "animation_timing": 500,
+            "rotation_interval": 5000,
+            "text_color": "rgba(0,0,0,0)"
+          }
+        },
+        "text_static_eVRDUt": {
+          "type": "text_static",
+          "settings": {
+            "text_static": "<p>Discount Code：ATOM20</p>",
+            "max_width_desktop": 100,
+            "max_width_mobile": 100,
+            "text_color": "rgba(0,0,0,0)"
+          }
+        },
+        "button_f47TFb": {
+          "type": "button",
+          "settings": {
+            "button_url": "",
+            "button_text": "",
+            "color_button_text": "#ffffff",
+            "color_button_background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "text_static_Cw4C8J",
+        "text_dynamic_4qEbHg",
+        "text_static_eVRDUt",
+        "button_f47TFb"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "height_desktop": "m",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "height_mobile": "full",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h1",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_RidRVq": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "clock",
+            "text": "48-hour, motion-activated sweat, odor protection",
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $30+",
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 20
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 18
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": false,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "Feature",
+            "open_close_icon": "caret",
+            "text": "<p>Our Unique Single-Atom Catalyst Technology: Reduce salt content to almost zero, providing real deodorant control.</p><p>Aluminum-Free and Pore-Friendly: Healthier than traditional deodorant, preventing pore-clogging and skin issues.</p><p>Skin-Friendly pH Level: Slightly acidic pH (~pH6) for gentle care and protection of the skin's natural acid barrier.<br/></p><ul><li><strong>Effectiveness</strong>: Boosts body function and combats odor, even after intense physical friction.</li><li><strong>Versatility</strong>: Full-body use including traditionally difficult-to-protect areas, offering complete odor control.</li><li><strong>Natural Ingredients</strong>: With a mild acidity of pH6 and free from soda and aluminum, it's safe for 99% of women, including sensitive skin.</li><li><strong>Pleasant Scents</strong>: Select from 10 natural fragrances that complement your spirited and active lifestyle.</li></ul>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 20
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "Main Ingredients",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Caprylic/Capric Triglyceride:</strong> This is a combination of fatty acids derived from coconut oil. It functions as an emollient, helping to moisturize and soften the skin.</p><p><strong>Hydrogenated Coconut Oil: </strong>This refers to coconut oil that has undergone a hydrogenation process. It is used as an emollient and can provide moisture to the skin.</p><p><strong>Ozokerite:</strong> It is a naturally occurring mineral wax that is commonly used in cosmetics and personal care products as a thickening agent and binder.</p><p><strong>Calcium Carbonate: </strong>This is a mineral compound that is often used in cosmetics as an absorbent and bulking agent. It can help to improve the consistency and texture of the product.</p><p><strong>Tapioca Starch: </strong>Derived from the cassava root, tapioca starch is used in cosmetics as a texture-enhancing ingredient. It can help to improve the feel and spreadability of the product.</p><p><strong>Cetearyl Alcohol:</strong> It is a fatty alcohol derived from natural sources like coconut oil or palm oil. It acts as an emollient and emulsifier, helping to stabilize and thicken the product.</p><p><strong>Kaolin:</strong> Kaolin is a type of clay that is commonly used in skincare products. It has absorbent properties and can help to remove excess oil and impurities from the skin.</p><p><strong>Tribehenin:</strong> It is a naturally derived fatty acid that functions as a thickening agent and emollient. It helps to improve the texture and consistency of the product.</p><p><strong>Hydroxystearic Acid: </strong>This is a fatty acid that is often used as a thickening agent and emulsifier in cosmetics. It can contribute to the product's texture and stability.</p><p><strong>Fragrance: </strong>This refers to the inclusion of a scent or aroma in the product. Fragrances can be naturally derived or synthetically created to enhance the sensory experience.</p><p><strong>Zinc Oxide: </strong>Zinc oxide is a mineral ingredient that is commonly used in sunscreens and skincare products. It provides broad-spectrum sun protection by reflecting and scattering UV rays.</p><p><strong>Copper Sulfate:</strong> Copper sulfate is a compound that is sometimes used in cosmetics as a colorant or antimicrobial agent.</p><p><strong>Tocopheryl Acetate: </strong>This is a form of vitamin E that is commonly used in skincare products for its antioxidant properties. It can help to protect the skin from free radicals and environmental damage.</p><p><strong>Silica: </strong>Silica is a naturally occurring mineral that is used in cosmetics as an absorbent and bulking agent. It can contribute to the product's texture and improve its spreadability.</p><p><strong>Stearic Acid: </strong>Stearic acid is a fatty acid that is commonly used in cosmetics and personal care products as an emulsifier and thickening agent. It helps to stabilize the product and improve its texture.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 20
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_RidRVq",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "price",
+        "options",
+        "buy_buttons",
+        "quantity",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "collapsible_tab_cUgrQB"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0
+      }
+    },
+    "text_text_adverts_GPRtEA": {
+      "type": "text--text-adverts",
+      "blocks": {
+        "text_M4iHpm": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "PARABEN FREE | NO ALUMINUM",
+            "link": ""
+          }
+        },
+        "text_LECztQ": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "VEGAN | CRUELTY FREE",
+            "link": ""
+          }
+        },
+        "text_T3DUqm": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "subheading": "NO BAKING SODA | CLEAN INGREDIENT",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_M4iHpm",
+        "text_LECztQ",
+        "text_T3DUqm"
+      ],
+      "settings": {
+        "colors": "accent"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "animated_text_bbrJxH": {
+      "type": "animated-text",
+      "settings": {
+        "colors": "white",
+        "image_desktop": "shopify://shop_images/20240428-145645.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/20240428-145645-1714288494-662df76ebe120.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "animated_text_ecapTg": {
+      "type": "animated-text",
+      "settings": {
+        "colors": "white",
+        "image_desktop": "shopify://shop_images/20240428-144924.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/20240428-144924.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "image_image_with_text_ibiqfy": {
+      "type": "image--image-with-text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/20240307-162853.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "right",
+        "text_alignment": "right",
+        "title": "Innovative Clean Ingredients",
+        "text": "<p>Achieve better deodorizing effects with minimal metal salts of 1.8%, ensuring efficacy and safety for skin.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "white"
+      }
+    },
+    "image_image_with_text_aTGB7y": {
+      "type": "image--image-with-text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/8.png",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "left",
+        "title": "Skin-Friendly pH Level",
+        "text": "<p>Our natural deodorant, with a slightly acidic pH (~pH 6), offers gentle care and fortifies the skin's acid barrier. pH testing confirms a value of 5.6, closely matching the body's natural pH for effective protection.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "white"
+      }
+    },
+    "0d67b843-54c9-49a3-adde-f0d191388975": {
+      "type": "image--image-with-text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/9.png",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "right",
+        "text_alignment": "right",
+        "title": "Upgrade The Scents",
+        "text": "<p>You won't be puzzled by any unpleasant smells; instead, you'll be impressed by the 10 incredible natural scents that are available.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "white"
+      }
+    },
+    "image_gallery_pU47CE": {
+      "type": "image--gallery",
+      "blocks": {
+        "image_CWXbbt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_1883efd3-221d-4572-870e-46c464641b44.png",
+            "link": "shopify://pages/social-respondsibility",
+            "title": "",
+            "subheading": "VEGAN&CRUELTY FREE",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": true,
+            "overlay_font_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_rN3Fed": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2.png",
+            "link": "shopify://pages/social-respondsibility",
+            "title": "",
+            "subheading": "ECO-FRIENDLY",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_cCgDjV": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/deodorant-254411.jpg",
+            "link": "shopify://pages/social-respondsibility",
+            "title": "Aluminum-free",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_GJtaQG": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/DSC_3987.png",
+            "link": "",
+            "title": "Happiness Guaranteed",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_CWXbbt",
+        "image_rN3Fed",
+        "image_cCgDjV",
+        "image_GJtaQG"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Our Responsibility",
+        "richtext": "",
+        "remove-spacing": true,
+        "full-width": false,
+        "section-width": "full",
+        "content-position": "below-image"
+      }
+    },
+    "image_gallery_VTbFmJ": {
+      "type": "image--gallery",
+      "blocks": {
+        "image_UTrXy4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/20240131-161750.jpg",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_axtpJA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_13_a2f1f8dc-c8f8-4d20-b8ce-1d4f0aa9098e.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_ViGkYJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/20240131-162342.jpg",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_iBGKJN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_14.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_UTrXy4",
+        "image_axtpJA",
+        "image_ViGkYJ",
+        "image_iBGKJN"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Follow us on @ Instagram",
+        "richtext": "",
+        "remove-spacing": true,
+        "full-width": false,
+        "section-width": "full",
+        "content-position": "hide"
+      }
+    },
+    "animated_text_rCj6xF": {
+      "type": "animated-text",
+      "blocks": {
+        "button_FQCfe4": {
+          "type": "button",
+          "settings": {
+            "button_url": "",
+            "button_text": "",
+            "color_button_text": "#ffffff",
+            "color_button_background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "button_FQCfe4"
+      ],
+      "settings": {
+        "colors": "white",
+        "image_desktop": "shopify://shop_images/20240428-144930.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/20240428-144930-1714288496-662df7702e787.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "animated_text_TCHQWc": {
+      "type": "animated-text",
+      "settings": {
+        "colors": "accent",
+        "image_desktop": "shopify://shop_images/20240428-144937.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/20240428-144937.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "animated_text_3HPpde": {
+      "type": "animated-text",
+      "settings": {
+        "colors": "white",
+        "image_desktop": "shopify://shop_images/20240428-144941.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/20240428-144941.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "animated_text_wt6JHr": {
+      "type": "animated-text",
+      "settings": {
+        "colors": "white",
+        "image_desktop": "shopify://shop_images/123.jpg",
+        "height_desktop": "original",
+        "text_size_desktop": 60,
+        "text_position_desktop": "left",
+        "image_mobile": "shopify://shop_images/123.jpg",
+        "height_mobile": "original",
+        "text_size_mobile": 22,
+        "text_position_mobile": "left"
+      }
+    },
+    "1326723a-5720-472b-a235-505572bc5b4c": {
+      "type": "image--image-with-text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/20240205-184714.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "left",
+        "title": "See Atom Fresh's Deodorant Difference",
+        "text": "<p>Our Unique Single-Atom Catalyst Technology: Reduce salt content to almost zero, providing real deodorant control.</p><p>Aluminum-Free and Pore-Friendly: Healthier than traditional deodorant, preventing pore-clogging and skin issues.</p><p>Skin-Friendly pH Level: Slightly acidic pH (~pH6) for gentle care and protection of the skin's natural acid barrier.<br/></p><p></p>",
+        "button_label": "",
+        "button_link": "shopify://collections",
+        "colors": "white"
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "template_product_recommendations_Q9HHKc": {
+      "type": "template--product--recommendations",
+      "settings": {
+        "product_recommendations_heading": "You may also like",
+        "product_recommendations_description": "",
+        "layout_style": "slider",
+        "products_to_show": 4,
+        "grid-desktop": 4,
+        "grid-mobile": "2",
+        "colors": "white"
+      }
+    },
+    "accordion_WTidwL": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_aUX6VP": {
+          "type": "tab_content",
+          "settings": {
+            "question": "How long will Atom Fresh deodorant stick last?",
+            "text": "<p>Our deodorant usually lasts up to 3-4 months when used once daily with 4 swipes per armpit.</p>"
+          }
+        },
+        "tab_content_PR4ciX": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Why do I smell?",
+            "text": "<p>Healthy sweat itself DOESN’T smell! Body odor is caused when odor-causing bacteria consume and break down your sweat into smelly molecules. Atom Fresh Lab deodorant helps eliminate odor-causing bacteria and makes it harder for them to turn your sweat smelly.</p>"
+          }
+        },
+        "tab_content_dMaHeE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Why is slightly acidic pH important? Is Atom Fresh good for sensitive skin?",
+            "text": "<p>Your skin has a natural slightly acidic barrier that protects itself from outside aggressors such as bacteria and pollutants. Our slightly acidified formulation has a skin-friendly pH and is made without harsh chemicals, so it goes gentle on the skin, making it suitable for all skin types, including sensitive skin.</p>"
+          }
+        },
+        "tab_content_XW9JmT": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Will Atom Fresh deodorant stain my clothes?",
+            "text": "<p>Stubborn stains on clothing are often caused by mineral salts, such as aluminum found in antiperspirants or baking soda (sodium salt) in other deodorants. Our cutting-edge technology allows us to use a minimal amount of copper and zinc salts (1.8%) in our deodorant, ensuring NO stains on clothes and maximum odor elimination. </p><p> </p><p>In case of overuse, slight stains may be possible and can be washed away easily by soap or simply put your clothes into a washing machine.</p>"
+          }
+        },
+        "tab_content_dXiLDi": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What is the recommended frequency of application?",
+            "text": "<p>Our recommendation is to use the product on a daily basis or every 72 hours.</p>"
+          }
+        },
+        "tab_content_6a9GDi": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What if my skin is very sensitive?",
+            "text": "<p>Don't worry, our products are made from pure natural materials and can be used with confidence.</p>"
+          }
+        },
+        "tab_content_e6rK3q": {
+          "type": "tab_content",
+          "settings": {
+            "question": "- Does it take time to switch from antiperspirant or other deodorants?",
+            "text": "<p>Most people won’t need a transition period. However, it’s possible that your body need a few days to adjust to our pH-optimized formula if you switch from antiperspirant or other high pH-level deodorant (made with baking soda or magnesium hydroxide). Some of our customers suggest using for a week to let its magic take effect.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_aUX6VP",
+        "tab_content_PR4ciX",
+        "tab_content_dMaHeE",
+        "tab_content_XW9JmT",
+        "tab_content_dXiLDi",
+        "tab_content_6a9GDi",
+        "tab_content_e6rK3q"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "FAQs",
+        "faq_icon": "caret"
+      }
+    }
+  },
+  "order": [
+    "animated_text_yikXGz",
+    "product-form",
+    "text_text_adverts_GPRtEA",
+    "product-description",
+    "animated_text_bbrJxH",
+    "animated_text_ecapTg",
+    "image_image_with_text_ibiqfy",
+    "image_image_with_text_aTGB7y",
+    "0d67b843-54c9-49a3-adde-f0d191388975",
+    "image_gallery_pU47CE",
+    "image_gallery_VTbFmJ",
+    "animated_text_rCj6xF",
+    "animated_text_TCHQWc",
+    "animated_text_3HPpde",
+    "animated_text_wt6JHr",
+    "1326723a-5720-472b-a235-505572bc5b4c",
+    "17137659573c18f6ad",
+    "template_product_recommendations_Q9HHKc",
+    "accordion_WTidwL"
+  ]
+}

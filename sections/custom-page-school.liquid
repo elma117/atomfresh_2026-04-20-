@@ -1,0 +1,455 @@
+ {% liquid 
+    assign collection = collections[section.settings.collection]
+    assign tablet_item_width = 'medium--one-third'
+
+
+
+    assign grid_item_width = desktop_item_width | append: ' ' | append: tablet_item_width | append: ' ' | append: mobile_item_width
+    assign product_limit = section.settings.products_to_show
+  %}
+
+
+
+
+<style>
+.clear{
+width:100%;
+height:1px;
+clear: both;
+}
+
+.{{ section.id }} .custom-page-school{
+margin:{{ section.settings.margin }};
+}
+
+
+.custom-page-school .wrap{
+display: flex;
+width: 100%;
+/* height:110vh; */
+  height:auto;
+overflow: hidden; /* 超出隐藏 */
+}  
+.custom-page-school  .left, .custom-page-school .right {
+flex: 1;
+height: 100%; /* 填满整个容器高度 */
+}  
+.left img {
+width: 100%;
+height: 100%; /* 填满高度 */
+object-fit: cover; /* 保证图片不变形、裁剪 */
+padding:10px 0;
+box-sizing: border-box;
+overflow: hidden;
+}
+
+.custom-page-school  .right{
+display: flex;
+flex-wrap: wrap;
+padding: 0 14px 0 10px;
+box-sizing: border-box;
+justify-content: center;
+}
+
+
+
+
+.custom-product-pc{
+display:block;
+}
+
+.custom-product-phone{
+display:none;
+}
+
+
+.product-actions{
+font-size: 12px;
+padding: 6px 20px;
+line-height: normal;
+border-radius: 50px;
+text-transform: capitalize;
+background: #000;
+color: #fff;
+border: none; 
+
+}
+.product-actions a{
+color: #fff !important;
+}
+
+
+.custom-page-school .right .item{
+width:45%;
+display: flex;
+flex-direction: column;
+align-items: center;
+ 
+padding:10px 18px;
+box-sizing: border-box;
+height:50%; /* 每行刚好占一半高度，自动上下对齐 */ 
+overflow: hidden;
+}
+.custom-page-school .right .item .product-image{
+background: #f9f9f9;
+width:100%;
+height: auto;
+overflow:hidden;
+text-align: center;
+padding:10% 0;      
+} 
+.custom-page-school .right .item .product-image .one-img{
+width:75%;
+margin:auto;
+vertical-align: middle;
+object-fit: cover;
+}
+
+.custom-page-school .right  .item .box{
+width:100%;
+display: flex;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: center;
+justify-content: space-between;
+margin:17px 0 0 0;
+}  
+.custom-page-school .right   .item .box .box-left{
+{% comment %} width:57%; {% endcomment %}
+width: 70%;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+align-content: center;
+} 
+.product-title{
+width:99%;
+font-size:16px;
+color:#000;
+margin:0;
+position: relative;
+box-sizing: border-box;
+text-align: left; 
+}
+.product-price{
+font-size:14px;
+margin:5px 0;
+text-align: left;
+}
+.original-price {
+text-decoration: line-through;
+color: #888;
+margin-right:2px;  
+}
+
+.sale-price {
+color: #000; 
+}
+
+
+.custom-page-school .right  .item .box .box-left a{
+color: var(--text-color) !important;
+} 
+
+/* 上两个元素，图片贴顶 */
+.custom-page-school .right .item:nth-child(1),
+.custom-page-school .right .item:nth-child(2) {
+justify-content: flex-start;
+  padding:10px 18px 10px 18px;
+}
+
+/* 下两个元素，标题贴底 */
+.custom-page-school .right .item:nth-child(3),
+.custom-page-school .right .item:nth-child(4) {
+    padding:10px 18px 0px 18px;
+justify-content: flex-end;
+}
+
+@media only screen and (max-width: 1300px) {
+
+.left img {
+  padding:0;
+}  
+.{{ section.id }} .custom-product-img{
+margin:{{ section.settings.margin-m }};
+}
+.custom-product-pc{
+display:none;
+}
+.custom-product-phone{
+display:block;
+}  
+.custom-page-school .wrap{
+height:auto;
+flex-wrap: wrap;
+}
+.custom-page-school  .left, .custom-page-school .right {
+flex: none;
+width:100%;
+height:auto; 
+}  
+.custom-page-school .right{
+padding:30px 10px 15px;
+flex-wrap: wrap;
+align-items: flex-start;
+justify-content: space-between; 
+} 
+.custom-page-school .right .item{
+width: 49%;
+min-height: auto;
+
+height:auto;
+margin: 0 0 40px 0;
+} 
+.custom-page-school .right .item:nth-child(1), .custom-page-school .right .item:nth-child(2){
+padding:5px;
+}
+.custom-page-school .right .item:nth-child(3), .custom-page-school .right .item:nth-child(4){
+padding:5px;
+}  
+.custom-page-school .right .item h3{
+font-size: 15px;
+letter-spacing: 0px;
+height: auto;
+}
+.custom-page-school .right .item .box{
+  justify-content: center;
+}  
+.custom-page-school .right .item .box .box-left{
+width:100%;
+
+}  
+
+
+.product-price{
+font-size:12px;
+margin:10px auto; 
+} 
+.sale-price{
+font-size:14px;
+} 
+.original-price{
+font-size:14px;
+}
+
+.custom-class-product-wrap{
+padding: 15px 10px 25px;
+}
+
+.product-image{
+height:auto;
+}
+
+.btn, .shopify-payment-button__button.shopify-payment-button__button--unbranded{
+font-size:12px !important;
+letter-spacing: initial;
+padding:8px 16px; 
+}
+
+
+.right .item .box .box-left{
+width:100%;
+}
+.right .item h3{
+margin: 0 auto;
+text-align: center;
+}
+.product-actions{
+font-size: 14px;
+padding: 8px 29px;
+line-height: normal;
+border-radius: 50px;
+text-transform: capitalize;
+margin:0 auto;
+}
+.custom-page-school .right .item .product-image{
+padding:0;
+}
+.custom-page-school .right .item .product-image .one-img{
+width:100%;
+}
+  
+}  
+
+@media only screen and (max-width: 780px) {
+.{{ section.id }} .custom-page-school{
+margin:{{ section.settings.margin-m }};
+}
+
+.custom-page-school .right .item{
+  margin:0 0 25px 0;
+}
+  
+}
+  
+
+@media only screen and (min-width: 2400px) {
+.custom-page-school .right .item .product-image{
+background: #f9f9f9;
+width:100%;
+height: auto;
+overflow:hidden;
+text-align: center;
+padding:12% 0;      
+}
+  
+}
+  
+</style>
+<div class="{{ section.id }}">
+  
+<div class="custom-page-school">
+
+  {% if section.settings.title != blank  %} <h1> {{ section.settings.title }}</h1> {% endif %}
+
+  <div class="wrap">
+  <div class="left">
+  
+ {% if section.settings.link %}  <a href="{{ section.settings.link }}" >  {% endif %}
+  <!-- pc -->
+  <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-product-pc" alt="{{ section.settings.alt }}">
+
+  <!-- phone -->
+  <img src="{{ section.settings.image-phone | img_url: 'master' }}" class="custom-product-phone" alt="{{ section.settings.alt }}">
+  {% if section.settings.link %}  </a>    {% endif %}
+</div>
+
+
+  <div class="right">
+
+  
+{% for product in collection.products    %}
+    <div class="item">
+   <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">
+  <div class="product-image">
+          <img class="one-img" src="{{ product.featured_image | img_url: 'master' }}" alt="AtomFresh {{ product.title }}">
+      </div>
+    </a>
+     
+      <div class="box">
+       <div class="box-left">
+      <h3 class="product-title">
+         <a href="{{ product.url }}" title="AtomFresh {{ product.title }}">{{ product.title }}</a>
+  <!-- <div data-shop-id="{{shop.id}}" product-id="{{product.id }}" data-page="{{request.page_type}}" class="ddreview-star"></div> -->
+      </h3>
+
+    <div class="product-price">
+      {% if product.available %}
+        {% if product.compare_at_price > product.price %}
+          <span class="price original-price">{{ product.compare_at_price | money }}</span>
+          <span class="price sale-price">{{ product.price | money }}</span>
+        {% else %}
+          <span class="price">{{ product.price | money }}</span>
+        {% endif %}
+      {% else %}
+        <span class="sold-out">Sold Out</span>
+      {% endif %}
+    </div>
+    </div> <!-- box-left end -->
+        
+       <!-- <div class="product-actions">
+           <a  href="{{ product.url }}"  class=" add-to-cart"> Add To Cart </a>
+      </div> -->
+
+   
+         
+               {% form 'product', product, id: "CollectionAddToCartForm" %}
+                <input type="hidden" name="id" value="{{ product.variants.first.id }}" /> 
+ 
+                  <button class="product-actions  quick-add-button quick-add-button-desktop" type="submit" tabindex="0">{{ 'products.product.add_to_cart' | t }}</button>
+         
+              {% endform %} 
+
+
+
+        
+   </div> <!--box end -->
+       
+    </div>  <!-- item end  --> 
+  {% endfor %} 
+      
+
+  </div> <!-- right end -->
+  </div> <!-- wrap end -->
+  
+</div>  <!-- custom-page-school end -->
+ 
+</div> <!--  section end -->
+
+<div class="clear"></div>
+
+
+{% schema %}
+  {
+ "name": "custom-page-school",
+    "settings": [
+          {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+             "info": "标题"
+
+        },
+{
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "手机端图片"
+        },
+       {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "info": "Optional"
+        },
+
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "alt keyword",
+           "info": "关键词" 
+        },
+     {
+      "id": "collection",
+      "type": "collection",
+      "label": "t:all.Collection"
+    },
+      
+           {
+          "type": "text",
+          "id": "margin",
+          "label": "margin",
+          "default": "0px 0px 0px 0px",
+         "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+        },
+         {
+          "type": "text",
+          "id": "margin-m",
+          "label": "margin",
+          "default": "0px 0px 0px 0px",
+         "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+        },
+      
+      
+    ],
+
+      "presets": [
+    {
+      "name": "custom-page-school"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+    
+  }
+{% endschema %}

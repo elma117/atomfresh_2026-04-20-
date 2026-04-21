@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich-text": {
+      "type": "text--rich-text",
+      "blocks": {
+        "richtext_ci3AE3": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>Enjoy our open tennis deal:<br/>code: <strong>open30</strong></p>",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "richtext_ci3AE3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "light"
+      }
+    },
+    "main": {
+      "type": "template--cart",
+      "settings": {}
+    },
+    "featured-product": {
+      "type": "products--featured-product",
+      "disabled": true,
+      "settings": {
+        "title": "Featured product",
+        "richtext": "",
+        "featured_product": "10-scents-options",
+        "title_font": "h2",
+        "price_font": "h2",
+        "variant_style": "swatches",
+        "hide_out_of_stock_variants": false,
+        "show-giftwrap": false,
+        "show-vendor": false,
+        "show_product_description": false,
+        "show_quantity_selector": true,
+        "show_add_to_cart": true,
+        "show_smart_checkout": false,
+        "image-placement": "left",
+        "enable_video_loop": false
+      }
+    },
+    "1729245730c46df687": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "rich-text",
+    "main",
+    "featured-product",
+    "1729245730c46df687"
+  ]
+}

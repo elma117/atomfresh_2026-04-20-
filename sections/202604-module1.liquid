@@ -1,0 +1,309 @@
+<style>
+    .index-module-1_wrap .content {
+        width: 85%;
+        display: flex;
+        margin: 80px auto;
+    }
+
+    .index-module-1_wrap .item-wrap {
+        {% comment %} width: 49%; {% endcomment %}
+    }
+
+    .index-module-1_wrap .item-wrap:first-of-type {
+        display: block;
+        margin-right: 4%;
+        position: relative;
+    }
+
+    .index-module-1_wrap .item-img {
+        position: relative;
+        {% comment %} overflow: hidden; {% endcomment %}
+    }
+
+    .index-module-1_wrap .item-wrap {
+        {% comment %} overflow: hidden; {% endcomment %}
+    }
+
+    .index-module-1_wrap .item img {
+        width: 100%;
+        display: block;
+        transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .index-module-1_wrap .item:hover img {
+        transform: scale(1.03);
+    }
+
+    .index-module-1_wrap button {
+        cursor: pointer;
+        margin-top: 30px;
+        padding: 8px 20px;
+        border: 1px solid;
+        border-radius: 30px;
+        text-transform: uppercase;
+        background-color: #FFFFFF;
+    }
+
+    .index-module-1_wrap .shape-wrap {
+        position: absolute;
+        right: calc(20%);
+        bottom: -40px;
+    }
+
+    .index-module-1_wrap .shape-container {
+        display: grid;
+        justify-items: center; 
+        transform: rotate(20deg); 
+        position: relative;
+        top: -20px; 
+        left: 20px;
+    }
+
+    .index-module-1_wrap .magenta-block {
+        background-color: {{ section.settings.bg_color }}; 
+        border-radius: 2px; 
+    }
+
+    .index-module-1_wrap .top-square {
+        width: 80px;  
+        height: 80px; 
+        margin-bottom: -1px; 
+        z-index: 2; 
+    }
+
+    .index-module-1_wrap .bottom-rectangle {
+        width: 200px; 
+        height: 240px; 
+        z-index: 1;
+    }
+
+    @media screen and (max-width: 1700px) {
+        .index-module-1_wrap .shape-wrap {
+            bottom: -30px;
+        }
+
+        .index-module-1_wrap .top-square {
+            width: 60px;  
+            height: 60px; 
+            margin-bottom: -1px; 
+            z-index: 2; 
+        }
+
+        .index-module-1_wrap .bottom-rectangle {
+            width: 160px; 
+            height: 200px; 
+            z-index: 1;
+        }
+    }
+
+    @media screen and (max-width: 1200px) {
+        .index-module-1_wrap .top-square {
+            width: 50px;  
+            height: 50px; 
+            margin-bottom: -1px; 
+            z-index: 2; 
+        }
+
+        .index-module-1_wrap .bottom-rectangle {
+            width: 120px; 
+            height: 140px; 
+            z-index: 1;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .index-module-1_wrap .content {
+            width: 92%;
+            margin: 40px auto;
+            flex-direction: column;
+        }
+
+        .index-module-1_wrap .item-wrap {
+            width: 100%;
+        }
+
+        .index-module-1_wrap .item-wrap:nth-of-type(2) {
+            margin-top: 20px;
+        }
+
+        .index-module-1_wrap button {
+            margin-top: 18px;
+            font-size: 12px;
+            padding: 4px 16px;
+            letter-spacing: .5px;
+        }
+
+        .index-module-1_wrap .item-img {
+            overflow: hidden;
+        }
+
+        .index-module-1_wrap .shape-wrap {
+            bottom: -40px;
+        }
+
+        .index-module-1_wrap .top-square {
+            width: 50px;
+            height: 50px;
+        }
+
+        .index-module-1_wrap .bottom-rectangle {
+            width: 140px;
+            height: 160px;
+        }
+    }
+</style>
+<div class="index-module-1_wrap">
+    <div class="content">
+        <a href="{{ section.settings.link1 }}" class="item-wrap">
+            <div class="item">
+                <div class="item-img">
+                    {%- liquid
+                        assign pc_width = 1608
+                        assign phone_width = 1042
+                        
+                        if section.settings.image1
+                            assign pc_height = pc_width | divided_by: section.settings.image1.aspect_ratio | round
+                            assign phone_height = phone_width | divided_by: section.settings.image1.aspect_ratio | round
+                        else
+                            assign pc_height = 964
+                            assign phone_height = 773
+                        endif
+                    -%}
+
+                    <picture>
+                    <source media="(max-width: 760px)" 
+                        srcset="{{ section.settings.image1 | image_url: width: 828 }} 828w,
+                                {{ section.settings.image1 | image_url: width: 640 }} 640w"
+                        width="{{ phone_width }}"
+                        height="{{ phone_height }}">
+                    
+                    <source media="(min-width: 761px)" 
+                        srcset="{{ section.settings.image1 | image_url: width: 1920 }} 1920w,
+                                {{ section.settings.image1 | image_url: width: 1440 }} 1440w,
+                                {{ section.settings.image1 | image_url: width: 1200 }} 1200w"
+                        width="{{ pc_width }}"
+                        height="{{ pc_height }}">
+                    
+                    <img src="{{ section.settings.image1 | image_url: width: 1920 }}" 
+                        alt="{{ section.settings.btn1 | escape }}" 
+                        width="{{ pc_width }}"
+                        height="{{ pc_height }}"
+                        loading="lazy"
+                        class="custom-banner-swpier-img">
+                    </picture>
+                    <div class="shape-wrap">
+                        <div class="shape-container">
+                            <div class="magenta-block top-square"></div>
+                            <div class="magenta-block bottom-rectangle"></div>
+                        </div>
+                    </div>
+                </div>
+                <a href="{{ section.settings.link1 }}">
+                    <button>{{ section.settings.btn1 }}</button>
+                </a>
+            </div>
+        </a>
+        <a href="{{ section.settings.link1 }}" class="item-wrap">
+            <div class="item">
+                {%- liquid
+                    assign pc_width = 1608
+                    assign phone_width = 1042
+                    
+                    if section.settings.image2
+                        assign pc_height = pc_width | divided_by: section.settings.image2.aspect_ratio | round
+                        assign phone_height = phone_width | divided_by: section.settings.image2.aspect_ratio | round
+                    else
+                        assign pc_height = 964
+                        assign phone_height = 773
+                    endif
+                -%}
+
+                <picture>
+                  <source media="(max-width: 760px)" 
+                          srcset="{{ section.settings.image2 | image_url: width: 828 }} 828w,
+                                  {{ section.settings.image2 | image_url: width: 640 }} 640w"
+                          width="{{ phone_width }}"
+                          height="{{ phone_height }}">
+                  
+                  <source media="(min-width: 761px)" 
+                          srcset="{{ section.settings.image2 | image_url: width: 1920 }} 1920w,
+                                  {{ section.settings.image2 | image_url: width: 1440 }} 1440w,
+                                  {{ section.settings.image2 | image_url: width: 1200 }} 1200w"
+                          width="{{ pc_width }}"
+                          height="{{ pc_height }}">
+                  
+                  <img src="{{ section.settings.image2 | image_url: width: 1920 }}" 
+                      alt="{{ section.settings.btn2 | escape }}" 
+                      width="{{ pc_width }}"
+                      height="{{ pc_height }}"
+                      loading="lazy"
+                      class="custom-banner-swpier-img">
+                </picture>
+                <a href="{{ section.settings.link2 }}">
+                    <button>{{ section.settings.btn2 }}</button>
+                </a>
+            </div>
+        </a>
+    </div>
+</div>
+
+{% schema %}
+{
+  "name": "202604-module1",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Image Settings"
+    },
+    {
+      "type": "image_picker",
+      "id": "image1",
+      "label": "Image 1"
+    },
+    {
+      "type": "text",
+      "id": "btn1",
+      "label": "Button 1 Text",
+      "default": "PERFUME"
+    },
+    {
+        "type": "url",
+        "id": "link1",
+        "label": "Link",
+        "info": "Optional"
+    },
+    {
+      "type": "image_picker",
+      "id": "image2",
+      "label": "Image 2"
+    },
+    {
+      "type": "header",
+      "content": "Text Content"
+    },
+    {
+      "type": "text",
+      "id": "btn2",
+      "label": "Button 2 Text",
+      "default": "BODY CARE"
+    },
+    {
+        "type": "url",
+        "id": "link2",
+        "label": "Link",
+        "info": "Optional"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Shape Color",
+      "default": "#ff00ff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "202604-module1"
+    }
+  ]
+}
+{% endschema %}

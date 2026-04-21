@@ -1,0 +1,896 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Sensitive & Delicate Care. Silky, Fresh, Effortless.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "custom_liquid_DBTWxU": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ef8491\">Buy 1 Get <strong>20% OFF</strong>, Buy 3 Get <strong>30% OFF</strong></p>",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 20
+          }
+        },
+        "seal_subscriptions_subscription_widget_DAWqHM": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_7mGFR8": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/22.png",
+            "text": "",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Discovery sets",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Deodorant Cream</strong> – Water, Sorbitol, Isosorbide, C15-19 Alkane, Octyldodecanol, Trehalose, Fragrance, Zinc Gluconate, Hydroxyethyl Acrylate / Sodium Acryloyldimethyl Taurate Copolymer, Zinc Ricinoleate, Propanediol, Undecylenoyl Glycine, Capryloyl Glycine, Calcium Starch Octenylsuccinate, Inulin, Arginine, Sorbitan Olivate, Octyldodecyl Xyloside, Peg-30 Dipolyhydroxystearate, Alpha-Glucan Oligosaccharide, Tocopherol, Bisabolol, Dipotassium Glycyrrhizate, Hydrogenated Vegetable Oil, Isononyl Isononanoate, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Citric Acid, Chamomilla Recutita (Matricaria) Flower Extract, Zingiber Officinale (Ginger) Root Extract, Dimethylmethoxy Chromanol, Helianthus Annuus (Sunflower) Seed Oil.</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Probiotics</strong> – Support a balanced skin microflora and help maintain freshness.<br/><strong>Zinc Lactate</strong> – Helps control odor at the source while keeping skin comfortable.<br/><strong>Antioxidants</strong> – Protect skin from environmental stress and soothe delicate areas.<br/><strong>Soothing Extracts</strong> – Calm irritation and keep sensitive skin soft and comfortable.<br/></p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Gently massage a small amount onto underarms or other sensitive areas. It melts into skin in seconds for a silky, soothing touch.</p><p><br/>WARNINGS: <br/>For external use only. Avoid broken skin. Discontinue if irritation occurs. Keep out of reach of children.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_7pAngm": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save With Set",
+            "cross_sell_product_1": "deluxe-body-duo",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_cYLF6W": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 20
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon2_XAYRLA": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_VR3FGM": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_6tHXcr": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_9WWNcK": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "custom_liquid_DBTWxU",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_DAWqHM",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_7mGFR8",
+        "text_with_icon_4GYaMW",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "cross_sells_7pAngm",
+        "text_with_icon_cYLF6W",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "text_with_icon2_XAYRLA",
+        "text_with_icon2_VR3FGM",
+        "text_with_icon2_6tHXcr",
+        "text_with_icon2_9WWNcK",
+        "28a0356f-ad68-4575-b775-738b59efeb7c"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0,
+        "icon_image_1": "shopify://shop_images/Sensitive_DelicateCare.png",
+        "desc_1": "Sensitive & Delicate Care",
+        "icon_image_2": "shopify://shop_images/72h_Odor_Control.jpg",
+        "desc_2": "72-Hour Freshness",
+        "icon_image_3": "shopify://shop_images/NoParaben_Aluminum.png",
+        "desc_3": "No Paraben & Aluminum",
+        "icon_image_4": "shopify://shop_images/Silky_Non-Staining.png",
+        "desc_4": "Silky & Non-Staining"
+      }
+    },
+    "video_video_product_mxxLxm": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 除臭乳 压缩版_4eba023c-2cc0-4825-b697-109643e783ae.mp4",
+        "video": "shopify://files/videos/AF III SHORT 除臭乳2 ACO 压缩版_f38ace9d-2a52-416e-9134-099cbeb01c2b.mp4",
+        "url": "",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom_product_img_HiaEgK": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/2025.4.27_pc-cream.jpg",
+        "image-phone": "shopify://shop_images/2025.4.27mobile-cream.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "30px 0px 30px 0px",
+        "margin-m": "0px 0px 20px 0px"
+      }
+    },
+    "custom_detail_block_4_BAeNb4": {
+      "type": "custom-detail-block-4",
+      "name": "custom-detail-block-4",
+      "settings": {
+        "image_pc": "shopify://shop_images/hand-cream-20251120-pc.webp",
+        "image_desktop": "shopify://shop_images/hand-cream-20251120-phone.webp",
+        "title": "How It Works",
+        "txt_pc": "This cream goes beyond odor control. Natural probiotics and<br>zinc lactate work at the source, while soothing botanicals calm<br>irritation and antioxidant-rich extracts protect and hydrate<br>delicate skin. Together, they support a healthy, balanced microflora<br>barrier, leaving skin smooth, resilient, and confident—quickly absorbed,<br>silky, and non-sticky for all-day comfort.",
+        "txt_phone": "This cream goes beyond odor control. Natural probiotics and zinc lactate work at the source, while soothing botanicals calm irritation and antioxidant-rich extracts protect and hydrate delicate skin. Together, they support a healthy, balanced microflora barrier, leaving skin smooth, resilient, and confident—quickly absorbed, silky, and non-sticky for all-day comfort."
+      }
+    },
+    "custom_detail_block_2_mereHr": {
+      "type": "custom-detail-block-2",
+      "blocks": {
+        "list_item_H7N7We": {
+          "type": "list_item",
+          "settings": {
+            "title": "72-HOUR ODOR PROTECTION",
+            "description": "Clinically proven to keep you fresh and confident all day"
+          }
+        },
+        "list_item_fQh4ED": {
+          "type": "list_item",
+          "settings": {
+            "title": "NON-GREASY NO RESIDUE",
+            "description": "Vanishing and instantly absorbing, leaving your skin clean and comfortable"
+          }
+        },
+        "list_item_jbWFXz": {
+          "type": "list_item",
+          "settings": {
+            "title": "SIGNATURE SCENTS",
+            "description": "Elegant scents for a lasting impression"
+          }
+        },
+        "list_item_w6qyLQ": {
+          "type": "list_item",
+          "settings": {
+            "title": "CLEAN INGREDIENTS",
+            "description": "Gentle and clean<br>\nFree from aluminum, baking soda or parabens, safe for sensitive skin"
+          }
+        }
+      },
+      "block_order": [
+        "list_item_H7N7We",
+        "list_item_fQh4ED",
+        "list_item_jbWFXz",
+        "list_item_w6qyLQ"
+      ],
+      "name": "custom-detail-block-2",
+      "settings": {
+        "container_width": 100,
+        "gap_desktop": 140,
+        "gap_mobile": 40,
+        "section_padding_top": 120,
+        "section_padding_bottom": 120,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 0,
+        "bg_color": "#ffffff",
+        "image_pc": "shopify://shop_images/cream01-20260207-1916.jpg",
+        "image_desktop": "shopify://shop_images/cream01-20260207-193555.jpg",
+        "image_border_radius": 0,
+        "main_title": "Product Details",
+        "main_title_color": "#2a1f1d",
+        "main_title_size": 62,
+        "main_title_size_mobile": 32,
+        "main_title_weight": "600",
+        "main_title_margin": 140,
+        "main_title_margin_mobile": 30,
+        "item_title_color": "#181212",
+        "item_title_size": 18,
+        "item_title_size_mobile": 16,
+        "item_title_weight": "600",
+        "item_title_transform": "uppercase",
+        "item_title_margin": 8,
+        "item_title_margin_mobile": 5,
+        "item_desc_color": "#231819",
+        "item_desc_size": 16,
+        "item_desc_size_mobile": 14,
+        "item_desc_weight": "400",
+        "item_desc_opacity": 100,
+        "bullet_color": "#000000",
+        "bullet_size": 15,
+        "bullet_size_mobile": 8,
+        "bullet_radius": 0,
+        "bullet_gap": 35,
+        "bullet_gap_mobile": 15,
+        "list_item_spacing": 35,
+        "list_item_spacing_mobile": 30,
+        "text_color": "#000000"
+      }
+    },
+    "custom_product_img_69WNQg": {
+      "type": "custom-product-img",
+      "blocks": {
+        "text_MD9nXp": {
+          "type": "text",
+          "settings": {
+            "title": "Text details",
+            "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_MD9nXp"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/new_pc-cream.jpg",
+        "image-phone": "shopify://shop_images/new_m-cream.jpg",
+        "link": "",
+        "alt": "atomfresh details",
+        "margin": "0px 0px 90px 0px",
+        "margin-m": "20px 0px 40px 0px"
+      }
+    },
+    "custom_button_module_n9kT7W": {
+      "type": "custom-button-module",
+      "blocks": {
+        "image_picker_DiEr7x": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Natural <br>Prebiotics Blend",
+            "title2": "Prebiotics from Plants",
+            "txt": "<p>Strengthens skin’s good bacteria for natural odor defense. Prebiotics that support a healthy skin ecosystem, gently preventing odor while preserving skin balance.</p>",
+            "link": "",
+            "image": "shopify://shop_images/41.jpg"
+          }
+        },
+        "image_picker_diwQf6": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Zinc Lactate",
+            "title2": "Mineral for Freshness + Hydration",
+            "txt": "<p>Dual-action: odor control + hydration support. Reduces bacterial odor and soothes dryness-prone skin with every application.</p>",
+            "link": "",
+            "image": "shopify://shop_images/42.jpg"
+          }
+        },
+        "image_picker_qNmEkB": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Dipotassium <br>Glycyrrhizate",
+            "title2": "Licorice Root Extract",
+            "txt": "<p>Soothes inflammation and redness. A skin-calming compound from licorice root, ideal for reactive or post-shave skin.</p>",
+            "link": "",
+            "image": "shopify://shop_images/43.jpg"
+          }
+        },
+        "image_picker_XqKpTr": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Octyldodecanol",
+            "title2": "Plant-Based Skin Glide Agent",
+            "txt": "<p>Soft glide. No stickiness. No friction. A lightweight emollient that smooths skin, prevents rubbing, and leaves zero greasy feel.</p>",
+            "link": "",
+            "image": "shopify://shop_images/44.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_DiEr7x",
+        "image_picker_diwQf6",
+        "image_picker_qNmEkB",
+        "image_picker_XqKpTr"
+      ],
+      "settings": {
+        "title": "Gentle on Skin. Tough on Odor.",
+        "link": "",
+        "alt": ""
+      }
+    },
+    "custom_product_img_wkCGXg": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20250424_pc-06.jpg",
+        "image-phone": "shopify://shop_images/2025.4.27mobile-cream-1.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "20px 0px 20px 0px",
+        "margin-m": "10px 0px 20px 0px"
+      }
+    },
+    "custom_detail_block_3_fpkj6x": {
+      "type": "custom-detail-block-3",
+      "blocks": {
+        "text_H7gzhf": {
+          "type": "text",
+          "settings": {
+            "data": "97%",
+            "txt": "<p>Felt fresh from morning to night without reapplying.</p>"
+          }
+        },
+        "text_3Vr6jx": {
+          "type": "text",
+          "settings": {
+            "data": "91%",
+            "txt": "<p>Said skin felt soft, clean, and never sticky.</p>"
+          }
+        },
+        "text_RyTngq": {
+          "type": "text",
+          "settings": {
+            "data": "93%",
+            "txt": "<p>Noticed reliable odor control, even on active days.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_H7gzhf",
+        "text_3Vr6jx",
+        "text_RyTngq"
+      ],
+      "name": "custom-detail-block-3",
+      "settings": {
+        "image_pc": "shopify://shop_images/invisible-cream-deo-duo-pc.webp",
+        "image_desktop": "shopify://shop_images/invisible-cream-deo-duo-phone.webp",
+        "title": "Invisible Care",
+        "subTitle": "Confident Every Moment",
+        "tip": "Based on a consumer study of 289 people after 1 week of use"
+      }
+    },
+    "image_slideshow_LYNwzT": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_MGdYjW": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/ATOM_About_us_-21_9535fa39-397d-46ff-b846-b18add92bd1b.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/ATOM_About_us_-24_6bef43f4-f950-452f-a4dc-1990499e0e7a.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_MGdYjW"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_product_img_MT7pMy": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_11.20-03.jpg",
+        "image-phone": "shopify://shop_images/2_957912b4-89a8-4b8d-b5b8-4b6efa74565f.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "text_rich_text_Ky8PDK": {
+      "type": "text--rich-text",
+      "blocks": {
+        "heading_mmDE74": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Heading"
+          }
+        },
+        "richtext_tGhiKp": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text block to show store announcements, advertise products and collections, or simply welcome visitors to your store.</p>",
+            "text_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_mmDE74",
+        "richtext_tGhiKp"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "narrow",
+        "text_alignment_desktop": "center",
+        "text_alignment_mobile": "center",
+        "colors": "white"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Are your products safe? Do they contain phthalates or parabens?",
+            "text": "<p>A: Most of our products are derived from natural products, such as coconut, bamboo, etc., and their safety is trustworthy. And our products are formulated without Aluminum, Baking Soda, Phthalates, and Parabens to make them gentle and suitable for all skin types. It can also be used with confidence on allergic skin.</p>"
+          }
+        },
+        "tab_content_eWYgCz": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is Atomfresh safe for pregnancy and nursing? Does it contain phthalates or parabens?",
+            "text": "<p>A: Absolutely. We strictly ban known endocrine disruptors—meaning zero phthalates or parabens. Because pregnancy makes your skin hyper-sensitive, we also completely skip aluminum and harsh baking soda. It’s clean, heavy-duty odor protection designed to safely support your changing body. (We always recommend sharing our ingredient list with your OB-GYN!)</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Atomfresh claims to control odor for 72 hours. Is this clinically proven and dermatologically tested?",
+            "text": "<p>A: Yes! Rather than neutralizing or covering up odor after it forms, Atomfresh Deodorant blocks odor. Atom Fresh deodorants are clinically-proven to control odor up to 72 hours and dermatologically-tested gentle.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Do I need to reapply during the day?",
+            "text": "<p>A: In most cases, no. One morning application is enough. Reapply only if you’ve done intense activity or showered.</p>"
+          }
+        },
+        "tab_content_UCaYTC": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I have a sensitive microbiome and get rashes easily. Why should I trust your 'Prebiotics'?",
+            "text": "<p>A: Odor is a bacteria problem. Instead of killing all bacteria (which weakens your skin), our Inulin and Alpha-Glucan Oligosaccharide act as \"superfoods\" for your skin’s good bacteria. They outcompete the smelly bacteria, keeping your underarm ecosystem healthy and rash-free.</p>"
+          }
+        },
+        "tab_content_V8xDDT": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Are your products safe to use during pregnancy?",
+            "text": "<p>A: Our products are non-toxic, aluminum-free, and safe to use while pregnant or breastfeeding. Of course, we always recommend consulting your doctor before use.</p>"
+          }
+        },
+        "tab_content_9mLhQU": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: My skin gets dry and itchy from deodorants. Is this hydrating?",
+            "text": "<p>A: Yes. We added Trehalose (the 'resurrection sugar') and Bisabolol. They provide deep hydration and calm inflammation, turning your deodorant step into a mini-skincare treatment for your pits.</p>"
+          }
+        },
+        "tab_content_xQbYdG": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will it stain my shirts or leave white chalky marks?",
+            "text": "<p>A: One of the best things about Deodorant Cream is that it goes on totally clear and invisible. It doesn't leave any annoying stains in your shirts (like most deodorants) and doesn't leave that white chalky residue either (which everybody hates). It glides on your pits nice and silky smooth too, so it doesn't feel sandy or greasy going on.</p>"
+          }
+        },
+        "tab_content_fh74Kp": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: What do Atomfresh deodorant scents smell like?",
+            "text": "<p>A: Every Atomfresh scent is crafted like a personal mood — blending nature-inspired notes with a touch of everyday elegance.<br/><br/><strong>Rose Freesia Oud</strong> – Elegant and refined. Juicy blackberry and fresh freesia meet romantic rose, wrapped in rich oud, warm amber, and soft woods. Feels like walking into a boutique flower shop on a crisp autumn day.<br/><br/><strong>Ocean Breeze</strong> – Crisp and refreshing. Sea salt and sparkling citrus open into white florals and a whisper of driftwood. Like breathing in the ocean air on a sunny morning by the shore.<br/><br/><strong>Comfy Woody</strong> – Warm and grounding. Smooth sandalwood and cedar are softened by creamy vanilla and musk. The scent of a freshly brewed coffee in a cozy cabin wrapped in a blanket.<br/><br/><strong>Sweet Jam Jasmine</strong> – Lush and playful. Ripe berries and candied fruits blend with delicate jasmine petals. Imagine opening a jar of berry preserves on a warm summer afternoon.</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: What makes Atomfresh different from other natural deodorants?",
+            "text": "<p>A: We combine high-performance odor control with fine fragrance–level scents and a silky-skin feel. No stickiness, no “grit.”</p>"
+          }
+        },
+        "tab_content_9HyeKB": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: Will it irritate my skin?",
+            "text": "<p>A: No. We use soothing bisabolol and licorice root extract to calm redness and protect sensitive skin, including post-shave use.</p>"
+          }
+        },
+        "tab_content_QBrpbi": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I'm tired of 'natural' scents that smell like a health food store. What's the vibe here?",
+            "text": "<p>A: We skipped the basic essential oils. Our fragrances are complex, layered, and \"perfume-grade.\" You'll experience a sophisticated scent profile that feels expensive, not earthy or medicinal.</p>"
+          }
+        },
+        "tab_content_wGUTNK": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I hate the feeling of thick, pasty creams under my arms. Does this feel like a heavy lotion?",
+            "text": "<p>A: Not at all. We avoided the heavy waxes found in traditional creams. Using C15-19 Alkane and Octyldodecanol, we created a \"weightless water-cream\" texture. It absorbs instantly, leaving a silky, powdery finish that feels like your skin—just better.</p>"
+          }
+        },
+        "tab_content_BP77rW": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Most cream deodorants turn into a milky white mess when I start to sweat. Will this ruin my gym look?",
+            "text": "<p>A: That \"milky drip\" happens when products aren't properly emulsified. Our Cream uses a sophisticated Sorbitan Olivate system that stays locked onto your skin. Even during an intense workout, it remains invisible—no white streaks, no embarrassment.</p>"
+          }
+        },
+        "tab_content_WMUrLD": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Natural creams usually stop working by lunchtime. How does yours actually last?",
+            "text": "<p>A: We don't rely on just one ingredient. We use a \"Triple-Threat\" odor neutralizer: Zinc Ricinoleate (traps odor), Zinc Gluconate (inhibits bacteria), and Undecylenoyl Glycine. It’s science-backed endurance that handles 72 hours of freshness.</p>"
+          }
+        },
+        "tab_content_wUPpnV": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: I've had cream deodorants 'pill' or roll into little balls under my arms. Why does yours stay smooth?",
+            "text": "<p>A: Pilling happens due to poor absorption. We included Calcium Starch Octenylsuccinate, a premium, modified starch that ensures the cream grips the skin smoothly and dries down to a velvety matte finish without clumping.</p>"
+          }
+        },
+        "tab_content_HDbzrn": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does it contain any hidden alcohols that will sting after I shave?",
+            "text": "<p>A: Zero drying alcohols. We use Propanediol (plant-derived) to keep the formula stable and skin-friendly. No sting, just soothing comfort even on freshly shaved skin.</p>"
+          }
+        },
+        "tab_content_T6VbCn": {
+          "type": "tab_content",
+          "disabled": true,
+          "settings": {
+            "question": "Q: My skin gets dry and itchy from deodorants. Is this hydrating?",
+            "text": "<p>A: Yes. We added Trehalose (the 'resurrection sugar') and Bisabolol. They provide deep hydration and calm inflammation, turning your deodorant step into a mini-skincare treatment for your pits.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_9WExQE",
+        "tab_content_eWYgCz",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_UCaYTC",
+        "tab_content_V8xDDT",
+        "tab_content_9mLhQU",
+        "tab_content_xQbYdG",
+        "tab_content_fh74Kp",
+        "tab_content_ghazyH",
+        "tab_content_9HyeKB",
+        "tab_content_QBrpbi",
+        "tab_content_wGUTNK",
+        "tab_content_BP77rW",
+        "tab_content_WMUrLD",
+        "tab_content_wUPpnV",
+        "tab_content_HDbzrn",
+        "tab_content_T6VbCn"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "template_product_recommendations_Q9HHKc": {
+      "type": "template--product--recommendations",
+      "disabled": true,
+      "settings": {
+        "product_recommendations_heading": "You may also like",
+        "product_recommendations_description": "",
+        "layout_style": "slider",
+        "products_to_show": 4,
+        "grid-desktop": 4,
+        "grid-mobile": "2",
+        "colors": "white"
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_thAX4q": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_tXAYcT": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_tXAYcT"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "video_video_product_mxxLxm",
+    "custom_product_img_HiaEgK",
+    "custom_detail_block_4_BAeNb4",
+    "custom_detail_block_2_mereHr",
+    "custom_product_img_69WNQg",
+    "custom_button_module_n9kT7W",
+    "custom_product_img_wkCGXg",
+    "custom_detail_block_3_fpkj6x",
+    "image_slideshow_LYNwzT",
+    "custom_product_img_MT7pMy",
+    "text_rich_text_Ky8PDK",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "template_product_recommendations_Q9HHKc",
+    "270752082941473896",
+    "image_slideshow_thAX4q"
+  ]
+}

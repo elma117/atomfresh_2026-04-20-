@@ -1,0 +1,145 @@
+
+{% liquid 
+  assign menu = linklists[section.settings.main_linklist]
+%}
+
+{% if settings.header-border-color != 'rgba(0,0,0,0)' %}
+  {% style %}
+    .site-nav__dropdown.mega-menu-dropdown {
+      top: calc(100% + 1px);
+    }
+  {% endstyle %}
+{% endif %}
+
+{% for link in menu.links %}
+  {% assign link-title = link.title | strip | downcase %}
+  {% assign is-mega-menu = false %}
+  {% assign is-active = false %}
+
+  {% if link.url == request.path %}
+    {% assign is-active = true %}
+  {% endif %}
+
+  {% if link.links != blank %}
+    {% if mega_menu %}
+      {% for block in section.blocks %}
+        {% assign block-title = block.settings.mega-menu | strip | downcase %}
+        {% if block-title == link-title %}
+          {% assign is-mega-menu = true %}
+          {% assign mega-menu-block = block %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
+<style>
+.custom-nav{
+  font-family: var(--header-font-stack);
+}  
+
+
+</style>
+    
+    <li  class= "{% if is-mega-menu %} mega-menu{% endif %} {% if is-active %} at{% endif %}">
+      <a href="{{ link.url }}" class="">
+        <div class="">
+          <span class="">
+            {{ link.title }} 
+          </span>
+        </div>
+      </a>
+
+      {% liquid 
+        assign has_subdropdowns = false
+        for sub_link in link.links
+          if sub_link.levels > 0
+            assign has_subdropdowns = true
+          endif
+        endfor
+      %}
+
+      <ul 
+        class=""
+      >
+        {% if is-mega-menu %}
+          <div class="container" style="display:none;">
+            {% render 'mega-menu' with mega-menu-block, link: link %}
+          </div>
+        {% else %}
+          {% for sub_link in link.links %}
+            {% if sub_link.levels > 0 %}
+              <li class="" aria-haspopup="true">
+                <a href="{{ sub_link.url }}" class="">
+                  <div class="">
+                    <div>
+                      <span class="">
+                        {{ sub_link.title | escape }} test123
+                      </span>
+                    </div>
+                    <span class="">{% render 'theme-icon' with icon: 'chevron_right' %}</span>
+                  </div>
+                </a>
+                <ul class="">
+                  {% for sub_sub_link in sub_link.links %}
+                    <li>
+                      <a href="{{ sub_sub_link.url }}" class="">
+                        <div class="">
+                          <div>
+                            <span class="">
+                              {{ sub_sub_link.title | escape }}
+                            </span>
+                          </div>
+                        </div>
+                      </a>
+                    </li>
+                  {% endfor %}
+                </ul>
+              </li>
+            {% else %}
+              <li>
+                <a href="{{ sub_link.url }}" class="">
+                  <div class="">
+                    <div>
+                      <span class="">
+                        {{ sub_link.title | escape }}
+                      </span>
+                    </div>
+                  </div>
+                </a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      </ul>
+    </li>
+
+  {% else %}
+    {% if mega_menu %}
+      {% for block in section.blocks %}
+        {% assign block-title = block.settings.mega-menu | strip | downcase %}
+        {% if block-title == link-title %}
+          {% assign is-mega-menu = true %}
+          {% assign mega-menu-block = block %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
+    <li class="{% if is-mega-menu %} mega-menu{% endif %} {% if is-active %} at{% endif %} {% if forloop.index0 == 0 %} border{% endif %}">
+      <a href="{{ link.url }}" class="">
+        <div class="">
+          <span class="{% if forloop.index0 == 0 %} color{% endif %}">
+            {{ link.title }}
+          </span>
+        </div>
+      </a>
+
+      {% if is-mega-menu %}
+        <ul style="display:none;">
+          <div class="container">
+            {% render 'mega-menu' with mega-menu-block, link: link %}
+          </div>
+        </ul>
+      {% endif %}
+    </li>
+  {% endif %}
+{% endfor %}
+

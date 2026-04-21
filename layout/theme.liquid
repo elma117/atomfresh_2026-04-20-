@@ -1,0 +1,989 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}">
+  
+  
+<head>
+
+  {% comment %} 添加了预链接，提升了图片加载速度 {% endcomment %}
+  <link rel="preconnect" href="https://www.atomfresh.com">
+  <link rel="preconnect" href="https://cdn-pop.vitals.app" crossorigin>
+
+  {% comment %} <link rel="preconnect" href="https://ufe.helixo.co"> {% endcomment %}
+  {% comment %} <link rel="preconnect" href="https://connect.facebook.net"> {% endcomment %}
+  {% comment %} <link rel="preconnect" href="https://cdn-sf.vitals.app"> {% endcomment %}
+  {% comment %} <link rel="dns-prefetch" href="https://ufe.helixo.co"> {% endcomment %}
+
+  {% comment %} Leon 2025-12-9 {% endcomment %}
+  {% comment %} <link rel="dns-prefetch" href="https://connect.facebook.net"> {% endcomment %}
+  {% comment %} Leon 2025-12-9 {% endcomment %}
+
+  {% comment %} <link rel="dns-prefetch" href="https://cdn-sf.vitals.app"> {% endcomment %}
+  {% comment %} <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin> {% endcomment %}
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+
+
+  <!-- BEAE-GLOBAL-FONT --> 
+  {% capture the_snippet_global_font %}{% include 'beae-global-font' %}{% endcapture %} {% unless the_snippet_global_font contains 'Liquid error' %} {{ the_snippet_global_font }} {% endunless %} 
+  <!-- END BEAE-GLOBAL-FONT -->
+
+{% comment %} {%  render 'thumbnail-scrollbar' %} {% endcomment %}
+
+	{% render 'pandectes-rules' %}
+	
+	
+	{% comment %}  {% endcomment %}
+  {% render 'opt' %}
+
+  
+  {% comment %} leon 2026-2-26 {% endcomment %}
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NVR7D59N');</script>
+  <!-- End Google Tag Manager -->	
+  {% comment %} leon 2026-2-26 {% endcomment %}
+
+  <meta name="google-site-verification" content="74OIj8GNNfN0t6Ds6v0x7RHsApB02RMi7zgswe9ixEA" />
+  <meta name="google-site-verification" content="agiHX01Ns9QtujFgQQ9rSJkZg8nA3-pE6DjImSHSAMA" /> 
+  <meta name="google-site-verification" content="gPLyUnkMimfKF_W3MOcPWlf-4d29B1xS06mLIZ0Qy0k" />
+
+  <meta name="facebook-domain-verification" content="6kwcbsysj1m16h69y1d0ly9a2lmcc7" />	
+  <meta name="facebook-domain-verification" content="7k9mjbb03izxxoxw2jlz6490vjyvww" />
+
+
+  {% comment %} leon 2025-11-12 {% endcomment %}
+  {% comment %} 组织结构化数据 {% endcomment %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AtomFresh",
+      "url": "https://www.atomfresh.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.atomfresh.com/cdn/shop/files/20241111-173407.png?v=1731317707",
+        "width": "100",
+        "height": "81"
+      },
+      "description": "Shop AtomFresh for premium, all-natural body deodorants like the AtomFresh Whole Body Deodorant. Experience all-day freshness, confidence, and health with our chemical-free, eco-friendly deodorants for men and women. Stay fresh naturally with AtomFresh.",
+      "sameAs": [
+        "https://www.facebook.com/atomfreshofficial/",
+        "https://www.instagram.com/atomfresh_official/",
+        "https://www.youtube.com/@ATOMFRESHOFFICIAL"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Service",
+        "email": "info@atomfresh.com"
+      }
+    }
+  </script>
+
+  {% comment %} 
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AtomFresh",
+      "url": "https://www.atomfresh.com",
+      "logo": "https://www.atomfresh.com/cdn/shop/files/20241111-173407.png?v=1731317707"
+    }
+  </script> 
+  {% endcomment %}
+  {% comment %} leon 2025-11-10 {% endcomment %}
+  
+  <script type="text/javascript" async="" src="https://cdn-app.sealsubscriptions.com/shopify/public/js/sealsubscriptions.js?shop=atomfreshlab.myshopify.com"></script>
+  
+  <!-- BEGIN MerchantWidget Code -->
+  <script id='merchantWidgetScript'src="https://www.gstatic.com/shopping/merchant/merchantwidget.js"defer></script>
+  <script type="text/javascript">
+    merchantWidgetScript.addEventListener('load', function () {
+        merchantwidget.start({
+        position: 'RIGHT_BOTTOM'
+      });
+    });
+  </script>
+  <!-- END MerchantWidget Code -->
+
+  <!-- Basic page needs ================================================== -->
+  <meta charset="utf-8">
+  {%- comment -%}DemoStoreRequirements{%- endcomment -%}
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	
+
+  {%- unless settings.type_header_font.system? -%}
+    
+  {%- endunless -%}
+
+
+  {% comment %} <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/playfair_display/playfairdisplay_n4.9cf7fc4f6a5a48eb27738cad395f0eba18922755.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=33454ba63e4bd4b61477c66a8e7d6bd7261f942fcc75166d0a343c9c654cdc23" type="font/woff2" crossorigin> {% endcomment %}
+  {% comment %} <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.e2fdd168541a5add2d1a8d6f2b89b09c9c9e690d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c03bbee83e02620fae5a0532947cdc36d5451b0ee47f577118f7881ee9ce0c5a" type="font/woff2" crossorigin> {% endcomment %}
+  {% comment %} <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.934accbf9f5987aa89334210e6c1e9151f37d3b6.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=cc9c659ac81d9a07de1eaf1c3608861ad42c3c1654e53bf68f7465db4582f0d0" type="font/woff2" crossorigin> {% endcomment %}
+  {% comment %} <link rel="preload" as="font" href="//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d" type="font/woff2" crossorigin> {% endcomment %}
+    
+
+  <!-- font  -->
+  <style>
+    @font-face {
+      font-family: "PoppinsL";
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i4.a7e8d886e15d5fb9bc964a53b3278effbf270e9c.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=e3484fabae430ed8a5445ea8afba4b7451c7edb13e071f3023821fada6bdbf02") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i4.e87de252199e27825a41bf81646996685d86452d.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=0b270ff686e9e38e1f246bdc228a866129ae8062dc26d1a099851cb5132afca6") format("woff");
+    }
+  
+    @font-face {
+      font-family: Poppins;
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.934accbf9f5987aa89334210e6c1e9151f37d3b6.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=cc9c659ac81d9a07de1eaf1c3608861ad42c3c1654e53bf68f7465db4582f0d0") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n4.ee28d4489eaf5de9cf6e17e696991b5e9148c716.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=f9981d6c40aa9b0ef44edbc56485395e7eb4aaa2cf6a784f1b1404d9ebbc785e") format("woff");
+    }
+    
+    @font-face {
+      font-family: Poppins;
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.e2fdd168541a5add2d1a8d6f2b89b09c9c9e690d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c03bbee83e02620fae5a0532947cdc36d5451b0ee47f577118f7881ee9ce0c5a") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n6.6d62d2d0f11a9ff578d200ad2154f9860db165c1.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=6ca6263d034cea03b764c3d7aeeb4d705678e5f2ed8daefa258517d6a5ad0968") format("woff");
+    }
+  
+    @font-face {
+      font-family: "PoppinsL";
+      font-weight: 700;
+      font-style: italic;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.4f85a5d51a1aecf426eea47ac4570ef7341bfdc1.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=ac514e3cfdfb8789d2f9d91a2158be3ed31616049f8a34f7d257d3a233f02b3e") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.aff3a08a92d1c136586c611b9fc43d357dfbbefe.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c0e744f19a47c6c84b025243b7d371b7ab2c42566baea9b679428dd5df5e8cf1") format("woff");
+    }
+
+    @font-face {
+      font-family: Poppins;
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+    }
+
+    @font-face {
+      font-family: Poppins;
+      font-weight: 900;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n9.ab53309b7e3c2539cb1143634ba608d71386523c.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=1ea7be6b0ce4661de96e5fb95a36ad48622331ac02027508095c91d84685c0ce") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n9.078941d662fb73e03e458f69933d3c3f76d0907f.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=140020f4c204b85dd24348d9defacc34bee558121af2add728c2e95ba606a65f") format("woff");
+    }
+    
+    /*  Poppins n5 font */
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.fc8eae64d8f1b5d2b8c42b45ddc0749aff4750a6.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=88492a0549b13650b1c3a5f4a6d5f93781daa6a6d544ae89ca8ea14df4e2e2cb") format("woff");
+    }
+
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.25334cd7ff48c81cfd51a6bc5a81d92a1b4d4501.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=4838b6ade39c98c4f09dbd6fda722acb7f53d7324be69864b90d89e373d03b4d") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n5.fc8eae64d8f1b5d2b8c42b45ddc0749aff4750a6.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=88492a0549b13650b1c3a5f4a6d5f93781daa6a6d544ae89ca8ea14df4e2e2cb") format("woff");
+    }
+
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+    }
+
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.58aca33913fc6666cc9e8a53f6b16ec5c3c05a3f.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=642eac305d9cd658e40801a7f7954fcecbcb6275e18a1cd15e7ea8bfc91eb672") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_n7.59016f931f3f39434d2e458fba083eb7db7a07d9.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=126430e60a022f38e781d948d66c14a60d275f11aa8cedcf0c8fe23c47246f3e") format("woff");
+    }
+
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 500;
+      font-style: italic;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i5.7a2d84979134c226101806900bea600c71eeb63d.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=529c3ecf876276caedcd8eb4e877a1e1633666dce3293baff28effb6d77ccc6c") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i5.8671d7a1ea0c17aae512b84c1f6f06c5ca63dd49.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=238845e1e294fb15be0e5a379df372d417d132d3b0cfd9c3674412da7be8a0ff") format("woff");
+    }
+
+    @font-face {
+      font-family: "Poppins Medium";
+      font-weight: 700;
+      font-style: italic;
+      font-display: swap;
+      src: url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.4f85a5d51a1aecf426eea47ac4570ef7341bfdc1.woff2?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=ac514e3cfdfb8789d2f9d91a2158be3ed31616049f8a34f7d257d3a233f02b3e") format("woff2"),
+          url("//www.atomfresh.com/cdn/fonts/poppins/poppins_i7.aff3a08a92d1c136586c611b9fc43d357dfbbefe.woff?h1=YXRvbWZyZXNobGFiLmFjY291bnQubXlzaG9waWZ5LmNvbQ&h2=YXRvbWZyZXNoLmNvbQ&h3=YXRvbWZyZXNobGFiLmNvbQ&hmac=c0e744f19a47c6c84b025243b7d371b7ab2c42566baea9b679428dd5df5e8cf1") format("woff");
+    }
+  </style>  
+
+
+  {% comment %} Leon 2026-1-21 {% endcomment %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11480466287"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-11480466287');
+  </script>
+  {% comment %} Leon 2026-1-21 {% endcomment %}
+
+  
+  {{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {{ 'photoswipe.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% comment %} Yanice 2025-11-28 {% endcomment %}
+  {{ 'theme.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% comment %} Yanice 2025-11-28 {% endcomment %}
+  {{ 'custom.css' | asset_url | stylesheet_tag: preload: true }}
+
+  {% if settings.animations_enabled %}
+    {{ 'animate.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% endif %}
+
+  {% if settings.popup--enable %}
+    {{ 'fancybox.min.css' | asset_url | stylesheet_tag: preload: true }}
+  {% endif %}
+
+  {% if settings.favicon != blank %}
+    <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}">
+    <link rel="apple-touch-icon-precomposed" sizes="180x180" href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ settings.favicon | image_url: width: 32, height: 32, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="194x194" href="{{ settings.favicon | image_url: width: 194, height: 194, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ settings.favicon | image_url: width: 192, height: 192, crop: 'center' }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ settings.favicon | image_url: width: 16, height: 16, crop: 'center' }}">
+  {% endif %}
+
+  {%- unless settings.type_header_font.system? -%}
+    {% # theme-check-disable AssetPreload %}
+    {% comment %} Yanice 2025-11-28：去掉 rel="preload" {% endcomment %}
+    <link as="font" href="{{ settings.type_header_font | font_url }}" type="font/woff2" crossorigin>
+    {% # theme-check-enable AssetPreload %}
+  {%- endunless -%}
+  {%- unless settings.type_base_font.system? -%}
+    {% # theme-check-disable AssetPreload %}
+    {% comment %} Yanice 2025-11-28：去掉 rel="preload" {% endcomment %}
+    <link as="font" href="{{ settings.type_base_font | font_url }}" type="font/woff2" crossorigin>
+    {% # theme-check-enable AssetPreload %}
+  {%- endunless -%}
+
+  <!-- Title and description ================================================== -->
+  <title>{{ page_title }}</title>
+
+  {% if page_description %}
+  <meta name="description" content="{{ page_description | escape }}">
+  {% endif %}
+
+
+  <!-- Helpers ================================================== -->
+  {% render 'social-meta-tags' %}
+  <link rel="canonical" href="{{ canonical_url }}"/>
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> -->
+  {% comment %} <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0"> {% endcomment %}
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="{{ settings.color_primary }}">
+
+  <!-- CSS ================================================== -->
+  {% render 'css-variables' %}
+  {% style %}
+    *,
+    *::before,
+    *::after {
+      box-sizing: inherit;
+    }
+
+    html {
+      box-sizing: border-box;
+      background-color: var(--body-color);
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background-color: var(--body-color);
+      min-height: 100%;
+      margin: 0;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      grid-template-columns: 100%;
+      overflow-x: hidden;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    .sr-only-focusable:active, .sr-only-focusable:focus {
+      position: static;
+      width: auto;
+      height: auto;
+      margin: 0;
+      overflow: visible;
+      clip: auto;
+    }
+
+    .no-js .disclaimer{
+      display:none !important;
+    }
+
+    header.site-header{
+      /* min-height:104px; */
+    } 
+    
+    @media screen and (max-width: 989px) {
+        header.site-header{
+          /* min-height: 92px; */
+      } 
+    }
+  {% endstyle %}
+
+  <!-- Header hook for plugins ================================================== -->
+  {% comment %} {%- if tinyscript -%}{{ content_for_header }}{%- else -%}{% render 'tiny-script-control' %}{%- endif -%} {% endcomment %}
+  {% comment %} Yanice 2026-01-12 {% endcomment %}
+  {{ content_for_header }}
+  {% comment %} {% render 'content_for_header' %} {% endcomment %}
+
+  <script type="text/javascript" load>
+		window.wetheme = {
+			name: 'Flow',
+			webcomponentRegistry: {
+        registry: {},
+				checkScriptLoaded: function(key) {
+					return window.wetheme.webcomponentRegistry.registry[key] ? true : false
+				},
+        register: function(registration) {
+            if(!window.wetheme.webcomponentRegistry.checkScriptLoaded(registration.key)) {
+              window.wetheme.webcomponentRegistry.registry[registration.key] = registration
+            }
+        }
+      }
+    };
+	</script>
+
+  {% if template contains 'customers' %}
+    {% # theme-check-disable ParserBlockingScriptTag %}
+    {{ 'shopify_common.js' | shopify_asset_url | script_tag }}
+    {% # theme-check-enable ParserBlockingScriptTag %}
+  {% endif %}
+
+  {% comment %} leon 2025-11-13 {% endcomment %}
+  {% if template.name == 'article' %}
+    <script src="{{ 'textSlideshow.js' | asset_url }}" defer></script>
+    {% comment %} <script src="{{ 'textSlideshow.js' | asset_url }}" defer="defer"></script> {% endcomment %}
+  {% endif %}
+  {% comment %} leon 2025-11-13 {% endcomment %}
+
+  {% comment %} {% if page_requires_swiper_js contains 'true' %} {% endcomment %}
+  {% comment %} {{ 'swiper-bundle.min.js' | asset_url | script_tag }} {% endcomment %}
+  {% comment %} {% endif %} {% endcomment %}
+  {% comment %} <script type="text/javascript" src="{{ 'swiper-bundle.min.js' | asset_url }}"></script> {% endcomment %}
+
+  <script load>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+  {% comment %} Modify the pop-up loading time, do not delete it {% endcomment %}
+
+  {% capture boostersnippet %}{% include "booster-apps-common" %}{% endcapture %}{% unless boostersnippet contains "Liquid error" %}{{ boostersnippet }}{% endunless %}
+
+  {% include 'dadao_reviews_core.liquid' %}
+
+  {% comment %} leon 2025-11-13 {% endcomment %}
+  <link 
+    rel="stylesheet" 
+    href="https://www.atomfresh.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css" 
+    media="print" 
+    onload="this.media='all'">
+
+  <script>
+  (function() {
+      function loadCSS() {
+          var link = document.createElement('link');
+          link.rel = 'stylesheet';
+          link.href = 'https://www.atomfresh.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css';
+          document.head.appendChild(link);
+      }
+
+      if ('requestIdleCallback' in window) {
+          requestIdleCallback(loadCSS);
+      } else {
+          window.addEventListener('load', loadCSS);
+      }
+  })();
+  </script>
+  {% comment %} leon 2025-11-13 {% endcomment %}
+
+{%- render 'dadao_reviews_core' -%}
+</head>
+
+{% comment %}
+  Add the page template as a class for easy page or template specific styling.
+{% endcomment %}
+<body id="{{ page_title | handle }}" class="{% if template == 'page.contact' %}contact-page {% endif %}{% if customer %}customer-logged-in {% endif %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% unless settings.animations_enabled %} animations-disabled{% endunless %}{% if settings.page_fade_enabled %} page-fade{% endif %}{% if settings.color_body_bg == settings.header-bg-color %} white--match{% endif %}{% if settings.product-grid != 'natural' %} images-aspect-ratio{% endif %} ">
+
+  <!-- SLIDE CART EDITS - START -->
+  <script>
+    function scAddListeners () {
+      document.addEventListener('click', e => {
+        if (e.target.matches('.custom-product-add button.custom-add-btn, .custom-product-add button.custom-add-btn *, .vtl-product-card .vtl-product-card__atc-button, .vtl-product-card .vtl-product-card__atc-button *')) {
+          setTimeout(() => {
+            window.SLIDECART_OPEN();
+            window.SLIDECART_UPDATE();
+          }, 800);
+        }
+      });
+      
+      // open slide cart on pdp upsell atc
+      
+      let scIntervalCounter = 0;
+      
+      const scInterval = setInterval(() => {
+        scIntervalCounter++;
+        const crossSellElement = document.querySelector('product-cross-sell');
+        
+        if (crossSellElement) {
+          clearInterval(scInterval);
+          
+          const crossSellShadowRoot = crossSellElement.shadowRoot;
+          crossSellShadowRoot.addEventListener('click', e => {
+            if (e.target.matches('button.action-add, button.action-add *')) {
+              setTimeout(() => {
+                window.SLIDECART_OPEN();
+                window.SLIDECART_UPDATE();
+              }, 800);
+            }
+          });
+        } else if (scIntervalCounter >= 15) {
+          clearInterval(scInterval);
+        }
+      }, 1000);
+    }
+  
+    function scSyncCartCounts (count) {
+      const headerCartCounts = document.querySelectorAll('a.cart-count-enabled.shopping-cart .cart-item-count-bubble');
+      
+      headerCartCounts.forEach(cartCountEl => {
+        if (count > 0) {
+          cartCountEl.classList.remove('hide');
+        } else {
+          cartCountEl.classList.add('hide');
+        }
+      });
+    }
+  
+    window.SLIDECART_LOADED = cart => {
+      scAddListeners();
+
+      {% comment %} 添加可访问性标签 {% endcomment %}
+        const overlay = document.querySelector('.slidecarthq-overlay');
+        if (overlay) {
+          overlay.setAttribute('aria-label', 'Close shopping cart');
+        }
+    }
+  
+    window.SLIDECART_UPDATED = cart => {
+      scSyncCartCounts(cart.item_count);
+    }
+  </script>
+  <!-- SLIDE CART EDITS - END -->
+
+  <noscript>{{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag }}</noscript>
+  <noscript>{{ 'photoswipe.min.css' | asset_url | stylesheet_tag }}</noscript>
+  {% if settings.animations_enabled %}
+  	<noscript>{{ 'animate.min.css' | asset_url | stylesheet_tag }}</noscript>
+  {% endif %}
+  {% if settings.popup--enable %}
+  	<noscript>{{ 'fancybox.min.css' | asset_url | stylesheet_tag }}</noscript>
+  {% endif %}
+  <noscript>{{ 'custom.css' | asset_url | stylesheet_tag }}</noscript>
+
+  {% comment %}
+  Cart Drawer, also used by 'Quick View', and 'Search'
+  {% endcomment %}
+  {% render 'right-drawer' %}
+
+  <div id="DrawerOverlay" class="drawer-overlay"></div>
+
+  <div id="PageContainer" data-editor-open="{{ request.design_mode }}" data-cart-action="{{ settings.ajax_cart_method }}" data-language-url="{{ localization.language.root_url }}">
+    <div class="no-js disclaimer">
+      <p>This store requires javascript to be enabled for some features to work correctly.</p>
+    </div>
+
+    {% sections 'header-group' %}
+{% comment %}
+   {% if settings.enable_breadcrumbs %}
+      {% unless template == 'index' or template == 'cart' or template == 'search' %}
+        {% unless template.name == 'collection' or template == 'list-collections' or template contains 'contact' or template.name == 'product' %}
+          <div id="breadcrumbs" class="wrapper-padded">
+            {% render 'breadcrumb' %}
+          </div>
+        {% endunless %}
+      {% endunless %}
+    {% endif %} 
+ {% endcomment %}
+    {% if template == 'index' %}
+      <div class="flow-homepage">
+    {% elsif template == 'cart' or template contains 'customers/' %}
+      <div class="main-content page-main--wrapper">
+    {% else %}
+      <div class="wrapper main-content page-main--wrapper">
+    {% endif %}
+
+        {{ content_for_layout }}
+      </div>
+  </div>
+
+  <div class="footer-wrapper">
+      {% sections 'footer-group' %}
+    </div>
+  
+  {% comment %} leon 2025-11-13 {% endcomment %}
+
+  <script type="module" src="{{ 'theme.min.js' | asset_url }}" defer ></script>
+  <script src="{{ 'SafeLoadScripts.js' | asset_url }}" defer></script>
+
+
+  {% comment %} <script defer type="module" src="{{ 'theme.min.js' | asset_url }}" load></script>
+  <script defer src="{{ 'SafeLoadScripts.js' | asset_url }}"></script> {% endcomment %}
+
+  {% comment %} leon 2025-11-13 {% endcomment %}
+
+  {% if settings.popup--enable %}
+    {% render 'popup' %}
+  {% endif %}
+
+  {% if settings.enable_verification_popup %}
+    {% render 'verification-popup' %}
+  {% endif %}
+
+  {% render 'back-to-top-button' %}
+
+  <script type="application/json" id="wetheme-global">
+    {
+      {% comment %}Translations that will be used in javascript section handling{% endcomment %}
+      "translations": {
+        "addToCart": {{ 'products.product.add_to_cart' | t | json }},
+        "added": {{ 'products.product.added' | t | json }},
+        "soldOut": {{ 'products.product.sold_out' | t | json }},
+        "unavailable": {{ 'products.product.unavailable' | t | json }},
+        "no_results_html": {{ 'general.search.no_results_html' | t | json }},
+        "results_for_html": {{ 'general.search.results_for_html' | t | json }},
+        "products": {{ 'general.search.products' | t | json }},
+        "pages": {{ 'general.search.pages' | t | json }},
+        "collections": {{ 'general.search.collections' | t | json }},
+        "articles": {{ 'general.search.articles' | t | json }},
+        "suggestions": {{ 'general.search.suggestions' | t | json }},
+        "quick_shop": {{ 'products.product.quick_shop' | t | json }},
+        "view_options": {{ 'products.product.view_options' | t | json }},
+        "read_more_html": {{ 'products.product.read_more_html' | t | json }},
+        "read_less_html": {{ 'products.product.read_less_html' | t | json }},
+        "youve_viewed": {{ 'collections.paginate.youve_viewed' | t | json }},
+        "load_more": {{ 'collections.paginate.load_more' | t | json }},
+        "productAdded": {{ 'products.product.added' | t | json }},
+        "loading": {{ 'collections.paginate.loading' | t | json }},
+        "giftwrap_label": {{ 'products.general.giftwrap_label' | t | json }},
+        "yes": {{ 'products.general.yes' | t | json }},
+        "days": {{ 'general.time.days' | t | json }},
+        "hours": {{ 'general.time.hours' | t | json }},
+        "minutes": {{ 'general.time.minutes' | t | json }},
+        "seconds": {{ 'general.time.seconds' | t | json }}
+      },
+      "moneyFormat": {{ shop.money_format | json }},
+      "giftwrapProduct": {{ settings.giftwrap_product_selector | json }}
+    }
+  </script>
+  {% if request.design_mode %}<script src="{{ 'theme-editor.js' | asset_url }}" defer></script>{% endif %}
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NVR7D59N"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+        
+
+ 
+
+
+
+ 
+
+
+<a href="https://review.wsy400.com" style="display: none;">Dadao proudct review</a >
+<a href="https://review.wsy400.com" style="display: none;">Shopify review</a >
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+    function findShopifySectionRoot(element) {
+      let current = element;
+
+      while (current && current !== document) {
+        if (current.classList.contains('shopify-section')) {
+          return current;
+        }
+        current = current.parentElement;
+      }
+
+      return null; // 没有找到
+    }
+
+    // 获取页面中第一个 .root_comment_div 元素
+    const commentDiv = document.querySelector('.root_comment_div');
+
+    if (commentDiv) {
+      const shopifySection = findShopifySectionRoot(commentDiv);
+      if (shopifySection) {
+        const container = shopifySection.children[0];
+        container.style.background = '#F6F6F6';
+        container.style.padding = '60px 0';
+      }
+    }
+  });
+</script>
+
+{% comment %} Leon 2025-12-9 {% endcomment %}
+{% comment %} {{'tiny-img-link-preloader.js' | asset_url | script_tag }} {% endcomment %}
+<script src="{{ 'tiny-img-link-preloader.js' | asset_url }}" defer></script>
+{% comment %} Leon 2025-12-9 {% endcomment %}
+
+<!-- BEAE-FOOTER --> 
+{% comment %} {%- render 'beae_footer' -%} {% endcomment %}
+<!-- END BEAE-FOOTER -->
+<!-- BEAE-AB-SNIPPET --> 
+{% comment %} {%- render 'beae_ab_snippet' -%} {% endcomment %}
+<!-- BEAE-AB-SNIPPET -->
+
+</body>
+        
+        
+{% render 'preload-page' %}
+{% render 'bottom' %}
+
+{% comment %} Side shopping cart | Add the gift description for the Body Care Duo to the side shopping cart Yanice 20260122 {% endcomment %}
+{% render 'side-shopping-cart-addCongrats' %}
+{% comment %} Side shopping cart | Add the gift description for the Body Care Duo to the side shopping cart Yanice 20260122 {% endcomment %}
+</html>
+
+
+
+<script>
+  {% comment %} Side shopping cart | Modification button description Yanice 20260115 {% endcomment %}
+  const sideCartObserver = new MutationObserver(() => {
+    document.querySelectorAll('.footer-row').forEach(row => {
+      if (row.textContent.includes('Discounts')) {
+        row.style.display = 'none';
+      }
+    });
+
+    const btn = document.querySelector('#slidecart-checkout-form button[name="checkout"]');
+    if (btn && btn.textContent === 'Checkout') {
+      btn.textContent = 'Proceed to Secure Checkout';
+    }
+  });
+
+  sideCartObserver.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+  {% comment %} Side shopping cart | Modification button description Yanice 20260115 {% endcomment %}
+  
+  {% comment %} Side shopping cart | Hidden discount Yanice 20260115 {% endcomment %}
+  document.addEventListener("DOMContentLoaded", (event) => {
+    document.querySelectorAll('.footer-row').forEach(row => {
+      if (row.textContent.includes('Discounts')) {
+        row.style.display = 'none';
+      }
+    });
+  })
+  {% comment %} Side shopping cart | Hidden discount Yanice 20260115 {% endcomment %}
+</script>
+
+{% comment %} 找到购物车存在产品价格为 0 的产品 {% endcomment %}
+<script>
+  /**
+  * 简洁的零价商品清理函数
+  */
+  async function cleanZeroPriceItems() {
+    try {
+      {% comment %} console.log('开始清理零价商品...'); {% endcomment %}
+
+      // 1. 获取购物车数据
+      const cartResponse = await fetch('/cart.js');
+      if (!cartResponse.ok) throw new Error('获取购物车失败');
+      const cart = await cartResponse.json();
+
+      {% comment %} console.log('cart.items',cart.items); {% endcomment %}
+
+      // 2. 找出零价商品
+      const zeroPriceItems = cart.items.filter(item => {
+        const price = parseFloat(item.price) || 0;
+        const finalPrice = parseFloat(item.final_price) || 0;
+        const linePrice = parseFloat(item.line_price) || 0;
+        
+        return price === 0 || finalPrice === 0 || linePrice === 0;
+      });
+
+      {% comment %} console.log(`找到 ${zeroPriceItems.length} 个零价商品`); {% endcomment %}
+
+      if (zeroPriceItems.length === 0) {
+        {% comment %} console.log('购物车中没有零价商品'); {% endcomment %}
+        return [];
+      }
+
+      // 3. 逐个移除
+      const removedItems = [];
+      
+      for (const item of zeroPriceItems) {
+        try {
+          const response = await fetch('/cart/change.js', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+              id: item.key,
+              quantity: 0
+            })
+          });
+
+          if (response.ok) {
+            {% comment %} console.log(`已移除: ${item.title}`); {% endcomment %}
+            removedItems.push(item);
+            
+            // 等待300ms再处理下一个
+            await new Promise(resolve => setTimeout(resolve, 300));
+          }
+        } catch (error) {
+          console.error(`移除 ${item.title} 失败:`, error);
+        }
+      }
+
+      // 4. 显示结果
+      if (removedItems.length > 0) {
+        {% comment %} console.log(`已成功移除 ${removedItems.length} 个零价商品`); {% endcomment %}
+        location.reload(); // 刷新页面更新购物车显示
+      }
+
+      return removedItems;
+    } catch (error) {
+      {% comment %} console.error('清理过程出错:', error); {% endcomment %}
+      {% comment %} console.log('清理零价商品时出错: ' + error.message); {% endcomment %}
+      return [];
+    }
+  }
+
+  // 页面加载后添加按钮
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', cleanZeroPriceItems);
+  } else {
+    cleanZeroPriceItems();
+  }
+
+  {% comment %} const addCongratsObserver2 = new MutationObserver(() => {
+    cleanZeroPriceItems();
+  });
+
+  addCongratsObserver2.observe(document.body, {
+    childList: true,
+    subtree: true
+  }); {% endcomment %}
+
+  {% comment %} // 页面加载后开始监听
+  document.addEventListener('DOMContentLoaded', function() {
+    addClickListen();
+  });
+
+  // 如果DOM已经加载，直接执行
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addClickListen);
+  } else {
+    addClickListen();
+  } {% endcomment %}
+</script>
+
+<script>
+  {% comment %} 详情页底部加购按钮，在组合商品的加购的时候没有更新页眉的购物车数量 {% endcomment %}
+  document.addEventListener('click', function(event) {
+    const btn = event.target.closest('[data-essential-cart-element="add-to-cart-button"]');
+    const sku = event.target.closest('[data-essential-cart-element="variant-select"]');
+    if (btn && !sku) {
+      {% comment %} console.log('通过捕获阶段强行拦截点击！',document.querySelector('.product-details-product-title').textContent); {% endcomment %}
+
+      {% comment %} window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        'event': 'custom-add-btn', // 自定义事件名
+        'product_name': document.querySelector('.product-details-product-title').textContent, // 可选：携带参数
+        'value': document.querySelector('#ProductPrice .money').textContent
+      });
+      console.log('DataLayer 推送成功'); {% endcomment %}
+
+      setTimeout(() => {
+        fetch('/cart.js')
+          .then(res => res.json())
+          .then(cart => {
+            {% comment %} console.log('cart',cart,cart.item_count); {% endcomment %}
+            // 更新所有带有该类名的数字气泡
+            document.querySelectorAll('.cart-item-count-bubble').forEach(el => {
+              el.textContent = cart.item_count;
+            });
+          });
+      },2000)
+    }
+  }, true); // 注意这里的 true，开启捕获模式
+
+  {% comment %} document.addEventListener('click', function(event) {
+    const btn = event.target.closest('[data-essential-cart-element="add-to-cart-button"]');
+    // 注意：确保这里的 sku 逻辑正确，如果 sku 存在则不执行逻辑
+    if (btn) {
+      // 建议给个小延迟确保 Shopify 原生加购请求已发出
+      setTimeout(() => {
+        fetch(window.Shopify.routes.root + 'cart.js')
+          .then(res => res.json())
+          .then(cart => {
+            const count = cart.item_count;
+            const bubbles = document.querySelectorAll('.cart-item-count-bubble');
+            
+            if (bubbles.length > 0) {
+              bubbles.forEach(el => {
+                el.textContent = count;
+                // 如果主题有 hidden 类，记得移除
+                el.classList.remove('hidden'); 
+              });
+            } else {
+              // 如果找不到气泡（通常是购物车之前为0），可能需要刷新页面或调用主题自带的渲染函数
+              // 简单粗暴的方法：
+              // window.location.reload(); 
+              console.warn('未找到计数气泡元素，可能需要检查主题类名');
+            }
+          })
+          .catch(err => console.error('获取购物车失败:', err));
+      }, 500); // 500ms 通常足够原生产生反馈
+    }
+  }, true); {% endcomment %}
+
+  const stickyModuleObserver = new MutationObserver((mutations, obs) => {
+  const stickyModule = document.querySelector('[data-essential-cart-element="container-mobile"]');
+    if (stickyModule) {
+      // 1. 确保一旦找到模块，立刻先执行一次隐藏（双重保险）
+      hideSticky(stickyModule);
+      
+      // 2. 开始寻找那个不合群的插件按钮
+      initDynamicBtnObserver(stickyModule);
+      obs.disconnect();
+    }
+  });
+
+  stickyModuleObserver.observe(document.body, { childList: true, subtree: true });
+
+  function initDynamicBtnObserver(stickyModule) {
+    const btnSelector = '.ufe-checkout-btns, #AddToCart';
+    
+    // 专门监听按钮是否生成的 Observer
+    const btnWaiter = new MutationObserver((mutations, obs) => {
+      const btn = document.querySelector(btnSelector);
+      if (btn) {
+        bindScrollLogic(stickyModule, btn);
+        obs.disconnect(); // 找到按钮了，任务完成
+      }
+    });
+
+    btnWaiter.observe(document.body, { childList: true, subtree: true });
+  }
+
+  function bindScrollLogic(stickyModule, btn) {
+    const scrollObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        // 只有当按钮完全滑出视口顶部时，才显示加购条
+        if (!entry.isIntersecting && entry.boundingClientRect.top < 0) {
+          showSticky(stickyModule);
+        } else {
+          hideSticky(stickyModule);
+        }
+      });
+    }, { threshold: 0 });
+
+    scrollObserver.observe(btn);
+  }
+
+  // 3. 切换状态的函数
+  function showSticky(stickyModule) {
+    // 使用 'important' 覆盖初始 CSS
+    stickyModule.style.setProperty('--opacity', '1', 'important');
+    stickyModule.style.setProperty('--transform', 'none', 'important');
+    stickyModule.style.setProperty('visibility', 'visible', 'important');
+    stickyModule.style.setProperty('pointer-events', 'auto', 'important');
+  }
+
+  function hideSticky(stickyModule) {
+    // 恢复到隐藏状态
+    stickyModule.style.setProperty('--opacity', '0', 'important');
+    stickyModule.style.setProperty('--transform', 'translateY(115%)', 'important');
+    stickyModule.style.setProperty('visibility', 'hidden', 'important');
+    stickyModule.style.setProperty('pointer-events', 'none', 'important');
+  }
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // 检查是否在首页 (通过 body 的 class 判断是 Shopify 的常用做法)
+  const isHomePage = document.body.classList.contains('template-index');
+  const header = document.querySelector('.site-header');
+  
+  // 只有首页才执行这个监听逻辑
+  if (isHomePage && header) {
+    const heroBanner = document.querySelector('.custom-index-swiper-content');
+
+    if (heroBanner) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            // 在 Banner 内，移除背景类（恢复透明）
+            header.classList.remove('has-background');
+            header.classList.add('is-transparent');
+          } else {
+            // 滚出 Banner，添加背景类
+            header.classList.add('has-background');
+            header.classList.remove('is-transparent');
+          }
+        });
+      }, { threshold: 0 });
+
+      observer.observe(heroBanner);
+    }
+  }
+});
+{% comment %} window.addEventListener('scroll', function() {
+  const header = document.querySelector('.site-header');
+  const target = document.querySelector('.custom-product-wrap');
+  
+  if (target) {
+    const targetTop = target.getBoundingClientRect().top-300;
+    // 当模块顶部距离屏幕顶部小于等于 0（或者 Header 的高度）时
+    if (targetTop <= 0) {
+      header.classList.add('is-active');
+    } else {
+      header.classList.remove('is-active');
+    }
+  }
+}); {% endcomment %}
+</script>

@@ -1,0 +1,193 @@
+
+
+<style>
+html {
+  touch-action: manipulation;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+}
+.{{ section.id }}{
+ margin:{{ section.settings.margin }};
+  width:100%;
+  height:62vh;
+  overflow: hidden;
+}  
+.custom-video .wrap{
+      display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    align-content: center;
+}  
+.custom-video .wrap .pic{
+  width:40%;
+  height:62vh;
+   overflow: hidden; 
+}  
+.custom-video .wrap .pic img{
+  width:100%;
+  height:100%;
+       vertical-align: middle;
+    object-fit: cover;
+    object-position: center; 
+}  
+/* Video container takes full screen */
+.custom-video .video-container {
+    position: relative;
+    width: 60%;
+    height:62vh;  /* Full height of the viewport */
+    overflow: hidden;
+}
+
+/* The video takes full width and height */
+.custom-video .video-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Ensures the video covers the container without distortion */
+}
+
+  
+.custom-video-pc{
+  display:block;
+}
+.custom-video-phone{
+  display:none;
+}
+
+
+  
+@media only screen and (max-width: 1000px) {
+
+.{{ section.id }}{
+ margin:{{ section.settings.margin-m }};
+  height:auto;
+}
+  
+.custom-video .wrap .pic{
+  width:100%;
+  height:auto;
+}    
+.custom-video-pc{
+  display:none;
+}
+.custom-video-phone{
+  display:block;
+}
+  
+.custom-video .video-container{
+  width:100%;
+  height:auto;
+}
+  
+  
+}  
+</style>
+<div class="{{ section.id }}">
+<div class="custom-video">
+ <div class="wrap">
+  <div class="pic">
+      <!-- pc -->
+  <img src="{{  section.settings.image-pc | img_url: 'master' }}" class="custom-video-pc" alt="{{ section.settings.alt }}">
+  <!-- phone -->
+  <img src="{{ section.settings.image-phone | img_url: 'master' }}" class="custom-video-phone" alt="{{ section.settings.alt }}">
+    
+  </div> <!-- pic end  -->
+<div class="video-container">
+           {{ section.settings.video-pc | video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'video-background custom-video-pc' }}
+          {{ section.settings.video-phone| video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'video-background custom-video-phone' }}
+</div>
+
+</div> <!-- wrap end -->
+</div> 
+</div>  <!--section end -->
+  
+
+
+
+
+{% schema %}
+{
+  "name": "custom-pic-video",
+
+  "settings": [
+    {
+      "type": "header",
+      "content": "Video"
+    },
+
+    {
+          "type": "image_picker",
+          "id": "image-pc",
+          "label": "Image",
+           "info": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image-phone",
+          "label": "Image",
+           "info": "手机端图片"
+        },
+    
+    {
+      "type": "video",
+      "id": "video-pc",
+      "label": "Video",
+      "info": "电脑端视频"
+    },
+    {
+      "type": "video",
+      "id": "video-phone",
+      "label": "Video",
+       "info": "手机端视频"
+    },
+
+
+    {
+      "type": "text",
+      "id": "txt",
+      "label": "txt",
+      "info": "文本内容",
+    },
+
+    
+ 
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    
+    {
+    "type": "text",
+    "id": "margin",
+    "label": "margin",
+    "default": "0px 0px 0px 0px",
+    "info": "电脑端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+    },
+    {
+    "type": "text",
+    "id": "margin-m",
+    "label": "margin",
+    "default": "0px 0px 0px 0px",
+    "info": "手机端外边距顺序对应（上、右、下、左），格式0px 0px 0px 0px",
+    },
+
+
+
+
+  ],
+  "presets": [
+    {
+      "name":" custom-pic-video"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

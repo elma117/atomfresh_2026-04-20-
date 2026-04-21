@@ -1,0 +1,395 @@
+<!-- /templates/blog.liquid -->
+{% comment %}
+
+  Loop through a defined number of articles with the 'paginate' tag.
+  Don't forget to close the tag after your loop.
+
+{% endcomment %}
+
+{% paginate blog.articles by 6 %}
+
+{% comment %}
+  This template is also used for listing out articles of a specific tag.
+  You can change layouts or styles by checking if current_tags is true.
+{% endcomment %}
+<style>
+
+/* body {
+  cursor: url('data:image/svg+xml;utf8,\
+  <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10">\
+    <circle cx="5" cy="5" r="5" fill="lightgreen" /></svg>') 5 5, auto;
+}
+ */
+
+
+    /* body {
+      margin: 0;
+      cursor: none; 
+    }
+
+    #custom-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width:20px;
+      height:20px;
+      background-color: lightgreen;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transition: width 0.5s ease, height 0.5s ease;
+      transform: translate(-50%, -50%); 
+    }
+
+a{
+   cursor: none;
+}
+a:hover[
+  cursor: none;
+]  
+   */
+
+.blog-section .list .item{
+  cursor: pointer; /* 默认超链接样式（手指） */
+}
+  
+.blog-main--wrapper{
+      font-family: var(--header-font-stack);
+}
+ .blog-main--wrapper h3{
+     font-family: var(--header-font-stack);
+ } 
+.blog-main--wrapper p img{
+  width:auto;
+  height:auto;
+} 
+.blog-main--wrapper  img{
+    width:100%;
+  height:auto;
+}  
+
+.blog-section{
+  width:100%;
+  height:auto;
+  margin:0 0 100px 0;
+}  
+.blog-section .top{
+  max-width:80%;
+  width:80%;
+  height:auto;
+  padding:20px 0 0;
+  /* background: #000; */
+  text-align: left;
+      margin: 0 auto;
+}  
+.blog-section .top h1{
+  color:#000;
+  font-size:58px;
+  margin:0;
+  padding:0;
+  text-transform: capitalize;
+  font-weight: 600;
+}  
+  .blog-section .line{
+  width:100%;
+  height:1px;
+  margin:17px 0 20px;
+  background:#ccc;
+  }
+.blog-section .list{
+    max-width:80%;
+    width:100%;
+    margin:80px auto 80px;
+    display: flex;
+flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+}
+.blog-section .list .item{
+  width:31.33%;
+  height:auto;
+  margin:0 0 50px 0;
+  overflow: hidden;
+
+}
+.blog-section .list .item .img img{
+  width:100%;
+  height:auto;
+  /* max-height:270px; */
+  /* min-height:250px; */
+  vertical-align: middle;
+  object-fit: cover;
+}  
+.blog-section .list .item .time{
+  font-size:12px;
+  color:#000;
+  margin:25px 0 4px;
+
+}  
+.blog-section .list .item h2{
+    font-size:20px;
+    color: #000;
+    font-weight: 500;
+    -webkit-text-stroke: 0.3px #000;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient: vertical;
+    display: -moz-box;
+    -moz-line-clamp:2;
+    -moz-box-orient: vertical;
+    word-wrap: break-word;
+    /* word-break: break-all; */
+      word-break: normal;
+    white-space: normal;
+    width:90%;
+}
+.blog-section .list .item .txt{
+  
+     font-size:12px;
+      overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient: vertical;
+    /* display: -moz-box; */
+    -moz-line-clamp:2;
+    -moz-box-orient: vertical;
+    word-wrap: break-word;
+      word-break: normal;
+    white-space: normal;
+   display:none;
+}  
+.noscript-pagination, .pagination{
+  /* padding:0; */
+  margin:0 0 100px 0;
+}
+.noscript-pagination ul, .pagination ul{
+  padding:0;
+      margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    align-content: center;
+
+}  
+.blank100{
+  width:100%;
+  height:100px;
+  clear:both;
+}
+
+@media only screen and (max-width: 750px) {
+ .blog-section{
+   margin:0 0 40px 0;
+ } 
+  .blog-section .top{
+  max-width:100%;
+  width: 92%;
+  padding:25px 0 0;
+  }
+ .blog-section .top h1{
+   font-size:32px;
+ } 
+ .blog-section .line{
+   margin: 10px 0 20px;
+ } 
+   .blog-section .list{
+    max-width:100%;
+    width:100%;
+    padding: 10px 17px 30px;
+    margin: 0 auto;   
+   } 
+  .blog-section .list .item{
+    width:47.5%;
+    height:auto;
+    margin: 0 0 17px 0; 
+  }
+
+.blog-section .list .item .img img{
+  width:100%;
+  height:auto;
+  max-height:auto;
+  min-height:auto;
+
+}   
+.blog-section .list .item .time{
+  margin: 11px 0 4px;
+  font-size:9px;
+}
+.blog-section .list .item h2{
+  font-size:12px;
+  width:100%;
+    font-weight: 100;
+}  
+.noscript-pagination, .pagination{
+  margin:0 0 50px 0;
+}
+
+  
+}  
+
+
+/* @media only screen and (min-width:2200px) {
+  .blog-section .list .item .img img {
+    width: 100%;          
+    height: auto;         
+    max-height:400px;     
+    min-height:400px;     
+    vertical-align: middle; 
+    object-fit: cover;     
+  }
+} */
+  
+</style>  
+
+<div class="blog-section">
+
+  <div class="top"><h1>blog</h1></div>
+<div class="line"></div>
+
+  <div class="list">
+    {% for article in blog.articles %}
+   
+    <div class="item">
+            <a href="{{ article.url }}" title="{{ article.title }}">
+      <div class="img">  
+        {% comment %} {{ article.image | img_url: 'master' | img_tag }} {% endcomment %}
+        <img src="{{  article.image | img_url: 'master' }}"  alt="{{ article.title }}" loading="lazy" >
+      </div>
+    </a>
+            <div class="time">     
+              <!-- · {{ article.published_at | time_tag: format: 'date' }} -->
+             <ul><li>{{ article.published_at | time_tag: format: 'date' }}</li></ul>
+           </div>
+      <h2><a href="{{ article.url }}">{{ article.title }}</a> </h2>
+
+      <div class="txt"> {{ article.excerpt_or_content | strip_html | truncatewords: 100 }}</div> 
+    </div> <!-- item end -->
+    
+         {% endfor %}
+    
+  </div> <!-- list end  -->
+
+
+  
+
+          {% if paginate.pages > 1 %}
+  <div class="pagination grid__item large--one-whole">
+
+    <ul>
+      {% if paginate.previous %}
+        <li class="pagination-arrow"><a class="standalone-icon--wrapper" aria-label="{{ 'general.accessibility.pagination.previous' | t }}" href="{{ paginate.previous.url }}">
+          {% render 'theme-icon', icon: 'chevron_left', iconSize: 20 %}
+        </a></li>
+      {% else %}
+        <li class="prev disabled"><a href="#" onclick="return false;">&laquo;</a></li>
+      {% endif %}
+
+      {% for part in paginate.parts %}
+        {% if part.is_link %}
+          <li class="pagination-number">{{ part.title | link_to: part.url }}</li>
+        {% else %}
+          {% if part.title == '&hellip;' %}
+          <li class="ellipsis">{{ part.title }}</li>
+          {% else %}
+          <li class="active pagination-number">{{ part.title | link_to: part.url }}</li>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+
+      {% if paginate.next %}
+        <li class="pagination-arrow"><a class="standalone-icon--wrapper" aria-label="{{ 'general.accessibility.pagination.next' | t }}" href="{{ paginate.next.url }}">
+          {% render 'theme-icon', icon: 'chevron_right', iconSize: 20 %}
+        </a></li>
+      {% else %}
+        <li class="next disabled"><a href="#" onclick="return false;">&raquo;</a></li>
+      {% endif %}
+    </ul>
+
+  </div>
+  {% endif %}
+  
+</div> <!--  blog section end -->
+
+
+
+{% endpaginate %}
+
+  <!-- <div id="custom-cursor"></div> -->
+
+  <!-- <script>
+    const cursor = document.getElementById('custom-cursor');
+
+    // 跟踪鼠标移动
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+    });
+
+    // 放大效果：鼠标进入 a 标签
+    document.querySelectorAll('a').forEach(link => {
+      link.addEventListener('mouseenter', () => {
+        cursor.style.width = '30px';
+        cursor.style.height = '30px';
+      });
+      link.addEventListener('mouseleave', () => {
+        cursor.style.width = '20px';
+        cursor.style.height = '20px';
+      });
+    });
+  </script> -->
+
+
+{% schema %}
+{
+  "name": "t:sections.template--blog.name",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_author_name",
+      "label": "t:sections.template--blog.settings.show_author_name.label",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "t:all.Sidebar"
+    },
+    {
+      "type": "image_picker",
+      "id": "blog-sidebar-image",
+      "label": "t:all.Image"
+    },
+    {
+      "type": "richtext",
+      "id": "blog-sidebar-description",
+      "label": "t:all.Description"
+    },
+    {
+      "type": "url",
+      "id": "blog-sidebar-link",
+      "label": "t:all.Link"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_blog_tags",
+      "label": "t:all.Show_tags",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_recent_posts",
+      "label": "t:sections.template--blog.settings.show_recent_posts.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_date",
+      "label": "t:all.Show_dates",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

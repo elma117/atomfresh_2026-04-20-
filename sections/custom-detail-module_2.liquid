@@ -1,0 +1,817 @@
+<style>
+    /* 主容器 */
+    .custom-detail-module_2 .container {
+        display: flex;
+        width: 90%;
+        margin: auto;
+        background: #f6f6f6;
+        border-radius: 20px;
+        {% comment %} box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); {% endcomment %}
+        overflow: hidden;
+        margin: 60px auto;
+        max-height: 875px;
+    }
+
+    /* 左侧面板 */
+    .custom-detail-module_2 .left-panel {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .custom-detail-module_2 .top-content {
+        flex: 1;
+        position: relative;
+        padding: 80px 80px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-height: 650px;
+    }
+
+    /* 内容项样式及淡入淡出动画 */
+    .custom-detail-module_2 .content-item {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        opacity: 0;
+        color: #505050;
+        visibility: hidden;
+        transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+        /* height: 100%; */
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* 激活状态的内容项 */
+    .custom-detail-module_2 .content-item.active {
+        opacity: 1;
+        visibility: visible;
+        position: relative;
+        left: 0;
+        right: 0;
+    }
+
+    .custom-detail-module_2 .title {
+        color: #505050;
+        font-size: 50px;
+        font-weight: 600;
+        font-style: oblique;
+        margin-bottom: 30px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .custom-detail-module_2 .subItem-wrap {
+        flex: 1;
+        color: #505050;
+    }
+
+    .custom-detail-module_2 .subItem {
+        display: flex;
+        align-items: center;
+        margin-bottom: 24px;
+    }
+
+    .custom-detail-module_2 .tag {
+        font-size: 18px;
+    }
+
+    .custom-detail-module_2 .proof-subItem-wrap {
+        flex: 1;
+    }
+
+    .custom-detail-module_2 .proof-subItem {
+        margin-bottom: 24px;
+    }
+
+    .custom-detail-module_2 .proof-subItem .label {
+        font-weight: 600;
+        font-size: 20px;
+    }
+
+    .custom-detail-module_2 .proof-subItem .value {
+        font-size: 16px;
+    }
+
+    .custom-detail-module_2 .content-item p:first-of-type {
+        width: 76px;
+        font-size: 40px;
+        color: #505050;
+        font-weight: 600;
+        font-style: oblique;
+        margin-right: 30px;
+    }
+
+    .custom-detail-module_2 .content-item p:nth-of-type(2) {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    /* 左侧下半部分（标题区），占30% */
+    .custom-detail-module_2 .bottom-titles {
+        display: flex;
+        /* align-items: center; */
+        justify-content: center;
+        flex-direction: column;
+        padding: 0 80px 60px;
+        max-height: 225px;
+    }
+
+    /* 标题按钮样式 */
+    .custom-detail-module_2 .title-item {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #999;
+        cursor: pointer;
+        padding: 30px 0;
+        transition: all 0.3s ease;
+        position: relative;
+        border-top: 1px solid rgba(51, 51, 51, 0.25);
+    }
+
+    .custom-detail-module_2 .title-item:hover {
+        color: #67645e;
+        background-color: none !important;
+    }
+
+    /* 激活状态的标题 */
+    .custom-detail-module_2 .title-item.active {
+        color: #67645e;
+        background-color: none !important;
+    }
+
+    /* 右侧面板 */
+    .custom-detail-module_2 .right-panel {
+        flex: 1;
+        background-color: #e0e0e0;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* 右侧图片 */
+    .custom-detail-module_2 .right-panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        transition: transform 0.5s ease;
+    }
+
+    .custom-detail-module_2 .right-panel:hover img {
+        transform: scale(1.05); /* 图片悬停轻微放大增加交互感 */
+    }
+
+    .custom-detail-module_2 .tip {
+        padding-top: 30px;
+    }
+
+    .custom-detail-module_2 .tip .tip-item {
+        font-size: 14px;
+    }
+
+    @media only screen and (max-width: 2000px) {
+        .custom-detail-module_2 .title {
+            font-size: 50px;
+        }
+    }
+
+    @media (max-width: 1750px) {
+        .custom-detail-module_2 .top-content {
+            padding: 60px 60px 20px;
+        }
+
+        .custom-detail-module_2 .title {
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+
+        .custom-detail-module_2 .content-item p:first-of-type {
+            font-size: 34px;
+            margin-bottom: 0;
+        }
+        
+        .custom-detail-module_2 .content-item p:nth-of-type(2) {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .custom-detail-module_2 .tip {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            font-size: 18px;
+        }
+        
+        .custom-detail-module_2 .bottom-titles {
+            padding: 0px 60px 40px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            padding: 24px 0;
+        }
+
+        .custom-detail-module_2 .proof-subItem .label {
+            font-size: 22px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .value {
+            font-size: 18px;
+        }
+
+        .custom-detail-module_2 .proof-subItem {
+            margin-bottom: 16px;
+        }
+    }
+
+    @media only screen and (max-width: 1650px) {
+        .custom-detail-module_2 .title {
+            font-size: 32px;
+        }
+    }
+
+    @media (max-width: 1500px) {
+        .custom-detail-module_2 .top-content {
+            padding: 40px 40px 14px;
+        }
+
+        .custom-detail-module_2 .title {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .custom-detail-module_2 .content-item p:first-of-type {
+            font-size: 30px;
+            margin-bottom: 0;
+            margin-right: 20px;
+        }
+        
+        .custom-detail-module_2 .content-item p:nth-of-type(2) {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .custom-detail-module_2 .tip {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            font-size: 16px;
+        }
+        
+        .custom-detail-module_2 .bottom-titles {
+            padding: 0px 40px 20px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            padding: 20px 0;
+        }
+
+        .custom-detail-module_2 .proof-subItem .label {
+            font-size: 20px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .value {
+            font-size: 16px;
+        }
+
+        .custom-detail-module_2 .proof-subItem {
+            margin-bottom: 14px;
+        }
+    }
+
+    @media (max-width: 1220px) {
+        .custom-detail-module_2 .top-content {
+            padding: 30px 30px 12px;
+        }
+
+        .custom-detail-module_2 .title {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .custom-detail-module_2 .content-item p:first-of-type {
+            width: 60px;
+            font-size: 26px;
+            margin-bottom: 0;
+            margin-right: 12px;
+        }
+        
+        .custom-detail-module_2 .content-item p:nth-of-type(2) {
+            font-size: 12px;
+            margin-bottom: 0;
+        }
+
+        .custom-detail-module_2 .tip {
+            font-size: 12px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            font-size: 14px;
+        }
+        
+        .custom-detail-module_2 .bottom-titles {
+            padding: 0px 30px 10px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            padding: 16px 0;
+        }
+
+        .custom-detail-module_2 .proof-subItem-wrap {
+            margin-bottom: 20px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .label {
+            font-size: 18px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .value {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_2 .proof-subItem {
+            margin-bottom: 10px;
+        }
+    }
+
+    @media only screen and (max-width: 1201px) {
+        .custom-detail-module_2 .title {
+            font-size: 22px;
+        }
+    }
+
+    @media (max-width: 1000px) {
+        .custom-detail-module_2 .title {
+            font-size: 22px;
+        }
+
+        .custom-detail-module_2 .subItem {
+            margin-bottom: 12px;
+        }
+
+        .custom-detail-module_2 .content-item p:first-of-type {
+            width: 50px;
+            font-size: 22px;
+        }
+
+        .custom-detail-module_2 .proof-subItem-wrap {
+            margin-bottom: 20px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .label {
+            font-size: 14px;
+        }
+
+        .custom-detail-module_2 .proof-subItem .value {
+            font-size: 12px;
+        }
+
+        .custom-detail-module_2 .proof-subItem {
+            margin-bottom: 8px;
+        }
+    }
+
+    /* 移动端适配 */
+    @media (max-width: 820px) {
+        .custom-detail-module_2 .container {
+            flex-direction: column-reverse;
+            width: 92%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+
+        .left-panel {
+            flex: none;
+        }
+
+        .custom-detail-module_2 .right-panel {
+            flex: none;
+            height: 300px;
+        }
+
+        .custom-detail-module_2 .top-content {
+            padding: 14px;
+            min-height: 396px;
+        }
+
+        .custom-detail-module_2 .title {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .custom-detail-module_2 p {
+            margin-bottom: 10px;
+        }
+
+        .custom-detail-module_2 .content-item {
+            left: 30px;
+            right: 30px;
+        }
+
+        .custom-detail-module_2 .subItem {
+            margin-bottom: 16px;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .custom-detail-module_2 .subItem-wrap {
+            margin-bottom: 10px;
+        }
+
+        .custom-detail-module_2 .content-item p:first-of-type {
+            width: 36px;
+            font-size: 20px;
+            margin-bottom: 0;
+        }
+
+        .custom-detail-module_2 .content-item p:nth-of-type(2) {
+            font-size: 12px;
+        }
+
+        .custom-detail-module_2 .bottom-titles {
+            padding: 0 14px 14px;
+            gap: 0;
+        }
+
+        .custom-detail-module_2 .tip .tip-item {
+            font-size: 11px;
+        }
+
+        .custom-detail-module_2 .title-item {
+            font-size: 14px;
+            padding: 10px 0;
+        }
+
+        .custom-detail-module_2 .tip {
+            padding-bottom: 0;
+        }
+    }
+</style>
+
+<div class="custom-detail-module_2">
+    <div class="container">
+        <!-- 左侧部分 -->
+        <div class="left-panel">
+            <!-- 上边内容区 7 -->
+            <div class="top-content">
+                <h2 class="title">
+                    <p>{{ section.settings.title }}</p>
+                    {% if section.settings.desc != blank %}
+                    <p>{{ section.settings.desc }}</p>
+                    {% endif %}
+                </h2>
+                <div class="content-item active" id="content-1">
+                    <div class="subItem-wrap">
+                        <div class="subItem">
+                            <p>{{ section.settings.item_data_1 }}%</p>
+                            <p>{{ section.settings.item_content_1 }}</p>
+                        </div>
+                        <div class="subItem">
+                            <p>{{ section.settings.item_data_2 }}%</p>
+                            <p>{{ section.settings.item_content_2 }}</p>
+                        </div>
+                        <div class="subItem">
+                            <p>{{ section.settings.item_data_3 }}%</p>
+                            <p>{{ section.settings.item_content_3 }}</p>
+                        </div>
+                    </div>
+                    <div class="tip">
+                        <span>*</span>
+                        <span>{{ section.settings.tag }}</span>
+                    </div>
+                </div>
+                <div class="content-item" id="content-2">
+                    <div class="proof-subItem-wrap">
+                        <div class="proof-subItem">
+                            <div class="label">{{ section.settings.proof_label_1 }}</div>
+                            <div class="value">{{ section.settings.proof_value_1 }}</div>
+                        </div>
+                        <div class="proof-subItem">
+                            <div class="label">{{ section.settings.proof_label_2}}</div>
+                            <div class="value">{{ section.settings.proof_value_2 }}</div>
+                        </div>
+                        <div class="proof-subItem">
+                            <div class="label">{{ section.settings.proof_label_3 }}</div>
+                            <div class="value">{{ section.settings.proof_value_3 }}</div>
+                        </div>
+                        <div class="proof-subItem">
+                            <div class="label">{{ section.settings.proof_label_4 }}</div>
+                            <div class="value">{{ section.settings.proof_value_4 }}</div>
+                        </div>
+                        <div class="proof-subItem">
+                            <div class="label">{{ section.settings.proof_label_5 }}</div>
+                            <div class="value">{{ section.settings.proof_value_5 }}</div>
+                        </div>
+                    </div>
+                    <div class="tip">
+                        <div class="tip-item">
+                            <span>*</span>
+                            <span>{{ section.settings.proof_tag_1 }}</span>
+                        </div>
+                        <div class="tip-item">
+                            <span>{{ section.settings.proof_tag_2 }}</span>
+                        </div>
+                        <div class="tip-item">
+                            <span>*</span>
+                            <span>{{ section.settings.proof_tag_3 }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 下边标题区 3 -->
+            {% if section.settings.menu_2 != blank %}
+            <div class="bottom-titles">
+                <div class="title-item active" data-target="1">{{ section.settings.menu_1 }}</div>
+                <div class="title-item" data-target="2">{{ section.settings.menu_2 }}</div>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- 右侧部分 -->
+        <div class="right-panel">
+            {% if section.settings.image_pc != blank %}
+            {%- liquid
+                assign pc_width = 1608
+                assign phone_width = 1042
+
+                if section.settings.image_pc
+                assign pc_height = pc_width | divided_by: section.settings.image_pc.aspect_ratio | round
+                else
+                assign pc_height = 964
+                endif
+
+                if section.settings['image_phone']
+                assign phone_height = phone_width | divided_by: section.settings['image_phone'].aspect_ratio | round
+                else
+                assign phone_height = 773
+                endif
+            -%}
+            <picture>
+                <source
+                media="(max-width: 760px)"
+                srcset="
+                    {{ section.settings.image_phone | image_url: width: 828 }} 828w,
+                    {{ section.settings.image_phone | image_url: width: 640 }} 640w
+                "
+                width="{{ phone_width }}"
+                height="{{ phone_height }}"
+                >
+
+                <source
+                media="(min-width: 761px)"
+                srcset="
+                    {{ section.settings.image_pc | image_url: width: 1920 }} 1920w,
+                    {{ section.settings.image_pc | image_url: width: 1440 }} 1440w,
+                    {{ section.settings.image_pc | image_url: width: 1200 }} 1200w
+                "
+                width="{{ pc_width }}"
+                height="{{ pc_height }}"
+                >
+
+                <img
+                src="{{ section.settings.image_pc | image_url: width: 1920 }}"
+                alt="{{ block.settings.title | default: 'AtomFresh Natural Deodorant Banner' | escape }}"
+                width="{{ pc_width }}"
+                height="{{ pc_height }}"
+                loading="lazy"
+                class="custom-banner-swpier-img"
+                >
+            </picture>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<script>
+    const titles = document.querySelectorAll('.title-item');
+    const contents = document.querySelectorAll('.content-item');
+
+    titles.forEach(title => {
+        const changeContent = () => {
+            const targetId = title.getAttribute('data-target');
+            
+            // 如果当前已经是激活状态，则不需要重新触发动画
+            if (title.classList.contains('active')) return;
+
+            // 移除所有标题和内容的激活状态
+            titles.forEach(t => t.classList.remove('active'));
+            contents.forEach(c => {
+                c.classList.remove('active');
+                c.style.position = 'absolute'; // 隐藏的元素绝对定位，防止占据空间
+            });
+
+            // 为当前标题和对应的目标内容添加激活状态
+            title.classList.add('active');
+            const targetContent = document.getElementById('content-' + targetId);
+            targetContent.classList.add('active');
+            
+            // 为了让动画更平滑且正确计算高度，需要稍微调整position属性
+            targetContent.style.position = 'relative';
+        };
+
+        // 监听鼠标悬浮（hover）和点击（click）事件
+        title.addEventListener('mouseenter', changeContent);
+        title.addEventListener('click', changeContent);
+    });
+</script>
+
+{% schema %}
+{
+    "name": "custom-detail-module_2",
+    "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "标题"
+        },
+        {
+          "type": "text",
+          "id": "desc",
+          "label": "备注"
+        },
+        {
+          "type": "text",
+          "id": "menu_1",
+          "label": "第一个菜单名称",
+          "default": "Real Results"
+        },
+        {
+          "type": "text",
+          "id": "menu_2",
+          "label": "第二个菜单名称",
+          "default": "Clinical Proof"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_pc",
+          "label": "电脑端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_phone",
+          "label": "移动端端图片"
+        },
+        {
+            "type": "header",
+            "content": "Real Results"
+        },
+        {
+            "type": "header",
+            "content": "第一行"
+        },
+        {
+            "type": "text",
+            "id": "item_data_1",
+            "label": "数据",
+            "default": "98"
+        },
+        {
+            "type": "text",
+            "id": "item_content_1",
+            "label": "描述",
+            "default": "Said they stayed odor-free from morning to night"
+        },
+        {
+            "type": "header",
+            "content": "第二行"
+        },
+        {
+            "type": "text",
+            "id": "item_data_2",
+            "label": "数据",
+            "default": "91"
+        },
+        {
+            "type": "text",
+            "id": "item_content_2",
+            "label": "描述",
+            "default": "Said it left no residue - just soft, clean skin"
+        },
+        {
+            "type": "header",
+            "content": "第三行"
+        },
+        {
+            "type": "text",
+            "id": "item_data_3",
+            "label": "数据",
+            "default": "95"
+        },
+        {
+            "type": "text",
+            "id": "item_content_3",
+            "label": "描述",
+            "default": "Felt it helped manage sweat during daily activities"
+        },
+        {
+            "type": "text",
+            "id": "tag",
+            "label": "备注",
+            "default": "Based on a consumer study of 293 people after 1 week of use."
+        },
+        {
+            "type": "header",
+            "content": "Clinical Proof"
+        },
+        {
+            "type": "text",
+            "id": "proof_label_1",
+            "label": "证明标题 1",
+            "default": "Clinically Proven"
+        },
+        {
+            "type": "text",
+            "id": "proof_value_1",
+            "label": "证明描述 1",
+            "default": "72-hour odor control*"
+        },
+        {
+            "type": "text",
+            "id": "proof_label_2",
+            "label": "证明标题 2",
+            "default": "Sensitive Skin Safe"
+        },
+        {
+            "type": "text",
+            "id": "proof_value_2",
+            "label": "证明描述 2",
+            "default": "Dermatologist-tested & hypoallergenic^"
+        },
+        {
+            "type": "text",
+            "id": "proof_label_3",
+            "label": "证明标题 3",
+            "default": "Invisible Application"
+        },
+        {
+            "type": "text",
+            "id": "proof_value_3",
+            "label": "证明描述 3",
+            "default": "No grit, no residue — effortless glide and cushioned comfort"
+        },
+        {
+            "type": "text",
+            "id": "proof_label_4",
+            "label": "证明标题 4",
+            "default": "Clean Ingredients"
+        },
+        {
+            "type": "text",
+            "id": "proof_value_4",
+            "label": "证明描述 4",
+            "default": "Vegan, cruelty-free, aluminum-free, baking soda-free"
+        },
+        {
+            "type": "text",
+            "id": "proof_tag_1",
+            "label": "证明备注 1",
+            "default": "in a 31-day blind clinical study (Study 24AD-0723)."
+        },
+        {
+            "type": "text",
+            "id": "proof_tag_2",
+            "label": "证明备注 2",
+            "default": "^in HRIPT (Study 24W-0708-02)."
+        },
+        {
+            "type": "text",
+            "id": "proof_tag_3",
+            "label": "证明备注 3",
+            "default": "*95%+ natural origin index (ISO 16128)"
+        },
+    ],
+    "blocks": [
+        {
+            "type": "list_item",
+            "name": "标签项",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "item_data",
+                    "label": "数据"
+                },
+                {
+                    "type": "text",
+                    "id": "item_content",
+                    "label": "描述"
+                },
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "custom-detail-module_2",
+        }
+    ],
+    "disabled_on": {
+        "groups": [
+            "header",
+            "footer"
+        ]
+    }
+}
+{% endschema %}

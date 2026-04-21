@@ -1,0 +1,416 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h1",
+            "margin_bottom": 20
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $35+",
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 20
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 20
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "dropdowns",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "Size",
+            "margin_bottom": 20
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 18
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": false,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "FEATURES",
+            "open_close_icon": "caret",
+            "text": "<ul><li><strong>Brand：</strong>ATOM FRESH LABORATORY</li><li><strong>Item Form</strong>：Stick<br/></li><li><strong>Scent：</strong>Sea Breeze/Santal Coffee/Rose&Amber/Passion Fruit/No Fragrance/Lily&Jasmine/Green Citrus/Neroli/Oriental Tea/Watermelon&Mint<br/></li><li><strong>Material Type Free：</strong>Baking Soda Free, Aluminum Free, Paraben Free<br/></li><li><strong>Special Feature</strong>：All Day Protection, Not Tested On Animals, Natural Ingredients</li></ul>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 20
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "price",
+        "buy_buttons",
+        "options",
+        "quantity",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "medium",
+        "image-display": "thumbnails",
+        "thumbnail_position": "below",
+        "enable_video_loop": false,
+        "app_margin_bottom": 20
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "1326723a-5720-472b-a235-505572bc5b4c": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/20240205-184714.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "left",
+        "title": "See Atom Fresh's Deodorant Difference",
+        "text": "<p>Our Unique Single-Atom Catalyst Technology: Reduce salt content to almost zero, providing real deodorant control.<br/>Aluminum-Free and Pore-Friendly: Healthier than traditional deodorant, preventing pore-clogging and skin issues.<br/>Skin-Friendly pH Level: Slightly acidic pH (~pH6) for gentle care and protection of the skin's natural acid barrier.</p>",
+        "button_label": "",
+        "button_link": "shopify://collections",
+        "colors": "light"
+      }
+    },
+    "image_image_with_text_CeHiab": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/ATOM_FRESH_LISTING_PAGE_CC_R10_20231211_5_0144fa2c-0f36-4764-af5d-d751a2901d99.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "right",
+        "text_alignment": "left",
+        "title": "A Plastic Free Alternative",
+        "text": "<p>Every single part of our paperboard package, right down to the lining and the ink we used to print the container, is plastic free and biodegradable.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "light"
+      }
+    },
+    "image_image_with_text_ibiqfy": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/ATOM_FRESH_LISTING_PAGE_CC_R10_20231211_6_71e61025-5038-4016-ac4c-df25b361d7d6.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "center",
+        "title": "CLEAN INGREDIENTS",
+        "text": "<p>We’re setting our own standard for Clean. That means no aluminum, parabens, phthalates, or nasty stuff.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "light"
+      }
+    },
+    "0d67b843-54c9-49a3-adde-f0d191388975": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/2024-02-05_7.12.24.png",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "right",
+        "text_alignment": "right",
+        "title": "Upgrade The Scents",
+        "text": "<p>You won't be puzzled by any unpleasant smells; instead, you'll be impressed by the 10 incredible natural scents that are available.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "light"
+      }
+    },
+    "image_gallery_pU47CE": {
+      "type": "image--gallery",
+      "blocks": {
+        "image_CWXbbt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/deodorant-601979.jpg",
+            "link": "",
+            "title": "100% Plastic-free Refills",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": true,
+            "overlay_font_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_rN3Fed": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/bavver-2.png",
+            "link": "",
+            "title": "Premium Natural Ingredients",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_cCgDjV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ATOM_FRESH_LISTING_PAGE_IMAGE_CC_R04_20231211_02.jpg",
+            "link": "",
+            "title": "Refillable Aluminium Case",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_GJtaQG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC_3987.png",
+            "link": "",
+            "title": "Happiness Guaranteed",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_CWXbbt",
+        "image_rN3Fed",
+        "image_cCgDjV",
+        "image_GJtaQG"
+      ],
+      "settings": {
+        "colors": "light",
+        "title": "Why switch to our body wash?",
+        "richtext": "",
+        "remove-spacing": true,
+        "full-width": false,
+        "section-width": "full",
+        "content-position": "below-image"
+      }
+    },
+    "accordion_WTidwL": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_tFacA6": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What is your shipping policy?",
+            "text": "<p>We offer free shipping from orders over $35, with an estimated delivery time of 3-5 business days. Alternatively, you can opt for standard shipping for an additional $5.99 if your oder amount is less than $35.</p>"
+          }
+        },
+        "tab_content_6a9GDi": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What if my skin is very sensitive?",
+            "text": "<p>Don't worry, our products are made from pure natural materials and can be used with confidence.</p>"
+          }
+        },
+        "tab_content_dXiLDi": {
+          "type": "tab_content",
+          "settings": {
+            "question": "What is the recommended frequency of application?",
+            "text": "<p>Our recommendation is to use the product on a daily basis or every 72 hours.</p>"
+          }
+        },
+        "tab_content_gcUMdw": {
+          "type": "tab_content",
+          "settings": {
+            "question": "When will there be more scents available?",
+            "text": "<p>This is a great question. Really, it depends on YOU. If Humble customers and other earth-conscious folks are as excited about our plastic free packaging as we are, then we will certainly expand our scent options in the future.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_tFacA6",
+        "tab_content_6a9GDi",
+        "tab_content_dXiLDi",
+        "tab_content_gcUMdw"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "FAQs",
+        "faq_icon": "caret"
+      }
+    },
+    "image_gallery_VTbFmJ": {
+      "type": "image--gallery",
+      "blocks": {
+        "image_UTrXy4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/20240131-161750.jpg",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_axtpJA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_13_a2f1f8dc-c8f8-4d20-b8ce-1d4f0aa9098e.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_ViGkYJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/20240131-162342.jpg",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        },
+        "image_iBGKJN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_14.png",
+            "link": "",
+            "title": "",
+            "subheading": "",
+            "overlay-btn-text": "",
+            "show-gradient-overlay": false,
+            "overlay_font_color": "#262428",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#242424",
+            "overlay_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_UTrXy4",
+        "image_axtpJA",
+        "image_ViGkYJ",
+        "image_iBGKJN"
+      ],
+      "disabled": true,
+      "settings": {
+        "colors": "white",
+        "title": "Follow us on @ Instagram",
+        "richtext": "",
+        "remove-spacing": true,
+        "full-width": false,
+        "section-width": "full",
+        "content-position": "hide"
+      }
+    },
+    "170977763731cfaf71": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "template_product_recommendations_ekVJFB": {
+      "type": "template--product--recommendations",
+      "settings": {
+        "product_recommendations_heading": "You may also like"
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "product-description",
+    "1326723a-5720-472b-a235-505572bc5b4c",
+    "image_image_with_text_CeHiab",
+    "image_image_with_text_ibiqfy",
+    "0d67b843-54c9-49a3-adde-f0d191388975",
+    "image_gallery_pU47CE",
+    "accordion_WTidwL",
+    "image_gallery_VTbFmJ",
+    "170977763731cfaf71",
+    "template_product_recommendations_ekVJFB"
+  ]
+}

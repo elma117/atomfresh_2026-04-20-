@@ -1,0 +1,359 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_index_swiper2_DimUgt": {
+      "type": "custom-index-swiper2",
+      "blocks": {
+        "title_in_left_fPWBDE": {
+          "type": "title_in_left",
+          "settings": {
+            "image-pc": "shopify://shop_images/index-banner-pc.jpg",
+            "image-phone": "shopify://shop_images/index-banner-phone.jpg",
+            "title1": "Spring Awakens",
+            "title2": "Freshness Blooms",
+            "subTitle_pc": "The scent of zesty citrus sage lifts your spirits, and whispers the magic of spring in your daily rituals.",
+            "title_mobile": "Spring Awakens, Freshness Blooms",
+            "subTitle_mobile": "The scent of zesty citrus sage lifts your spirits, and whispers the magic of spring in your daily rituals.",
+            "subTitle2_mobile": "",
+            "subTitle_size_mobile": 15,
+            "link": "shopify://pages/spring-event",
+            "button_animation": false,
+            "btn_bg_color": "#ffffff",
+            "btn_text_color": "#000000"
+          }
+        },
+        "title_in_right_LH4zgD": {
+          "type": "title_in_right",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/20260306-190842-pc.jpg",
+            "image-phone": "shopify://shop_images/20260306-190847-phone.jpg",
+            "title": "Confidence Starts With Feeling Fresh",
+            "subTitle_pc": "Happy Women’s Day.",
+            "title1_mobile": "Confidence Starts With",
+            "title2_mobile": "Feeling Fresh",
+            "subTitle_mobile": "Happy Women’s Day.",
+            "subTitle_size_mobile": 15,
+            "link": "https://www.atomfresh.com/products/natural-deodorant-balm",
+            "button_animation": true,
+            "btn_bg_color": "#000000",
+            "btn_text_color": "#ffffff"
+          }
+        },
+        "title_in_left_gMMfYU": {
+          "type": "title_in_left",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/20260106-banner-pc.jpg",
+            "image-phone": "shopify://shop_images/20260106-banner-mobile.jpg",
+            "title1": "",
+            "title2": "",
+            "subTitle_pc": "Refined Cleanse To Care, Finished With Deodorant Cream.",
+            "title_mobile": "STEP INTOTHE NEW YEAR SOFTLY",
+            "subTitle_mobile": "Refined Cleanse To Care, Finished With Deodorant Cream.",
+            "subTitle2_mobile": "",
+            "subTitle_size_mobile": 15,
+            "link": "https://www.atomfresh.com/products/deluxe-body-duo",
+            "button_animation": true,
+            "btn_bg_color": "#000000",
+            "btn_text_color": "#ffffff"
+          }
+        },
+        "title_in_left_wAgWPd": {
+          "type": "title_in_left",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/banner-index-20251213-pc.jpg",
+            "image-phone": "shopify://shop_images/banner_20251212_mobile.jpg",
+            "title1": "",
+            "title2": "",
+            "subTitle_pc": "Your guide to small gifts, big smiles,and treasured memories.",
+            "title_mobile": "Text details",
+            "subTitle_mobile": "Your guide to small gifts, big smiles, and treasured memories.",
+            "subTitle2_mobile": "",
+            "subTitle_size_mobile": 15,
+            "link": "shopify://pages/gift-guide",
+            "button_animation": false,
+            "btn_bg_color": "#ffffff",
+            "btn_text_color": "#333333"
+          }
+        },
+        "title_in_left_HrDnie": {
+          "type": "title_in_left",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/20251229-banner-pc.jpg",
+            "image-phone": "shopify://shop_images/20251229-banner-mobile.jpg",
+            "title1": "",
+            "title2": "",
+            "subTitle_pc": "Complete Your Body Care Ritual with Deodorant Cream Gently elevate your daily rituals.",
+            "title_mobile": "STEP INTO THENEW YEAR SOFTLY",
+            "subTitle_mobile": "Complete Your Body Care Ritual with Deodorant Cream Gently elevate your daily rituals.",
+            "subTitle2_mobile": "",
+            "subTitle_size_mobile": 15,
+            "link": "https://www.atomfresh.com/products/body-care-duo",
+            "button_animation": true,
+            "btn_bg_color": "#000000",
+            "btn_text_color": "#ffffff"
+          }
+        },
+        "title_in_center_HkMiPQ": {
+          "type": "title_in_center",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/20251222-banner-02-pc.jpg",
+            "image-phone": "shopify://shop_images/20251222-banner-02-mobile.jpg",
+            "title1": "SHARE CARE",
+            "title2": "SPREAD JOY",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "subTitle_mobile": "Unwrap luxury for important ones & yourself",
+            "subTitle2_mobile": "",
+            "link": "https://www.atomfresh.com/collections/holiday-cheer",
+            "button_animation": true,
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "btn_text_color": "#ffffff"
+          }
+        },
+        "title_in_center_tDJb8r": {
+          "type": "title_in_center",
+          "disabled": true,
+          "settings": {
+            "image-pc": "shopify://shop_images/banner_20251212_pc_02.jpg",
+            "image-phone": "shopify://shop_images/banner_20251212_mobile_02.jpg",
+            "title1": "SHARE CARE",
+            "title2": "SPREAD JOY",
+            "subTitle_pc": "Unwrap luxury for important ones & yourself",
+            "subTitle_mobile": "Unwrap luxury for important",
+            "subTitle2_mobile": "ones & yourself",
+            "link": "https://www.atomfresh.com/collections/holiday-cheer",
+            "button_animation": true,
+            "btn_bg_color": "rgba(0,0,0,0)",
+            "btn_text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "title_in_left_fPWBDE",
+        "title_in_right_LH4zgD",
+        "title_in_left_gMMfYU",
+        "title_in_left_wAgWPd",
+        "title_in_left_HrDnie",
+        "title_in_center_HkMiPQ",
+        "title_in_center_tDJb8r"
+      ],
+      "name": "custom-index-swiper2",
+      "settings": {
+        "title": "Text details",
+        "subTitle_pc": "Text details",
+        "subTitle_mobile": "Text details",
+        "subTitle2_mobile": "Text details",
+        "link": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px",
+        "richtext": "<p>Create a captivating brand story, explain details of your products or highlight store promotions</p>",
+        "button_animation": true,
+        "btn_bg_color": "rgba(0,0,0,0)",
+        "btn_text_color": "#ffffff"
+      }
+    },
+    "custom_product_item_zhm9DU": {
+      "type": "custom-product-item",
+      "custom_css": [],
+      "settings": {
+        "title": "Best  Sellers",
+        "richtext": "<p>VIEW ALL</p>",
+        "collection": "urban-style"
+      }
+    },
+    "custom-home-img": {
+      "type": "custom-home-img",
+      "blocks": {
+        "image_fT6Mxj": {
+          "type": "image",
+          "settings": {
+            "image2": "shopify://shop_images/20241112-162153.png",
+            "image": "shopify://shop_images/20241111-145807_98b48aa7-e649-4af9-a189-641371d9d285.jpg",
+            "link": "shopify://products/natural-deodorant-balm",
+            "title": "ATOMFRESH",
+            "title2": "Deodorant",
+            "alt": "ATOMFRESH body"
+          }
+        },
+        "image_exVqMd": {
+          "type": "image",
+          "settings": {
+            "image2": "shopify://shop_images/20241112-162153.png",
+            "image": "shopify://shop_images/20241111-145813_ffc3830f-35f5-415c-a0b4-73eb45f5dc06.jpg",
+            "link": "shopify://products/body-wash",
+            "title": "ATOMFRESH",
+            "title2": "Body Wash",
+            "alt": "atomfresh body wash"
+          }
+        }
+      },
+      "block_order": [
+        "image_fT6Mxj",
+        "image_exVqMd"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "953071604839701493": {
+      "type": "apps",
+      "blocks": {
+        "232d1fe3-0d71-433d-b078-89a8be49dc00": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "232d1fe3-0d71-433d-b078-89a8be49dc00"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "946311366572841174": {
+      "type": "apps",
+      "blocks": {
+        "c6b6223f-d32c-447b-91df-25457b3d6586": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/featured-fixed-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "c6b6223f-d32c-447b-91df-25457b3d6586"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "743195527702268724": {
+      "type": "apps",
+      "blocks": {
+        "2b5c7c61-5973-40fe-8273-50a8dc634b7c": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/kol-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "2b5c7c61-5973-40fe-8273-50a8dc634b7c"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "202604_module1_6UcDxf": {
+      "type": "202604-module1",
+      "name": "202604-module1",
+      "settings": {
+        "image1": "shopify://shop_images/scent-20260416_7.jpg",
+        "btn1": "PERFUME",
+        "link1": "",
+        "image2": "shopify://shop_images/scent-20260416_2.jpg",
+        "btn2": "BODY CARE",
+        "link2": "",
+        "bg_color": "#ff00ff"
+      }
+    },
+    "202604_module3_hzXt4t": {
+      "type": "202604-module3",
+      "blocks": {
+        "text_F6Xa3w": {
+          "type": "text",
+          "settings": {
+            "title": "ROSE FREESIA OUD",
+            "desc": "A refined floral blend where rose and freesia meet deep oud.",
+            "product_list": "bestsellers"
+          }
+        },
+        "text_MRPbb9": {
+          "type": "text",
+          "settings": {
+            "title": "SWEET JAM JSAMINE",
+            "desc": "A refined floral blend where rose and freesia meet deep oud.2",
+            "product_list": "bestsellers"
+          }
+        },
+        "text_WjRhVB": {
+          "type": "text",
+          "settings": {
+            "title": "OCEAN BREEZE",
+            "desc": "A refined floral blend where rose and freesia meet deep oud.3",
+            "product_list": "bestsellers"
+          }
+        },
+        "text_DNbAT3": {
+          "type": "text",
+          "settings": {
+            "title": "ZESTY CITRUS SAGE",
+            "desc": "A refined floral blend where rose and freesia meet deep oud.4",
+            "product_list": "bestsellers"
+          }
+        },
+        "text_Rernca": {
+          "type": "text",
+          "settings": {
+            "title": "COMFY WOODY",
+            "desc": "A refined floral blend where rose and freesia meet deep oud.5",
+            "product_list": "bestsellers"
+          }
+        }
+      },
+      "block_order": [
+        "text_F6Xa3w",
+        "text_MRPbb9",
+        "text_WjRhVB",
+        "text_DNbAT3",
+        "text_Rernca"
+      ],
+      "name": "202604-module3",
+      "settings": {
+        "image1": "shopify://shop_images/perfume-bg-20260331_1.jpg",
+        "title": "EXPLORE OUR SCENTS",
+        "btn_txt": "SHOP ALL",
+        "link": ""
+      }
+    },
+    "202604_module2_rzVbF4": {
+      "type": "202604-module2",
+      "name": "202604-module2",
+      "settings": {
+        "title": "SHOP OUR GIFT SETS",
+        "image_1": "shopify://shop_images/scent-20260416_4.jpg",
+        "link_1": "",
+        "image_2": "shopify://shop_images/scent-20260416_4.jpg",
+        "link_2": "",
+        "button_label": "GIFTS & SETS",
+        "button_link": "",
+        "margin_top": 80,
+        "margin_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "custom_index_swiper2_DimUgt",
+    "custom_product_item_zhm9DU",
+    "custom-home-img",
+    "953071604839701493",
+    "946311366572841174",
+    "743195527702268724",
+    "202604_module1_6UcDxf",
+    "202604_module3_hzXt4t",
+    "202604_module2_rzVbF4"
+  ]
+}

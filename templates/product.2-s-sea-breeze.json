@@ -1,0 +1,232 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "131270f3-2a2e-448c-9013-5a28c19aceb9": {
+          "type": "image-offer",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_13.png",
+            "link": "",
+            "hover_border_color": ""
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "price-tag",
+            "text": "3's Bundle $9.99 for Each",
+            "link": ""
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free shipping",
+            "link": ""
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "shipping_policy": true,
+            "tax_included": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "disabled": true,
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "disabled": true,
+          "settings": {}
+        },
+        "cross_sells_n8jKyX": {
+          "type": "cross-sells",
+          "disabled": true,
+          "settings": {
+            "title": "More Scents",
+            "cross_sell_product_1": "lily-jasmine-deodorant",
+            "cross_sell_product_2": "rose-amber-deodorant",
+            "cross_sell_product_3": "lily-jasmine-deodorant"
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "thumbnail_changes_variant": true
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": false,
+            "icon": "home-smile",
+            "heading": "Description",
+            "open_close_icon": "plus_minus"
+          }
+        },
+        "06d8582e-8e66-45e9-964d-bc90bc8d0820": {
+          "type": "image-offer",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/16_9-300dpi.jpg",
+            "link": "",
+            "hover_border_color": ""
+          }
+        },
+        "3d3c2867-5116-4827-b185-8119bfec332a": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "Details",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Real odor control：</strong> Harnessing single-atom catalyst technology, our deodorant disperses mineral salts on porous powder, absorbing and disrupting odors. It cuts mineral salt usage by 90% compared to others,which is good for you and the earth.</p><p><strong>Natural ingredients</strong>： Made from simple, naturally derived ingredients that contain plant-based oil, wax, starches, and minerals.</p><p><strong>Clean formula：</strong>Aluminum-free, baking soda-free, and paraben-free. You can use them all over your body, even on your sensitive skin.</p><p><strong>Powerful sweat endurance：</strong> Our porous-atom essence formulation ensures it remains effective even after sweating.</p>",
+            "page": ""
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "Ingredients",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Caprylic/Capric Triglyceride:</strong> This is a combination of fatty acids derived from coconut oil. It functions as an emollient, helping to moisturize and soften the skin.</p><p><strong>Hydrogenated Coconut Oil: </strong>This refers to coconut oil that has undergone a hydrogenation process. It is used as an emollient and can provide moisture to the skin.</p><p><strong>Ozokerite:</strong> It is a naturally occurring mineral wax that is commonly used in cosmetics and personal care products as a thickening agent and binder.</p><p><strong>Calcium Carbonate: </strong>This is a mineral compound that is often used in cosmetics as an absorbent and bulking agent. It can help to improve the consistency and texture of the product.</p><p><strong>Tapioca Starch: </strong>Derived from the cassava root, tapioca starch is used in cosmetics as a texture-enhancing ingredient. It can help to improve the feel and spreadability of the product.</p><p><strong>Cetearyl Alcohol:</strong> It is a fatty alcohol derived from natural sources like coconut oil or palm oil. It acts as an emollient and emulsifier, helping to stabilize and thicken the product.</p><p><strong>Kaolin:</strong> Kaolin is a type of clay that is commonly used in skincare products. It has absorbent properties and can help to remove excess oil and impurities from the skin.</p><p><strong>Tribehenin:</strong> It is a naturally derived fatty acid that functions as a thickening agent and emollient. It helps to improve the texture and consistency of the product.</p><p><strong>Hydroxystearic Acid: </strong>This is a fatty acid that is often used as a thickening agent and emulsifier in cosmetics. It can contribute to the product's texture and stability.</p><p><strong>Fragrance: </strong>This refers to the inclusion of a scent or aroma in the product. Fragrances can be naturally derived or synthetically created to enhance the sensory experience.</p><p><strong>Zinc Oxide: </strong>Zinc oxide is a mineral ingredient that is commonly used in sunscreens and skincare products. It provides broad-spectrum sun protection by reflecting and scattering UV rays.</p><p><strong>Copper Sulfate:</strong> Copper sulfate is a compound that is sometimes used in cosmetics as a colorant or antimicrobial agent.</p><p><strong>Tocopheryl Acetate: </strong>This is a form of vitamin E that is commonly used in skincare products for its antioxidant properties. It can help to protect the skin from free radicals and environmental damage.</p><p><strong>Silica: </strong>Silica is a naturally occurring mineral that is used in cosmetics as an absorbent and bulking agent. It can contribute to the product's texture and improve its spreadability.</p><p><strong>Stearic Acid: </strong>Stearic acid is a fatty acid that is commonly used in cosmetics and personal care products as an emulsifier and thickening agent. It helps to stabilize the product and improve its texture.</p>",
+            "page": ""
+          }
+        },
+        "9e21a276-a808-458d-b5c2-286a74ad95e0": {
+          "type": "collapsible-tab",
+          "settings": {
+            "icon": "none",
+            "heading": "FAQ",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Is there a discounted price available?</strong></p><ul><li>Indeed, the total price for a set of 3 is $29.99, resulting in each individual item being roughly $9.99.</li></ul><p><strong>Is free shipping available?</strong></p><ul><li>Yes, we offer free shipping from $29.99 or $5.00 will be added to your order.</li></ul><p><strong>What if my skin is very sensitive?</strong></p><ul><li>Please be aware that the ingredients have been made accessible to the general public, so kindly consider whether your skin is compatible with them.</li></ul><p><strong>What is the recommended frequency of application?</strong></p><ul><li>Our recommendation is to use the product on a daily basis or every 72 hours.</li></ul><p><strong>How do these 10 types of deodorants differ from each other?</strong></p><ul><li>The purpose of all these products is to remove odors, with the only difference being their scent.</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible-tab-0": {
+          "type": "collapsible-tab",
+          "disabled": true,
+          "settings": {
+            "icon": "chat",
+            "heading": "Ingredients",
+            "open_close_icon": "caret",
+            "text": "<p>CAPRYLIC/CAPRICTRIGLYCERIDE, HYDROGENATED COCONUT OIL, OZOKERITE, CALCIUM CARBONATE, TAPIOCA STARCH, CETEARYL ALCOHOL, KAOLIN, TRIBEHENIN, HYDROXYSTEARIC ACID, FRAGRANCE, ZINC OXIDE, COPPER SULFATE, TOCOPHERYL ACETATE, SILICA, STEARIC ACID.</p>",
+            "page": ""
+          }
+        },
+        "local_pickup": {
+          "type": "local_pickup",
+          "disabled": true,
+          "settings": {}
+        },
+        "social_sharing": {
+          "type": "social_sharing",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "131270f3-2a2e-448c-9013-5a28c19aceb9",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "price",
+        "buy_buttons",
+        "quantity",
+        "cross_sells_n8jKyX",
+        "options",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "06d8582e-8e66-45e9-964d-bc90bc8d0820",
+        "3d3c2867-5116-4827-b185-8119bfec332a",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "9e21a276-a808-458d-b5c2-286a74ad95e0",
+        "collapsible-tab-0",
+        "local_pickup",
+        "social_sharing"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "1326723a-5720-472b-a235-505572bc5b4c": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/deodorant-4.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "left",
+        "text_alignment": "left",
+        "title": "Sweat leads to an unpleasant smell",
+        "text": "<p>The majority of individuals experience this issue due to continuous sweating, resulting in the development of unpleasant odors over time. Consequently, it is advisable to consider utilizing deodorants with unique fragrances tailored to your preferences.</p>",
+        "button_label": "",
+        "button_link": "shopify://collections",
+        "colors": "light"
+      }
+    },
+    "0d67b843-54c9-49a3-adde-f0d191388975": {
+      "type": "image--image-with-text",
+      "settings": {
+        "image": "shopify://shop_images/A_-2.jpg",
+        "text_overlapping_image": false,
+        "section-width": "full",
+        "layout": "right",
+        "text_alignment": "right",
+        "title": "Upgrade The Scents!",
+        "text": "<p>You won't be puzzled by any unpleasant smells; instead, you'll be impressed by the 10 incredible natural scents that are available.</p>",
+        "button_label": "",
+        "button_link": "",
+        "colors": "light"
+      }
+    },
+    "collection_featured_collection_DjKDrq": {
+      "type": "collection--featured-collection",
+      "settings": {
+        "title": "More Scents",
+        "richtext": "",
+        "collection": "home-page",
+        "show_view_all": false,
+        "grid-desktop": 4,
+        "grid-mobile": "2",
+        "colors": "white"
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "product-description",
+    "1326723a-5720-472b-a235-505572bc5b4c",
+    "0d67b843-54c9-49a3-adde-f0d191388975",
+    "collection_featured_collection_DjKDrq"
+  ]
+}

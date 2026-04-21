@@ -1,0 +1,157 @@
+<style>
+    [id^="shopify-section-template-"][id*="gift_guide2"] {
+        position: sticky !important;
+        {% comment %} top: 100px !important; {% endcomment %}
+        z-index: 500 !important;
+    }
+
+    .gift-guide4 .gift-guide4-container {
+        position: relative;
+        color: #FFFFFF;
+        font-size: 17px;
+        padding-block: 80px 100px;
+        background-color: #443933;
+    }
+
+    .gift-guide4 .title {
+        font-size: 22px;
+        margin-bottom: 20px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    .txt_item_pc {
+        display: block;
+    }
+
+    .txt_item_mobile {
+        display: none;
+    }
+
+    .gift-guide4 .gift-guide4-content {
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .gift-guide4 .gift-guide4-content p {
+        color: #FFFFFF;
+        font-size: 17px;
+    }
+
+    .gift-guide4 p {
+        margin: 0;
+        text-align: center;
+    }
+
+    @media screen and (max-width: 1600px) {
+        .gift-guide4 .gift-guide4-content p {
+            font-size: 14px;
+        }
+    }
+
+    @media screen and (max-width: 1300px) {
+        .txt_item_pc {
+            display: none;
+        }
+
+        .txt_item_mobile {
+            display: block;
+        }
+    }
+
+    @media screen and (max-width: 1007px) {
+        [id^="shopify-section-template-"][id*="gift_guide2"] {
+            position: sticky !important;
+            {% comment %} top: 80px !important; {% endcomment %}
+            z-index: 500 !important;
+        }
+
+        .gift-guide4 .gift-guide4-container {
+            padding-block: 30px 40px;
+        }
+
+        .gift-guide4 .title {
+            font-size: 15px;
+        }
+
+        .gift-guide4 .gift-guide4-content {
+            gap: 25px;
+        }
+
+        .gift-guide4 .gift-guide4-content p {
+            font-size: 10px;
+        }
+    }
+</style>
+<div class="gift-guide4">
+    <div class="gift-guide4-container">
+        <p class="title">{{ section.settings.title1 }}<span style="margin-left: 4px;font-family: Poppins, sans-serif">, </span>{{ section.settings.title2 }}</p>
+        <nav class="gift-guide4-content">
+            {% for block in section.blocks %}
+                {% if block.type=='txt_item_pc' %}
+                    <p class="scroll-link txt_item_pc">{{ block.settings.desc-pc }}</p>
+                {% elsif block.type=='txt_item_mobile' %}
+                    <p class="scroll-link txt_item_mobile">{{ block.settings.desc-mobile }}</p>
+                {% endif %}
+            {% endfor %}
+            {% comment %} <p class="scroll-link">{{ section.settings.desc-mobile | escape }}</p> {% endcomment %}
+        </nav>
+    </div>
+</div>
+
+{% schema %}
+{
+    "name": "gift-guide4",
+    "settings": [
+        {
+            "type": "header",
+            "content": "布局设置"
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "label": "标题 逗号左边"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "标题 逗号右边"
+        },
+    ],
+    "blocks": [
+        {
+            "type": "txt_item_pc",
+            "name": "电脑端文本",
+            "settings": [
+                {
+                    "type": "textarea",
+                    "id": "desc-pc",
+                    "label": "电脑端文本"
+                }
+            ]
+        },
+        {
+            "type": "txt_item_mobile",
+            "name": "移动端文本",
+            "settings": [
+                {
+                    "type": "textarea",
+                    "id": "desc-mobile",
+                    "label": "移动端文本"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "gift-guide4"
+        }
+    ],
+    "disabled_on": {
+        "templates": ["collection"],
+        "groups": ["header", "footer"]
+    }
+}
+{% endschema %}

@@ -1,0 +1,771 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "template--product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_font": "h3",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon_CFhbJn": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Hands, your second face—smooth, youthful, essential.",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 0
+          }
+        },
+        "custom_liquid_RYJh6U": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ef8491\">Buy 1 Get <strong>20% OFF</strong>, Buy 3 Get <strong>30% OFF</strong></p>",
+            "margin_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_font": "h2",
+            "shipping_policy": false,
+            "tax_included": true,
+            "margin_bottom": 0
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "hide_out_of_stock_variants": true,
+            "variant_style": "swatches",
+            "thumbnail_changes_variant": true,
+            "size_guide_page": "",
+            "size_option_name": "",
+            "margin_bottom": 0
+          }
+        },
+        "seal_subscriptions_subscription_widget_tgNNPT": {
+          "type": "shopify://apps/seal-subscriptions/blocks/subscription-widget/13b25004-a140-4ab7-b5fe-29918f759699",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_smart_checkout": true,
+            "enable_gift_card_recipient_form": true,
+            "margin_bottom": 28
+          }
+        },
+        "text_with_icon_7mGFR8": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "custom_icon": "shopify://shop_images/22.png",
+            "text": "",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_4GYaMW": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "Discovery sets",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_B7Ckxx": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "none",
+            "text": "● Gift sets",
+            "custom_font": false,
+            "link": "shopify://collections/home-page",
+            "margin_bottom": 0
+          }
+        },
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217": {
+          "type": "product-description",
+          "settings": {
+            "collapsible_tab": true,
+            "icon": "none",
+            "heading": "Description",
+            "open_close_icon": "caret",
+            "margin_bottom": 10
+          }
+        },
+        "collapsible_tab_cUgrQB": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": true,
+            "title": "FULL INGREDIENTS",
+            "txt": "<p><strong>Hand Lotion</strong> — Water, Propanediol, Coco-Caprylate/Caprate, Octyldodecanol, C15-19 Alkane, Glyceryl Stearate Citrate, Butyrospermum Parkii (Shea) Butter, Niacinamide, Hydrogenated Palm Kernel Oil, Hydrogenated Rapeseed Alcohol, Lauroyl Lysine, Saccharide Isomerate, Dipalmitoyl Hydroxyproline, Ceramide Np, Ceramide Ns/Ceramide Ng, Ceramide Ap, Phytosphin Gosine, Jojoba Esters, Alpha-Glucan Oligosaccharide, Beta-Glucan, Vitamin E Cholesterol, Hydroxyacetophenone, Butylene Glycol, Pentylene Glycol, Inulin, Sucrose, Xanthan Gum, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hectorite, Microcrystalline Cellulose, Fragrance, Isononyl Isononanoate, Lactose, Sodium Lauroyl Lactylate, Hydroxyphenyl Propamidobenzoic Acid, Caprylhydroxamic Acid, Glyceryl Caprylate, Caprylyl Glucoside, Hydroxypropyl Methylcellulose, Dimethylmethoxy Chromanol, Iron Oxide</p>",
+            "icon": "none",
+            "heading": "INGREDIENTS",
+            "open_close_icon": "caret",
+            "text": "<p><strong>Niacinamide (Vitamin B3)</strong> – Supports skin barrier, smooths fine lines, and evens skin tone.<br/><strong>Firming Peptides </strong>– Boosts elasticity and helps firm delicate hand skin.<br/><strong>Triple Ceramide Complex</strong> – Strengthens the barrier and locks in lasting hydration.<br/><strong>Antioxidant-Rich Botanicals</strong> – Protects against environmental stress and soothes skin.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193": {
+          "type": "collapsible-tab",
+          "settings": {
+            "windows-on": false,
+            "title": "",
+            "txt": "",
+            "icon": "none",
+            "heading": "How to Use",
+            "open_close_icon": "caret",
+            "text": "<p>Apply a small amount to hands and other delicate areas whenever needed. Fast-absorbing and silky, it melts into skin for instant comfort, leaving hands soft, smooth, and resilient with continued use.<br/></p><p>WARNINGS:<br/>For external use only. Avoid broken skin. Discontinue if irritation occurs. Keep out of reach of children. Patch test recommended before use on larger areas.</p>",
+            "page": "",
+            "open_by_default": false,
+            "margin_bottom": 10
+          }
+        },
+        "cross_sells_L6jpWA": {
+          "type": "cross-sells",
+          "settings": {
+            "title": "Save With Set",
+            "cross_sell_product_1": "daily-refined-trio",
+            "cross_sell_product_2": "",
+            "cross_sell_product_3": "",
+            "collapsible_tab": false,
+            "icon": "none",
+            "open_close_icon": "plus_minus",
+            "margin_bottom": 20
+          }
+        },
+        "text_with_icon_Ujd9Hr": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "none",
+            "text": "Or Build Your Bundle",
+            "custom_font": true,
+            "link": "https://www.atomfresh.com/a/ush_bundles/tiered-mix-match-bundle-587",
+            "margin_bottom": 10
+          }
+        },
+        "46c5acab-6467-4bff-8a12-0583569a4490": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "gift",
+            "text": "30 Day Money Back Guarantee",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "28a0356f-ad68-4575-b775-738b59efeb7c": {
+          "type": "text-with-icon",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $19+",
+            "custom_font": false,
+            "link": "",
+            "margin_bottom": 10
+          }
+        },
+        "text_with_icon2_BFtaTL": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "wallet",
+            "text": "30 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "text_with_icon2_d7PCHH": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "exchange",
+            "text": "Try it risk-free. Easy scent exchanges",
+            "link": ""
+          }
+        },
+        "text_with_icon2_wc6caj": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping on US Orders $40+",
+            "link": ""
+          }
+        },
+        "text_with_icon2_JKHgzy": {
+          "type": "text-with-icon2",
+          "settings": {
+            "icon": "store",
+            "text": "Expedite Delivery in 2-4 Business Days",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "text_with_icon_CFhbJn",
+        "custom_liquid_RYJh6U",
+        "price",
+        "options",
+        "seal_subscriptions_subscription_widget_tgNNPT",
+        "quantity",
+        "buy_buttons",
+        "text_with_icon_7mGFR8",
+        "text_with_icon_4GYaMW",
+        "text_with_icon_B7Ckxx",
+        "7dc3c31d-0c83-4c94-993e-e75d408a0217",
+        "collapsible_tab_cUgrQB",
+        "0f3fde1f-6d12-4de0-80ce-2f3517b7f193",
+        "cross_sells_L6jpWA",
+        "text_with_icon_Ujd9Hr",
+        "46c5acab-6467-4bff-8a12-0583569a4490",
+        "28a0356f-ad68-4575-b775-738b59efeb7c",
+        "text_with_icon2_BFtaTL",
+        "text_with_icon2_d7PCHH",
+        "text_with_icon2_wc6caj",
+        "text_with_icon2_JKHgzy"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "show_out_of_stock_email": false,
+        "image_size": "large",
+        "image-display": "thumbnails",
+        "thumbnail_position": "left",
+        "enable_video_loop": false,
+        "app_margin_bottom": 0,
+        "icon_image_1": "shopify://shop_images/PowerfulLift.png",
+        "desc_1": "Powerful Lift",
+        "icon_image_2": "shopify://shop_images/Barrier_Repair.png",
+        "desc_2": "Resilient Barrier",
+        "icon_image_3": "shopify://shop_images/SilkyHydration.png",
+        "desc_3": "Silky Hydration",
+        "icon_image_4": "shopify://shop_images/Radiant_Glow.png",
+        "desc_4": "Glowing Hands"
+      }
+    },
+    "video_video_product_XeKiqm": {
+      "type": "video--video-product",
+      "disabled": true,
+      "settings": {
+        "video-pc": "shopify://files/videos/AF III SHORT 16_9 沐浴露 压缩版.mp4",
+        "video": "shopify://files/videos/AF III SHORT 沐浴露2 ACO压缩版_4e83ded0-c6dc-4d9c-86fa-312c66652e59.mp4",
+        "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "desktopHeight": "fullscreen",
+        "mobileHeight": "550",
+        "title": "",
+        "subheading": "",
+        "textAlignment": "center",
+        "textShadow": false,
+        "heading--text-size": 50,
+        "subheading--text-size": 24,
+        "link": "",
+        "button_label": "",
+        "textColor": "#262428",
+        "button-text": "#ffffff",
+        "button-background": "#242424"
+      }
+    },
+    "custom_product_img_cCdGRP": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/lp-dy-pc.jpg",
+        "image-phone": "shopify://shop_images/lp-dy-mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "20px 0px 40px 0px"
+      }
+    },
+    "custom_detail_block_4_QUAKCJ": {
+      "type": "custom-detail-block-4",
+      "name": "custom-detail-block-4",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-lotion-03-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-03-phone.webp",
+        "title": "How It Works",
+        "txt_pc": "More than hydration, this fast-absorbing hand lotion deliversvisible<br>anti-aging results.Niacinamide smooths andevens skin tone, firming<br>peptides lift and refine,triple ceramidesstrengthen the skin’s barrier,<br>and antioxidant-rich botanicals protect againstenvironmental<br>stress—leaving hands soft, resilient,and radiant all day.",
+        "txt_phone": "More than hydration, this fast-absorbing hand lotion delivers visible anti-aging results. Niacinamide smooths and evens skin tone, firming peptides lift and refine, triple ceramides strengthen the skin’s barrier, and antioxidant-rich botanicals protect against environmental stress—leaving hands soft, resilient, and radiant all day."
+      }
+    },
+    "custom_detail_block_2_UJaQtL": {
+      "type": "custom-detail-block-2",
+      "blocks": {
+        "list_item_fypJhr": {
+          "type": "list_item",
+          "settings": {
+            "title": "FAST-ABSORBING HYDRATION",
+            "description": "Melts instantly into skin—never greasy, never sticky—leaving hands soft, smooth, and supple."
+          }
+        },
+        "list_item_YYi4Eg": {
+          "type": "list_item",
+          "settings": {
+            "title": "VISIBLE TEXTURE IMPROVEMENT",
+            "description": "Regular use refines rough patches and reduces the appearance of dryness and fine lines."
+          }
+        },
+        "list_item_k8iYVD": {
+          "type": "list_item",
+          "settings": {
+            "title": "COMFORT & RESILIENCE",
+            "description": "Hands feel calm, balanced, and reinforced, ready for whatever the day brings."
+          }
+        },
+        "list_item_rcRnpp": {
+          "type": "list_item",
+          "settings": {
+            "title": "SUBTLE LUXURY SCENT",
+            "description": "A refined, lingering fragrance that elevates your daily hand care ritual."
+          }
+        }
+      },
+      "block_order": [
+        "list_item_fypJhr",
+        "list_item_YYi4Eg",
+        "list_item_k8iYVD",
+        "list_item_rcRnpp"
+      ],
+      "name": "custom-detail-block-2",
+      "settings": {
+        "container_width": 100,
+        "gap_desktop": 140,
+        "gap_mobile": 40,
+        "section_padding_top": 120,
+        "section_padding_bottom": 120,
+        "section_padding_top_mobile": 0,
+        "section_padding_bottom_mobile": 0,
+        "bg_color": "#ffffff",
+        "image_pc": "shopify://shop_images/body-lotion-02-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-02-phone.webp",
+        "image_border_radius": 0,
+        "main_title": "Product Details",
+        "main_title_color": "#2a1f1d",
+        "main_title_size": 62,
+        "main_title_size_mobile": 32,
+        "main_title_weight": "600",
+        "main_title_margin": 140,
+        "main_title_margin_mobile": 30,
+        "item_title_color": "#181212",
+        "item_title_size": 18,
+        "item_title_size_mobile": 16,
+        "item_title_weight": "600",
+        "item_title_transform": "uppercase",
+        "item_title_margin": 8,
+        "item_title_margin_mobile": 5,
+        "item_desc_color": "#231819",
+        "item_desc_size": 16,
+        "item_desc_size_mobile": 14,
+        "item_desc_weight": "400",
+        "item_desc_opacity": 100,
+        "bullet_color": "#000000",
+        "bullet_size": 15,
+        "bullet_size_mobile": 8,
+        "bullet_radius": 0,
+        "bullet_gap": 35,
+        "bullet_gap_mobile": 15,
+        "list_item_spacing": 35,
+        "list_item_spacing_mobile": 30,
+        "text_color": "#000000"
+      }
+    },
+    "custom_product_img_CYUTdV": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/mai-dian-pc.jpg",
+        "image-phone": "shopify://shop_images/mai-dian-mb.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "100px 0px 110px 0px",
+        "margin-m": "70px 0px 70px 0px"
+      }
+    },
+    "custom_product_img_pPiT4b": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/body_lotion_duibi-pc.png",
+        "image-phone": "shopify://shop_images/body_lotion_duibi-mb.png",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 100px 0px",
+        "margin-m": "0px 0px 70px 0px"
+      }
+    },
+    "custom_button_module_Qz8TMY": {
+      "type": "custom-button-module",
+      "blocks": {
+        "image_picker_DedtdJ": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Saccharide Isomerate",
+            "title2": "From Sugar Cane",
+            "txt": "<p>Binds deep into skin like a “moisture magnet,” offering long-lasting hydration that stays even after rinsing. Keeps dry, flaky skin soft and supple—without the greasy feel.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-1.jpg"
+          }
+        },
+        "image_picker_PNzgTV": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Ceramide Complex",
+            "title2": "NP, NS/NG, AP, Triple Ceramide Blend",
+            "txt": "<p>These skin-repairing lipids mimic what’s naturally found in your skin. They help restore a weakened barrier, lock in moisture, and reduce sensitivity over time.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-2.jpg"
+          }
+        },
+        "image_picker_G7htPq": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Niacinamide",
+            "title2": "Vitamin B3",
+            "txt": "<p>Also known as Vitamin B3, this brightening powerhouse helps fade dark spots, smooth texture, and strengthen the skin’s moisture barrier—all without irritation.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-3.jpg"
+          }
+        },
+        "image_picker_3kRhBi": {
+          "type": "image_picker",
+          "settings": {
+            "title": "Beta-Glucan & Inulin",
+            "title2": "From Oats & Chicory Root",
+            "txt": "<p>Beta-Glucan (from oats) soothes itch and redness, while Inulin (a prebiotic from chicory) feeds your skin’s good bacteria—helping calm sensitive or reactive skin naturally.</p>",
+            "link": "",
+            "image": "shopify://shop_images/lpig-4.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_picker_DedtdJ",
+        "image_picker_PNzgTV",
+        "image_picker_G7htPq",
+        "image_picker_3kRhBi"
+      ],
+      "settings": {
+        "title": "Smooth, Strong, Resilient",
+        "link": "",
+        "alt": ""
+      }
+    },
+    "custom_detail_block_3_4PiGiF": {
+      "type": "custom-detail-block-3",
+      "blocks": {
+        "text_Pbaawm": {
+          "type": "text",
+          "settings": {
+            "data": "95%",
+            "txt": "<p>Felt hands were instantly softer, smoother, and hydrated.</p>"
+          }
+        },
+        "text_dF4CiH": {
+          "type": "text",
+          "settings": {
+            "data": "90%",
+            "txt": "<p>Noticed improved texture and radiance.</p>"
+          }
+        },
+        "text_fckPrr": {
+          "type": "text",
+          "settings": {
+            "data": "87%",
+            "txt": "<p>Saw visibly younger-looking skin with continued use.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Pbaawm",
+        "text_dF4CiH",
+        "text_fckPrr"
+      ],
+      "name": "custom-detail-block-3",
+      "settings": {
+        "image_pc": "shopify://shop_images/body-lotion-20251120-pc.webp",
+        "image_desktop": "shopify://shop_images/body-lotion-20251120-phone.webp",
+        "title": "Lightweight Care",
+        "subTitle": "Long-Term Anti-aging Results",
+        "tip": "Based on a consumer study of 232 people after 1 week of use"
+      }
+    },
+    "image_slideshow_JNNbHQ": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_e6VLFe": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/20241126-143045.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/20241126-143051.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_e6VLFe"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "none",
+        "slide_transition_delay": 5
+      }
+    },
+    "custom_product_img_NDn3Fe": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/1__1_6.jpg",
+        "image-phone": "shopify://shop_images/1-04.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_8rBUBJ": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/ATOM_11.25-21.jpg",
+        "image-phone": "shopify://shop_images/ATOM_11.25__1_9.jpg",
+        "link": "",
+        "alt": "atomfresh deodorant",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "custom_product_img_TcDFU8": {
+      "type": "custom-product-img",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "image-pc": "shopify://shop_images/20241126-104632.jpg",
+        "image-phone": "shopify://shop_images/20241126-104627.jpg",
+        "link": "",
+        "alt": "",
+        "margin": "0px 0px 0px 0px",
+        "margin-m": "0px 0px 0px 0px"
+      }
+    },
+    "accordion_Qtxmfx": {
+      "type": "accordion",
+      "blocks": {
+        "tab_content_PNktFt": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is this lotion safe for sensitive skin? Can I use it everywhere on my body?",
+            "text": "<p>A: Yes — our lotion is gentle and dermatologist-tested, made without common irritants. It’s enriched with <strong>beta-glucan</strong> and <strong>bisabolol</strong> to soothe and comfort easily irritated skin, making it a great choice for sensitive types.That said, it’s meant for <strong>external use only</strong> — think arms, legs, and torso. We don’t recommend applying it to intimate areas, since the skin there is more delicate and may react differently even to natural ingredients.If you ever notice discomfort, it’s best to stop using it and check with a dermatologist.</p>"
+          }
+        },
+        "tab_content_9WExQE": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Can I use this lotion on both my body and hands?",
+            "text": "<p>A: Absolutely. It’s designed for full-body hydration and daily hand care—whether you’re at home or on the go.</p>"
+          }
+        },
+        "tab_content_QNizin": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Will it feel greasy or leave a residue?",
+            "text": "<p>A: Not at all. Our lotion absorbs quickly and leaves skin soft, never sticky or oily. It’s lightweight but deeply moisturizing.</p>"
+          }
+        },
+        "tab_content_TLz6zb": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: What's the difference between the 100ml and 400ml sizes?",
+            "text": "<p>A: The 400ml is perfect for home use and daily full-body care. The 100ml is a portable version—great for handbags, travel, or keeping in your car or desk.</p>"
+          }
+        },
+        "tab_content_ghazyH": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Is it suitable for mature or aging skin?",
+            "text": "<p>A: Yes. With niacinamide, ceramides, and plant-based lipids like jojoba esters, the formula helps strengthen the skin barrier, improve elasticity, and enhance radiance—ideal for aging skin.</p>"
+          }
+        },
+        "tab_content_JywfNd": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: Does it have a strong fragrance?",
+            "text": "<p>A: No. Our scents are subtle, elegant, and never overpowering—created to enhance your daily ritual, not overwhelm it.</p>"
+          }
+        },
+        "tab_content_Fzr9QR": {
+          "type": "tab_content",
+          "settings": {
+            "question": "Q: How often should I apply it?",
+            "text": "<p>A: You can use it once or twice a day—morning, night, or after bathing. Many users enjoy applying it right after showering to lock in moisture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_content_PNktFt",
+        "tab_content_9WExQE",
+        "tab_content_QNizin",
+        "tab_content_TLz6zb",
+        "tab_content_ghazyH",
+        "tab_content_JywfNd",
+        "tab_content_Fzr9QR"
+      ],
+      "settings": {
+        "colors": "white",
+        "title": "Frequently asked questions",
+        "link": "",
+        "faq_icon": "plus_minus"
+      }
+    },
+    "product-description": {
+      "type": "template--product--description",
+      "disabled": true,
+      "settings": {
+        "enable_readmore": false
+      }
+    },
+    "17137659573c18f6ad": {
+      "type": "apps",
+      "blocks": {
+        "dadao_product_reviews_product_reviews_ta9Krg": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/product-reviews/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}",
+            "show_sample_reviews": true
+          }
+        }
+      },
+      "block_order": [
+        "dadao_product_reviews_product_reviews_ta9Krg"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "270752082941473896": {
+      "type": "apps",
+      "blocks": {
+        "37a78af9-4410-4c11-98da-eaa8ff883f36": {
+          "type": "shopify://apps/dadao-product-reviews/blocks/faq/3cc4253a-05eb-4164-8778-b76d83ce00cc",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "37a78af9-4410-4c11-98da-eaa8ff883f36"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_slideshow_jUrRmd": {
+      "type": "image--slideshow",
+      "blocks": {
+        "image_LxwtCX": {
+          "type": "image",
+          "settings": {
+            "title": "",
+            "text": "",
+            "first_button_label": "",
+            "first_button_link": "shopify://collections/bestsellers",
+            "second_button_label": "",
+            "second_button_link": "",
+            "image": "shopify://shop_images/100_FRESHNESS_GUARANTEE_pc.jpg",
+            "desktop-caption-heading-size": 80,
+            "desktop-caption-body-text-size": 24,
+            "text_position": "center_left",
+            "mobile_image": "shopify://shop_images/100_FRESHNESS_GUARANTEE.jpg",
+            "mobile-caption-heading-size": 36,
+            "mobile-caption-body-text-size": 16,
+            "mobile_text_position": "center_left",
+            "image_overlay": "#262428",
+            "image_overlay_opacity": 0,
+            "caption-text": "#242424",
+            "button-text": "#ffffff",
+            "button-background": "#242424"
+          }
+        }
+      },
+      "block_order": [
+        "image_LxwtCX"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "original",
+        "mobile_height": "original",
+        "slide_navigation_style": "bars",
+        "slide_transition_delay": 7
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "video_video_product_XeKiqm",
+    "custom_product_img_cCdGRP",
+    "custom_detail_block_4_QUAKCJ",
+    "custom_detail_block_2_UJaQtL",
+    "custom_product_img_CYUTdV",
+    "custom_product_img_pPiT4b",
+    "custom_button_module_Qz8TMY",
+    "custom_detail_block_3_4PiGiF",
+    "image_slideshow_JNNbHQ",
+    "custom_product_img_NDn3Fe",
+    "custom_product_img_8rBUBJ",
+    "custom_product_img_TcDFU8",
+    "accordion_Qtxmfx",
+    "product-description",
+    "17137659573c18f6ad",
+    "270752082941473896",
+    "image_slideshow_jUrRmd"
+  ]
+}

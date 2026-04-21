@@ -1,0 +1,70 @@
+{% comment %} 商品详情页标题模块 {% endcomment %}
+
+<style>
+    .custom-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 130px 0 70px;
+      {% comment %} font-family: "Times New Roman", Times, serif; {% endcomment %}
+    }
+
+    .custom-title .title {
+      text-align: center;
+      font-size: 36px;
+      font-weight: 600;
+      margin-bottom: 0;
+      white-space: nowrap;
+      -webkit-text-stroke: 0.3px;
+    }
+
+    @media only screen and (max-width: 750px) {
+      .custom-title {
+        justify-content: flex-start;
+        padding: 20px 18px 10px;
+      }
+
+      .custom-title .title {
+        text-align: start;
+        font-size: 23px;
+        -webkit-text-stroke: 0.3px;
+      }
+    }
+</style>
+
+<div class="custom-title">
+    <h2 class="title">{{ section.settings.title }}</h2>
+</div>
+
+{% schema %}
+  {
+  "name": "custom-title",
+
+    "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "What's Included?"
+        }
+    ],
+
+    "presets": [
+        {
+        "name": "custom-title",
+
+        }
+    ],
+  "disabled_on": {
+    "templates": [
+      "collection"
+    ],
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+    
+  }
+{% endschema %}
